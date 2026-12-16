@@ -86,13 +86,21 @@ jobs:
         shell: bash
         run: |
           set -o pipefail
-          for attempt in 1 2 3; do
+          delays=(20 45 90 150)
+          for attempt in 1 2 3 4 5; do
             if flutter build apk --debug 2>&1 | tee /tmp/apk-build.log; then
               exit 0
             fi
-            if grep -q 'Server returned HTTP response code: 504' /tmp/apk-build.log && [ "$attempt" -lt 3 ]; then
-              rm -rf "$HOME/.gradle/wrapper/dists"
-              sleep 10
+            if [ "$attempt" -eq 5 ]; then
+              exit 1
+            fi
+            if grep -Eq '429|Too Many Requests|504|Gateway Timeout|Could not resolve all artifacts|Could not (GET|get resource)|Read timed out|Connection reset|Connect timed out|Temporary failure in name resolution' /tmp/apk-build.log; then
+              if grep -q 'Server returned HTTP response code: 504' /tmp/apk-build.log; then
+                rm -rf "$HOME/.gradle/wrapper/dists"
+              fi
+              delay="${delays[$((attempt - 1))]}"
+              echo "Transient Gradle download failure (attempt $attempt/5); retrying in ${delay}s."
+              sleep "$delay"
               continue
             fi
             exit 1
