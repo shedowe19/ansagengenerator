@@ -261,7 +261,17 @@ void main() {
         StationNetwork.oebb,
         language: AnnouncementLanguage.english,
       ),
-      <String>['Next Stop'],
+      <String>[
+        'Gong',
+        'Begrüßung',
+        'Next Stop',
+        'Anschlüsse (Bahnsteig)',
+        'Umsteigemöglichkeit (Stadtverkehr)',
+        'Umsteigemöglichkeit (Stadt- und Regionalverkehr)',
+        'Umsteigemöglichkeit (Stadt-, Regional- und Fernverkehr)',
+        'Vorsicht (Aus- und Einsteigen)',
+        'Mind the Gap',
+      ],
     );
     expect(
       InTrainSequence.labelsFor(
@@ -331,35 +341,18 @@ void main() {
       isFalse,
     );
     expect(
-      InTrainSequence.isKnown(
-        'oebb_next_halt',
-        network: StationNetwork.oebb,
-        language: AnnouncementLanguage.german,
-      ),
-      isTrue,
-    );
-    expect(
-      InTrainSequence.isKnown(
-        'oebb_next_halt',
-        network: StationNetwork.oebb,
-        language: AnnouncementLanguage.english,
-      ),
+      InTrainSequence.isKnown('oebb_next_halt', network: StationNetwork.oebb),
       isTrue,
     );
     expect(
       InTrainSequence.isKnown(
         'oebb_anschluesse_bahnsteig',
         network: StationNetwork.oebb,
-        language: AnnouncementLanguage.english,
       ),
-      isFalse,
+      isTrue,
     );
     expect(
-      InTrainSequence.isKnown(
-        'oebb_next_halt',
-        network: StationNetwork.db,
-        language: AnnouncementLanguage.english,
-      ),
+      InTrainSequence.isKnown('oebb_next_halt', network: StationNetwork.db),
       isFalse,
     );
     expect(InTrainSequence.labelForId('oebb_next_halt'), 'Nächster Halt');
@@ -403,12 +396,15 @@ void main() {
       <String>['asset:/oebb_voice/text/oebb_next_stop.opus'],
     );
     expect(
-      () => InTrainSequence.toAssetPlaylist(
-        <String>['oebb_anschluesse_bahnsteig'],
+      InTrainSequence.toAssetPlaylist(
+        <String>['oebb_anschluesse_bahnsteig', 'oebb_next_halt'],
         selectedStationClip: '',
         language: AnnouncementLanguage.english,
       ),
-      throwsArgumentError,
+      <String>[
+        'asset:/oebb_voice/text/oebb_anschluesse_bahnsteig.opus',
+        'asset:/oebb_voice/text/oebb_next_stop.opus',
+      ],
     );
     expect(
       InTrainSequence.shouldPauseBeforeQueueEntry(

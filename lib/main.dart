@@ -98,14 +98,10 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
   String _infoReason = '0 · keiner';
   String _special = '001.wav · Gepäck';
   final Map<String, String> _inTrainLabels = <String, String>{};
-  final Map<StationNetwork, Map<AnnouncementLanguage, List<String>>>
-  _inTrainSequences = <StationNetwork, Map<AnnouncementLanguage, List<String>>>{
-    for (final network in StationNetwork.values)
-      network: <AnnouncementLanguage, List<String>>{
-        for (final language in AnnouncementLanguage.values)
-          language: <String>[],
-      },
-  };
+  final Map<StationNetwork, List<String>> _inTrainSequences =
+      <StationNetwork, List<String>>{
+        for (final network in StationNetwork.values) network: <String>[],
+      };
   bool _delayed = false;
   bool _substitute = false;
   bool _withTrain = false;
@@ -288,8 +284,7 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
     return available.contains(language) ? language : available.first;
   }
 
-  List<String> get _currentInTrainSequence =>
-      _inTrainSequences[_network]![_language]!;
+  List<String> get _currentInTrainSequence => _inTrainSequences[_network]!;
 
   AnnouncementDraft _draft() {
     final connections = <ConnectionDraft>[];
@@ -507,20 +502,11 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
         (network == StationNetwork.db
             ? data.index.findResult(StationNetwork.db, filepath)
             : null);
-    final inTrainSequence =
-        InTrainSequence.migrateLegacySequence(
-              (preset['inTrain'] as List? ?? const <Object>[]).map(
-                (value) => value.toString(),
-              ),
-            )
-            .where(
-              (id) => InTrainSequence.isKnown(
-                id,
-                network: network,
-                language: language,
-              ),
-            )
-            .toList();
+    final inTrainSequence = InTrainSequence.migrateLegacySequence(
+      (preset['inTrain'] as List? ?? const <Object>[]).map(
+        (value) => value.toString(),
+      ),
+    ).where((id) => InTrainSequence.isKnown(id, network: network)).toList();
     setState(() {
       _network = network;
       _results = const <StationSearchResult>[];
@@ -536,7 +522,7 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
       _trainNumber.text = '${preset['trainNumber'] ?? ''}';
       _via.text = '${preset['via'] ?? '0'}';
       _delayed = preset['delayed'] == true;
-      _inTrainSequences[network]![language]!
+      _inTrainSequences[network]!
         ..clear()
         ..addAll(inTrainSequence);
       _pauseAfterStation = preset['pauseAfterStation'] != false;
@@ -1156,14 +1142,14 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
         Text(
-          'Im Zug · Wiedergabeliste · ${_network.label} · ${_language.label}',
+          'Im Zug · Wiedergabeliste · ${_network.label}',
           style: const TextStyle(fontWeight: FontWeight.w700),
         ),
         const SizedBox(height: 4),
         Text(
           labels.isEmpty
-              ? 'Für ${_network.label} sind in ${_language.label} keine Im-Zug-Bausteine hinterlegt.'
-              : 'Bausteine und kuratierte Stationen dürfen beliebig sortiert und wiederholt werden.',
+              ? 'Für ${_network.label} sind noch keine eigenen Im-Zug-Bausteine hinterlegt.'
+              : 'Bausteine und kuratierte Stationen dürfen beliebig sortiert und wiederholt werden – Deutsch und Englisch gemeinsam.',
           style: const TextStyle(color: Color(0xffbbc7d8)),
         ),
         const SizedBox(height: 10),
@@ -1207,7 +1193,7 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
           Padding(
             padding: const EdgeInsets.only(top: 8),
             child: Text(
-              'Noch keine Bausteine für ${_network.label} · ${_language.label}.',
+              'Noch keine Bausteine für ${_network.label}.',
               style: const TextStyle(color: Color(0xff9aa9bf)),
             ),
           ),
@@ -1329,7 +1315,7 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
     child: const Text(
       'Die Ansicht ist in DB, ÖBB und SBB geteilt. Die Verzeichnisse „ÖBB DB640 Verkehrsstationen 2027“ und „Schweiz DIDOK Abkürzungen 2026“ sind vollständig eingebunden; RIL-100-Codes XA (Österreich) und XS (Schweiz) sind den passenden Bereichen zugeordnet. '
       'Im ÖBB-Bereich nutzen 41 Stationen die ÖBB-Stimme von Chris Lohner (Im-Zug-Ansage); die fünf im DB-Gebiet liegenden Haltestellen Piding, Hammerau, Ainring, Freilassing Hofham und Freilassing sind dort zusätzlich mit „AT“ gekennzeichnet. '
-      'Der Im-Zug-Modus ist pro Netzwerk getrennt: DB nutzt die bisherigen DB-Bausteine inklusive DB-Gong (nur Deutsch), ÖBB die zehn ÖBB-Ansagen inklusive eigenem ÖBB-Gong (u. a. Begrüßung; „Nächster Halt“ auf Deutsch, „Next Stop“ auf Englisch) plus die 41 ÖBB-Stationsnamen; für SBB sind noch keine eigenen Im-Zug-Bausteine hinterlegt. '
+      'Der Im-Zug-Modus ist pro Netzwerk getrennt: DB nutzt die bisherigen DB-Bausteine inklusive DB-Gong (nur Deutsch), ÖBB die zehn ÖBB-Ansagen inklusive eigenem ÖBB-Gong (u. a. Begrüßung; „Nächster Halt“ auf Deutsch, „Next Stop“ auf Englisch) plus die 41 ÖBB-Stationsnamen; die Wiedergabeliste ist pro Netzwerk gemeinsam für Deutsch und Englisch. Für SBB sind noch keine eigenen Im-Zug-Bausteine hinterlegt. '
       'Übrige Audioclips werden verwendet, sofern die Offline-Bibliothek einen passenden Stationsclip enthält. '
       'Android nutzt die vollständige Opus-Bibliothek direkt aus dem eingebetteten ZIP64-Asset und kopiert nur benötigte Clips kurz in den Cache. Die Flutter-Zielprojekte für iOS, Web und Desktop enthalten dieselbe UI und Generatorlogik.',
       style: TextStyle(color: Color(0xffbbc7d8)),

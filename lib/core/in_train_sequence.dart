@@ -203,9 +203,10 @@ abstract final class InTrainSequence {
   }) {
     final blocks = _blocksByNetwork[network];
     if (blocks == null || blocks.isEmpty) return const <String>[];
+    if (!languagesFor(network).contains(language)) return const <String>[];
     return <String>[
       for (final block in blocks.values)
-        if (block.labelFor(language) != null) block.labelFor(language)!,
+        block.labelFor(language) ?? block.germanLabel,
     ];
   }
 
@@ -270,11 +271,7 @@ abstract final class InTrainSequence {
     return migrated;
   }
 
-  static bool isKnown(
-    String id, {
-    StationNetwork? network,
-    AnnouncementLanguage? language,
-  }) {
+  static bool isKnown(String id, {StationNetwork? network}) {
     if (isStationItem(id)) return true;
     final canonical = _canonicalBlockId(id);
     if (canonical == 'station_name') return true;
@@ -284,7 +281,6 @@ abstract final class InTrainSequence {
         !(_blocksByNetwork[network]?.containsKey(canonical) ?? false)) {
       return false;
     }
-    if (language != null && block.labelFor(language) == null) return false;
     return true;
   }
 
@@ -296,7 +292,9 @@ abstract final class InTrainSequence {
     final blocks = _blocksByNetwork[network];
     if (blocks != null) {
       for (final entry in blocks.entries) {
-        if (entry.value.labelFor(language) == label) return entry.key;
+        final blockLabel =
+            entry.value.labelFor(language) ?? entry.value.germanLabel;
+        if (blockLabel == label) return entry.key;
       }
     }
     return network == StationNetwork.db ? _labelAliases[label] : null;
@@ -340,11 +338,11 @@ abstract final class InTrainSequence {
       if (block == null) {
         throw ArgumentError('Unbekannter Im-Zug-Baustein: $blockId');
       }
-      final asset = block.assetFor(language);
+      final asset =
+          block.assetFor(language) ??
+          block.assetFor(AnnouncementLanguage.german);
       if (asset == null) {
-        throw ArgumentError(
-          'Der Im-Zug-Baustein $blockId ist in ${language.label} nicht verfügbar.',
-        );
+        throw ArgumentError('Unbekannter Im-Zug-Baustein: $blockId');
       }
       output.add(asset);
     }
