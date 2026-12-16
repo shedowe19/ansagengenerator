@@ -97,8 +97,15 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
   String _infoDelay = '0 · keine';
   String _infoReason = '0 · keiner';
   String _special = '001.wav · Gepäck';
-  String _inTrainLabel = InTrainSequence.labels.first;
-  final List<String> _inTrainSequence = <String>[];
+  final Map<String, String> _inTrainLabels = <String, String>{};
+  final Map<StationNetwork, Map<AnnouncementLanguage, List<String>>>
+  _inTrainSequences = <StationNetwork, Map<AnnouncementLanguage, List<String>>>{
+    for (final network in StationNetwork.values)
+      network: <AnnouncementLanguage, List<String>>{
+        for (final language in AnnouncementLanguage.values)
+          language: <String>[],
+      },
+  };
   bool _delayed = false;
   bool _substitute = false;
   bool _withTrain = false;
@@ -250,6 +257,7 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
     _suppressSearch = false;
     setState(() {
       _network = network;
+      _language = _normalizedLanguage(_network, _mode, _language);
       _selected = null;
       _results = const <StationSearchResult>[];
       _searchPending = false;
@@ -260,6 +268,28 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
   String get _selectedTitle => _selected == null ? '' : _selected!.title;
 
   int get _networkStationCount => _data?.stationCountFor(_network) ?? 0;
+
+  String _inTrainKey(StationNetwork network, AnnouncementLanguage language) =>
+      '${network.name}:${language.name}';
+
+  List<AnnouncementLanguage> _languagesForMode(
+    StationNetwork network,
+    AnnouncementMode mode,
+  ) => mode == AnnouncementMode.inTrain
+      ? InTrainSequence.languagesFor(network)
+      : AnnouncementLanguage.values;
+
+  AnnouncementLanguage _normalizedLanguage(
+    StationNetwork network,
+    AnnouncementMode mode,
+    AnnouncementLanguage language,
+  ) {
+    final available = _languagesForMode(network, mode);
+    return available.contains(language) ? language : available.first;
+  }
+
+  List<String> get _currentInTrainSequence =>
+      _inTrainSequences[_network]![_language]!;
 
   AnnouncementDraft _draft() {
     final connections = <ConnectionDraft>[];
@@ -338,7 +368,7 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
       dispatchPlatform: _dispatchPlatform.text,
       passingPlatform: _passingPlatform.text,
       specialCode: _special,
-      inTrainSequence: List<String>.unmodifiable(_inTrainSequence),
+      inTrainSequence: List<String>.unmodifiable(_currentInTrainSequence),
       selectedInTrainStationClip:
           _data?.inTrainClipForFile(_selected?.filepath ?? '')?.clip ?? '',
     );
@@ -371,7 +401,7 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
       );
       return;
     }
-    if (_mode == AnnouncementMode.inTrain && _inTrainSequence.isEmpty) {
+    if (_mode == AnnouncementMode.inTrain && _currentInTrainSequence.isEmpty) {
       _notice('Bitte mindestens einen Im-Zug-Baustein hinzufügen.');
       return;
     }
@@ -447,16 +477,26 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
     'trainNumber': _trainNumber.text,
     'via': _via.text,
     'delayed': _delayed,
-    'inTrain': _inTrainSequence,
+    'inTrain': _currentInTrainSequence,
     'pauseAfterStation': _pauseAfterStation,
   };
 
   void _applyPreset(Map<String, dynamic> preset) {
     final data = _data;
     if (data == null) return;
-    final mode = int.tryParse('${preset['mode']}') ?? 0;
-    final language = int.tryParse('${preset['language']}') ?? 0;
+    final modeIndex = int.tryParse('${preset['mode']}') ?? 0;
+    final languageIndex = int.tryParse('${preset['language']}') ?? 0;
     final network = stationNetworkFromName(preset['network']);
+    final mode = AnnouncementMode
+        .values[modeIndex.clamp(0, AnnouncementMode.values.length - 1)];
+    final language = _normalizedLanguage(
+      network,
+      mode,
+      AnnouncementLanguage.values[languageIndex.clamp(
+        0,
+        AnnouncementLanguage.values.length - 1,
+      )],
+    );
     final stationId = '${preset['stationId'] ?? ''}';
     final filepath = '${preset['target'] ?? ''}';
     final selected =
@@ -467,15 +507,27 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
         (network == StationNetwork.db
             ? data.index.findResult(StationNetwork.db, filepath)
             : null);
+    final inTrainSequence =
+        InTrainSequence.migrateLegacySequence(
+              (preset['inTrain'] as List? ?? const <Object>[]).map(
+                (value) => value.toString(),
+              ),
+            )
+            .where(
+              (id) => InTrainSequence.isKnown(
+                id,
+                network: network,
+                language: language,
+              ),
+            )
+            .toList();
     setState(() {
       _network = network;
       _results = const <StationSearchResult>[];
       _searchPending = false;
       _searchError = null;
-      _mode = AnnouncementMode
-          .values[mode.clamp(0, AnnouncementMode.values.length - 1)];
-      _language = AnnouncementLanguage
-          .values[language.clamp(0, AnnouncementLanguage.values.length - 1)];
+      _mode = mode;
+      _language = language;
       _selected = selected;
       _platform.text = '${preset['platform'] ?? '1'}';
       _hour.text = '${preset['hour'] ?? '18'}';
@@ -484,23 +536,26 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
       _trainNumber.text = '${preset['trainNumber'] ?? ''}';
       _via.text = '${preset['via'] ?? '0'}';
       _delayed = preset['delayed'] == true;
-      _inTrainSequence
+      _inTrainSequences[network]![language]!
         ..clear()
-        ..addAll(
-          InTrainSequence.migrateLegacySequence(
-            (preset['inTrain'] as List? ?? const <Object>[]).map(
-              (value) => value.toString(),
-            ),
-          ).where(InTrainSequence.isKnown),
-        );
+        ..addAll(inTrainSequence);
       _pauseAfterStation = preset['pauseAfterStation'] != false;
     });
   }
 
   void _addInTrainBlock() {
-    final id = InTrainSequence.idForLabel(_inTrainLabel);
+    final labels = InTrainSequence.labelsFor(_network, language: _language);
+    if (labels.isEmpty) return;
+    final key = _inTrainKey(_network, _language);
+    final selected = _inTrainLabels[key];
+    final label = labels.contains(selected) ? selected! : labels.first;
+    final id = InTrainSequence.idForLabel(
+      label,
+      network: _network,
+      language: _language,
+    );
     if (id == null) return;
-    setState(() => _inTrainSequence.add(id));
+    setState(() => _currentInTrainSequence.add(id));
   }
 
   void _addSelectedInTrainStation() {
@@ -510,7 +565,7 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
       return;
     }
     setState(
-      () => _inTrainSequence.add(InTrainSequence.stationItem(clip.clip)),
+      () => _currentInTrainSequence.add(InTrainSequence.stationItem(clip.clip)),
     );
   }
 
@@ -616,9 +671,9 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
     if (data == null) return 'Lokale Daten werden geladen …';
     return switch (_network) {
       StationNetwork.db =>
-        '${data.stationCount} DB-Stationen · ${data.rilCountFor(StationNetwork.db)} RL100-Einträge · ${data.inTrainByFile.length} Im-Zug-Stationen',
+        '${data.stationCount} DB-Stationen · ${data.rilCountFor(StationNetwork.db)} RL100-Einträge · ${data.inTrainClipCountFor(StationNetwork.db)} Im-Zug-Stationen',
       StationNetwork.oebb =>
-        '${data.oebbStationCount} ÖBB-/AT-Stationen · ${data.rilCountFor(StationNetwork.oebb)} RIL-100-Codes (XA)',
+        '${data.oebbStationCount} ÖBB-/AT-Stationen · ${data.rilCountFor(StationNetwork.oebb)} RIL-100-Codes (XA) · ${data.inTrainClipCountFor(StationNetwork.oebb)} Im-Zug-Stationen',
       StationNetwork.sbb =>
         '${data.sbbStationCount} DIDOK-Einträge · ${data.rilCountFor(StationNetwork.sbb)} RIL-100-Codes (XS)',
     };
@@ -840,12 +895,15 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
               value: _mode,
               items: AnnouncementMode.values,
               text: (value) => value.label,
-              onChanged: (value) => setState(() => _mode = value!),
+              onChanged: (value) => setState(() {
+                _mode = value!;
+                _language = _normalizedLanguage(_network, _mode, _language);
+              }),
             ),
             _dropdown<AnnouncementLanguage>(
               label: 'Sprache',
               value: _language,
-              items: AnnouncementLanguage.values,
+              items: _languagesForMode(_network, _mode),
               text: (value) => value.label,
               onChanged: (value) => setState(() => _language = value!),
             ),
@@ -1083,37 +1141,53 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
   );
 
   Widget _inTrainEditor() {
+    final labels = InTrainSequence.labelsFor(_network, language: _language);
+    final sequence = _currentInTrainSequence;
+    final labelKey = _inTrainKey(_network, _language);
+    final chosenLabel = _inTrainLabels[labelKey];
+    final selectedLabel = labels.isEmpty
+        ? ''
+        : labels.contains(chosenLabel)
+        ? chosenLabel!
+        : labels.first;
     final clipAvailable =
         _data?.inTrainClipForFile(_selected?.filepath ?? '') != null;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
-        const Text(
-          'Im Zug · Wiedergabeliste',
-          style: TextStyle(fontWeight: FontWeight.w700),
+        Text(
+          'Im Zug · Wiedergabeliste · ${_network.label} · ${_language.label}',
+          style: const TextStyle(fontWeight: FontWeight.w700),
         ),
         const SizedBox(height: 4),
-        const Text(
-          'Bausteine und kuratierte Stationen dürfen beliebig sortiert und wiederholt werden.',
-          style: TextStyle(color: Color(0xffbbc7d8)),
+        Text(
+          labels.isEmpty
+              ? 'Für ${_network.label} sind in ${_language.label} keine Im-Zug-Bausteine hinterlegt.'
+              : 'Bausteine und kuratierte Stationen dürfen beliebig sortiert und wiederholt werden.',
+          style: const TextStyle(color: Color(0xffbbc7d8)),
         ),
         const SizedBox(height: 10),
         Wrap(
           spacing: 10,
           runSpacing: 10,
           children: <Widget>[
-            _dropdown<String>(
-              label: 'Baustein',
-              value: _inTrainLabel,
-              items: InTrainSequence.labels,
-              text: (value) => value,
-              onChanged: (value) => setState(() => _inTrainLabel = value!),
-            ),
-            FilledButton.icon(
-              onPressed: _addInTrainBlock,
-              icon: const Icon(Icons.add),
-              label: const Text('Baustein'),
-            ),
+            if (labels.isNotEmpty) ...<Widget>[
+              _dropdown<String>(
+                label: 'Baustein · ${_network.label}',
+                value: selectedLabel,
+                items: labels,
+                text: (value) => value,
+                onChanged: (value) {
+                  if (value == null) return;
+                  setState(() => _inTrainLabels[labelKey] = value);
+                },
+              ),
+              FilledButton.icon(
+                onPressed: _addInTrainBlock,
+                icon: const Icon(Icons.add),
+                label: const Text('Baustein'),
+              ),
+            ],
             OutlinedButton.icon(
               onPressed: clipAvailable ? _addSelectedInTrainStation : null,
               icon: const Icon(Icons.add_location_alt_outlined),
@@ -1129,16 +1203,16 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
           value: _pauseAfterStation,
           onChanged: (value) => setState(() => _pauseAfterStation = value),
         ),
-        if (_inTrainSequence.isEmpty)
-          const Padding(
-            padding: EdgeInsets.only(top: 8),
+        if (sequence.isEmpty)
+          Padding(
+            padding: const EdgeInsets.only(top: 8),
             child: Text(
-              'Noch keine Bausteine.',
-              style: TextStyle(color: Color(0xff9aa9bf)),
+              'Noch keine Bausteine für ${_network.label} · ${_language.label}.',
+              style: const TextStyle(color: Color(0xff9aa9bf)),
             ),
           ),
-        ...List<Widget>.generate(_inTrainSequence.length, (index) {
-          final item = _inTrainSequence[index];
+        ...List<Widget>.generate(sequence.length, (index) {
+          final item = sequence[index];
           return Card(
             color: const Color(0xff161b29),
             child: ListTile(
@@ -1146,7 +1220,9 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
                 '${index + 1}',
                 style: const TextStyle(fontWeight: FontWeight.w700),
               ),
-              title: Text(InTrainSequence.labelForId(item)),
+              title: Text(
+                InTrainSequence.labelForId(item, language: _language),
+              ),
               subtitle: Text(item),
               trailing: Wrap(
                 spacing: 0,
@@ -1156,23 +1232,22 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
                     onPressed: index == 0
                         ? null
                         : () => setState(() {
-                            final value = _inTrainSequence.removeAt(index);
-                            _inTrainSequence.insert(index - 1, value);
+                            final value = sequence.removeAt(index);
+                            sequence.insert(index - 1, value);
                           }),
                   ),
                   IconButton(
                     icon: const Icon(Icons.keyboard_arrow_down),
-                    onPressed: index + 1 == _inTrainSequence.length
+                    onPressed: index + 1 == sequence.length
                         ? null
                         : () => setState(() {
-                            final value = _inTrainSequence.removeAt(index);
-                            _inTrainSequence.insert(index + 1, value);
+                            final value = sequence.removeAt(index);
+                            sequence.insert(index + 1, value);
                           }),
                   ),
                   IconButton(
                     icon: const Icon(Icons.delete_outline),
-                    onPressed: () =>
-                        setState(() => _inTrainSequence.removeAt(index)),
+                    onPressed: () => setState(() => sequence.removeAt(index)),
                   ),
                 ],
               ),
@@ -1254,6 +1329,7 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
     child: const Text(
       'Die Ansicht ist in DB, ÖBB und SBB geteilt. Die Verzeichnisse „ÖBB DB640 Verkehrsstationen 2027“ und „Schweiz DIDOK Abkürzungen 2026“ sind vollständig eingebunden; RIL-100-Codes XA (Österreich) und XS (Schweiz) sind den passenden Bereichen zugeordnet. '
       'Im ÖBB-Bereich nutzen 41 Stationen die ÖBB-Stimme von Chris Lohner (Im-Zug-Ansage); die fünf im DB-Gebiet liegenden Haltestellen Piding, Hammerau, Ainring, Freilassing Hofham und Freilassing sind dort zusätzlich mit „AT“ gekennzeichnet. '
+      'Der Im-Zug-Modus ist pro Netzwerk getrennt: DB nutzt die bisherigen DB-Bausteine inklusive DB-Gong (nur Deutsch), ÖBB die zehn ÖBB-Ansagen inklusive eigenem ÖBB-Gong (u. a. Begrüßung; „Nächster Halt“ auf Deutsch, „Next Stop“ auf Englisch) plus die 41 ÖBB-Stationsnamen; für SBB sind noch keine eigenen Im-Zug-Bausteine hinterlegt. '
       'Übrige Audioclips werden verwendet, sofern die Offline-Bibliothek einen passenden Stationsclip enthält. '
       'Android nutzt die vollständige Opus-Bibliothek direkt aus dem eingebetteten ZIP64-Asset und kopiert nur benötigte Clips kurz in den Cache. Die Flutter-Zielprojekte für iOS, Web und Desktop enthalten dieselbe UI und Generatorlogik.',
       style: TextStyle(color: Color(0xffbbc7d8)),

@@ -72,6 +72,7 @@ flutter:
     - source-android/app/src/main/assets/inzug/inzug_station_mapping.json
     - source-android/app/src/main/assets/inzug/text/
     - source-android/app/src/main/assets/inzug/station_name_only/
+    - source-android/app/src/main/assets/oebb_voice/text/
     - source-android/app/src/main/assets/offline/ansagengenerator-offline-opus-data.zip
 
   # To add assets to your application, add an assets section, like this:

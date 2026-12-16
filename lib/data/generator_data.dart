@@ -59,6 +59,18 @@ class GeneratorData {
     StationNetwork.sbb => sbbStationCount,
   };
 
+  int inTrainClipCountFor(StationNetwork network) => switch (network) {
+    StationNetwork.db =>
+      inTrainByFile.values
+          .where((clip) => !clip.clip.startsWith('station_name_oebb_'))
+          .length,
+    StationNetwork.oebb =>
+      inTrainByFile.values
+          .where((clip) => clip.clip.startsWith('station_name_oebb_'))
+          .length,
+    StationNetwork.sbb => 0,
+  };
+
   int rilCountFor(StationNetwork network) => index.rilCountFor(network);
 
   static Future<GeneratorData> load() async {

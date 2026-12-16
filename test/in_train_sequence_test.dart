@@ -1,4 +1,6 @@
+import 'package:ansagengenerator/core/announcement_language.dart';
 import 'package:ansagengenerator/core/in_train_sequence.dart';
+import 'package:ansagengenerator/core/station_search.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
@@ -223,4 +225,211 @@ void main() {
       );
     },
   );
+
+  test('separates Im-Zug blocks by DB, ÖBB and SBB', () {
+    expect(InTrainSequence.labelsFor(StationNetwork.db), hasLength(19));
+    expect(InTrainSequence.labelsFor(StationNetwork.sbb), isEmpty);
+    expect(InTrainSequence.labelsFor(StationNetwork.oebb), <String>[
+      'Gong',
+      'Begrüßung',
+      'Nächster Halt',
+      'Anschlüsse (Bahnsteig)',
+      'Umsteigemöglichkeit (Stadtverkehr)',
+      'Umsteigemöglichkeit (Stadt- und Regionalverkehr)',
+      'Umsteigemöglichkeit (Stadt-, Regional- und Fernverkehr)',
+      'Vorsicht (Aus- und Einsteigen)',
+      'Mind the Gap',
+    ]);
+
+    expect(
+      InTrainSequence.languagesFor(StationNetwork.db),
+      <AnnouncementLanguage>[AnnouncementLanguage.german],
+    );
+    expect(
+      InTrainSequence.languagesFor(StationNetwork.oebb),
+      <AnnouncementLanguage>[
+        AnnouncementLanguage.german,
+        AnnouncementLanguage.english,
+      ],
+    );
+    expect(
+      InTrainSequence.languagesFor(StationNetwork.sbb),
+      <AnnouncementLanguage>[AnnouncementLanguage.german],
+    );
+    expect(
+      InTrainSequence.labelsFor(
+        StationNetwork.oebb,
+        language: AnnouncementLanguage.english,
+      ),
+      <String>['Next Stop'],
+    );
+    expect(
+      InTrainSequence.labelsFor(
+        StationNetwork.db,
+        language: AnnouncementLanguage.english,
+      ),
+      isEmpty,
+    );
+    expect(
+      InTrainSequence.labelsFor(
+        StationNetwork.oebb,
+        language: AnnouncementLanguage.french,
+      ),
+      isEmpty,
+    );
+
+    expect(
+      InTrainSequence.idForLabel('Gong', network: StationNetwork.oebb),
+      'oebb_gong',
+    );
+    expect(
+      InTrainSequence.idForLabel('Gong', network: StationNetwork.sbb),
+      isNull,
+    );
+    expect(
+      InTrainSequence.idForLabel(
+        'Anschlüsse (Bahnsteig)',
+        network: StationNetwork.oebb,
+      ),
+      'oebb_anschluesse_bahnsteig',
+    );
+    expect(
+      InTrainSequence.idForLabel('Nächster Halt', network: StationNetwork.oebb),
+      'oebb_next_halt',
+    );
+    expect(
+      InTrainSequence.idForLabel(
+        'Next Stop',
+        network: StationNetwork.oebb,
+        language: AnnouncementLanguage.english,
+      ),
+      'oebb_next_halt',
+    );
+    expect(
+      InTrainSequence.idForLabel(
+        'Next Stop',
+        network: StationNetwork.db,
+        language: AnnouncementLanguage.english,
+      ),
+      isNull,
+    );
+    expect(InTrainSequence.isKnown('gong', network: StationNetwork.db), isTrue);
+    expect(
+      InTrainSequence.isKnown('gong', network: StationNetwork.oebb),
+      isFalse,
+    );
+    expect(
+      InTrainSequence.isKnown('gong', network: StationNetwork.sbb),
+      isFalse,
+    );
+    expect(
+      InTrainSequence.isKnown('oebb_gong', network: StationNetwork.oebb),
+      isTrue,
+    );
+    expect(
+      InTrainSequence.isKnown('oebb_gong', network: StationNetwork.db),
+      isFalse,
+    );
+    expect(
+      InTrainSequence.isKnown(
+        'oebb_next_halt',
+        network: StationNetwork.oebb,
+        language: AnnouncementLanguage.german,
+      ),
+      isTrue,
+    );
+    expect(
+      InTrainSequence.isKnown(
+        'oebb_next_halt',
+        network: StationNetwork.oebb,
+        language: AnnouncementLanguage.english,
+      ),
+      isTrue,
+    );
+    expect(
+      InTrainSequence.isKnown(
+        'oebb_anschluesse_bahnsteig',
+        network: StationNetwork.oebb,
+        language: AnnouncementLanguage.english,
+      ),
+      isFalse,
+    );
+    expect(
+      InTrainSequence.isKnown(
+        'oebb_next_halt',
+        network: StationNetwork.db,
+        language: AnnouncementLanguage.english,
+      ),
+      isFalse,
+    );
+    expect(InTrainSequence.labelForId('oebb_next_halt'), 'Nächster Halt');
+    expect(
+      InTrainSequence.labelForId(
+        'oebb_next_halt',
+        language: AnnouncementLanguage.english,
+      ),
+      'Next Stop',
+    );
+    expect(
+      InTrainSequence.toAssetPlaylist(<String>[
+        'oebb_gong',
+        'oebb_begruessung',
+        'oebb_next_halt',
+        'oebb_anschluesse_bahnsteig',
+        'oebb_umsteigemoeglichkeit_stadtverkehr',
+        'oebb_umsteigemoeglichkeit_stadt_regionalverkehr',
+        'oebb_umsteigemoeglichkeit_stadt_regional_fernverkehr',
+        'oebb_vorsicht_aus_einsteigen',
+        'oebb_mind_the_gap',
+      ], selectedStationClip: ''),
+      <String>[
+        'asset:/oebb_voice/text/oebb_gong.opus',
+        'asset:/oebb_voice/text/oebb_begruessung.opus',
+        'asset:/oebb_voice/text/oebb_naechster_halt.opus',
+        'asset:/oebb_voice/text/oebb_anschluesse_bahnsteig.opus',
+        'asset:/oebb_voice/text/oebb_umsteigemoeglichkeit_stadtverkehr.opus',
+        'asset:/oebb_voice/text/oebb_umsteigemoeglichkeit_stadt_regionalverkehr.opus',
+        'asset:/oebb_voice/text/oebb_umsteigemoeglichkeit_stadt_regional_fernverkehr.opus',
+        'asset:/oebb_voice/text/oebb_vorsicht_aus_einsteigen.opus',
+        'asset:/oebb_voice/text/oebb_mind_the_gap.opus',
+      ],
+    );
+    expect(
+      InTrainSequence.toAssetPlaylist(
+        <String>['oebb_next_halt'],
+        selectedStationClip: '',
+        language: AnnouncementLanguage.english,
+      ),
+      <String>['asset:/oebb_voice/text/oebb_next_stop.opus'],
+    );
+    expect(
+      () => InTrainSequence.toAssetPlaylist(
+        <String>['oebb_anschluesse_bahnsteig'],
+        selectedStationClip: '',
+        language: AnnouncementLanguage.english,
+      ),
+      throwsArgumentError,
+    );
+    expect(
+      InTrainSequence.shouldPauseBeforeQueueEntry(
+        true,
+        'asset:/oebb_voice/text/oebb_next_stop.opus',
+      ),
+      isFalse,
+    );
+    expect(
+      InTrainSequence.shouldPauseBeforeQueueEntry(
+        true,
+        'asset:/inzug/text/gong_start.opus',
+      ),
+      isTrue,
+    );
+    expect(
+      InTrainSequence.shouldPauseBeforeQueueEntry(
+        true,
+        'asset:/oebb_voice/text/oebb_gong.opus',
+      ),
+      isTrue,
+    );
+  });
 }

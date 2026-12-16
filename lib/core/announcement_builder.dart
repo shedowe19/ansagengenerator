@@ -1,4 +1,7 @@
+import 'announcement_language.dart';
 import 'in_train_sequence.dart';
+
+export 'announcement_language.dart';
 
 enum AnnouncementMode {
   entry,
@@ -11,8 +14,6 @@ enum AnnouncementMode {
   special,
   inTrain,
 }
-
-enum AnnouncementLanguage { german, english, french }
 
 extension AnnouncementModeLabel on AnnouncementMode {
   String get label => switch (this) {
@@ -40,14 +41,6 @@ extension AnnouncementModeLabel on AnnouncementMode {
     AnnouncementMode.passing ||
     AnnouncementMode.special ||
     AnnouncementMode.inTrain => false,
-  };
-}
-
-extension AnnouncementLanguageLabel on AnnouncementLanguage {
-  String get label => switch (this) {
-    AnnouncementLanguage.german => 'Deutsch',
-    AnnouncementLanguage.english => 'Englisch',
-    AnnouncementLanguage.french => 'Französisch (nur Sonderansage)',
   };
 }
 
@@ -180,6 +173,7 @@ class AnnouncementBuilder {
     AnnouncementMode.inTrain => InTrainSequence.toAssetPlaylist(
       draft.inTrainSequence,
       selectedStationClip: draft.selectedInTrainStationClip,
+      language: draft.language,
     ),
   };
 

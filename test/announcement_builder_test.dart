@@ -104,6 +104,18 @@ void main() {
     ]);
   });
 
+  test('selects the localized ÖBB Next Stop clip for English In-Train', () {
+    final playlist = AnnouncementBuilder(
+      draft: const AnnouncementDraft(
+        mode: AnnouncementMode.inTrain,
+        language: AnnouncementLanguage.english,
+        inTrainSequence: <String>['oebb_next_halt'],
+      ),
+    ).build();
+
+    expect(playlist, <String>['asset:/oebb_voice/text/oebb_next_stop.opus']);
+  });
+
   test('matches the original Abfertigung playlist exactly', () {
     final playlist = AnnouncementBuilder(
       draft: const AnnouncementDraft(

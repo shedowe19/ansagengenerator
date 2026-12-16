@@ -17,4 +17,26 @@ void main() {
       expect(data.lengthInBytes, greaterThan(0));
     },
   );
+
+  test('loads all ten ÖBB Im-Zug text clips', () async {
+    AnnouncementAudioController.configureCuratedAssetCache();
+    const clips = <String>[
+      'oebb_anschluesse_bahnsteig.opus',
+      'oebb_begruessung.opus',
+      'oebb_gong.opus',
+      'oebb_mind_the_gap.opus',
+      'oebb_naechster_halt.opus',
+      'oebb_next_stop.opus',
+      'oebb_umsteigemoeglichkeit_stadt_regional_fernverkehr.opus',
+      'oebb_umsteigemoeglichkeit_stadt_regionalverkehr.opus',
+      'oebb_umsteigemoeglichkeit_stadtverkehr.opus',
+      'oebb_vorsicht_aus_einsteigen.opus',
+    ];
+    for (final clip in clips) {
+      final data = await AudioCache.instance.loadAsset(
+        'source-android/app/src/main/assets/oebb_voice/text/$clip',
+      );
+      expect(data.lengthInBytes, greaterThan(1000), reason: clip);
+    }
+  });
 }
