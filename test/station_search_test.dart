@@ -41,4 +41,21 @@ void main() {
     expect(index.resolveFile('Koeln Hbf', ''), '8010205.wav');
     expect(index.resolveFile('9999', 'fallback.wav'), '');
   });
+
+  test('passes through safe curated ÖBB station assets only', () {
+    const clip =
+        'asset:/inzug/station_name_only/station_name_oebb_salzburg_hbf.opus';
+    expect(index.resolveFile(clip, ''), clip);
+    expect(
+      index.resolveFile(
+        'asset:/inzug/station_name_only/../outside.opus',
+        'fallback.wav',
+      ),
+      'fallback.wav',
+    );
+    expect(
+      index.resolveFile('asset:/other/clip.opus', 'fallback.wav'),
+      'fallback.wav',
+    );
+  });
 }

@@ -26,4 +26,8 @@ python3 tool/build_station_registers.py
 
 Die bestehenden DB-Stationen (`stations.json`) bleiben unverändert. Für ÖBB- und SBB-Stationen
 wird ein Audioclip-Pfad übernommen, wenn die Offline-Bibliothek einen passenden Clip enthält;
-alle übrigen Einträge bleiben vollständig durchsuchbar, sind aber ohne Audioclip markiert.
+zusätzlich werden die 41 ÖBB-Stimmenclips aus [`data/oebb_voice/`](../oebb_voice/) eingebunden.
+Die fünf im DB-Gebiet liegenden Haltestellen Piding, Hammerau, Ainring, Freilassing Hofham und
+Freilassing werden als zusätzliche ÖBB-Einträge mit `AT`-Kennzeichnung geführt; ihre
+DB-Einträge bleiben unverändert. Alle übrigen Einträge bleiben vollständig durchsuchbar,
+sind aber ohne Audioclip markiert.

@@ -283,6 +283,11 @@ class StationSearchIndex {
   String resolveFile(String raw, String fallback, {StationNetwork? network}) {
     final value = raw.trim();
     if (_isSentinel(value)) return '';
+    if (value.startsWith('asset:/inzug/station_name_only/') &&
+        !value.contains('..')) {
+      final tail = value.substring(value.lastIndexOf('/') + 1);
+      if (RegExp(r'^[a-z0-9][a-z0-9_]*\.opus$').hasMatch(tail)) return value;
+    }
     final normalizedPath = value.replaceAll('\\', '/');
     final tail = normalizedPath.substring(normalizedPath.lastIndexOf('/') + 1);
     if (tail.endsWith('.wav')) return tail;

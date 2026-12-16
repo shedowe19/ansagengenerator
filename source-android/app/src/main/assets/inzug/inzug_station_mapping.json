@@ -2564,5 +2564,251 @@
     "raw": "Zweibrücken-Rosengarten",
     "filepath": "8006682.wav",
     "clip": "station_name_zweibruecken_rosengarten.opus"
+  },
+  {
+    "station": "Piding",
+    "raw": "Piding",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_piding.opus",
+    "clip": "station_name_oebb_piding.opus"
+  },
+  {
+    "station": "Hammerau",
+    "raw": "Hammerau",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_hammerau.opus",
+    "clip": "station_name_oebb_hammerau.opus"
+  },
+  {
+    "station": "Ainring",
+    "raw": "Ainring",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_ainring.opus",
+    "clip": "station_name_oebb_ainring.opus"
+  },
+  {
+    "station": "Freilassing Hofham",
+    "raw": "Freilassing Hofham",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_freilassing_hofham.opus",
+    "clip": "station_name_oebb_freilassing_hofham.opus"
+  },
+  {
+    "station": "Freilassing",
+    "raw": "Freilassing",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_freilassing.opus",
+    "clip": "station_name_oebb_freilassing.opus"
+  },
+  {
+    "station": "Salzburg Liefering",
+    "raw": "Salzburg Liefering",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_salzburg_liefering.opus",
+    "clip": "station_name_oebb_salzburg_liefering.opus"
+  },
+  {
+    "station": "Salzburg Taxham-Europark",
+    "raw": "Salzburg Taxham-Europark",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_salzburg_taxham_europark.opus",
+    "clip": "station_name_oebb_salzburg_taxham_europark.opus"
+  },
+  {
+    "station": "Salzburg Aiglhof",
+    "raw": "Salzburg Aiglhof",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_salzburg_aiglhof.opus",
+    "clip": "station_name_oebb_salzburg_aiglhof.opus"
+  },
+  {
+    "station": "Salzburg Mülln-Altstadt",
+    "raw": "Salzburg Mülln-Altstadt",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_salzburg_muelln_altstadt.opus",
+    "clip": "station_name_oebb_salzburg_muelln_altstadt.opus"
+  },
+  {
+    "station": "Salzburg Hbf",
+    "raw": "Salzburg Hbf",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_salzburg_hbf.opus",
+    "clip": "station_name_oebb_salzburg_hbf.opus"
+  },
+  {
+    "station": "Salzburg Sam",
+    "raw": "Salzburg Sam",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_salzburg_sam.opus",
+    "clip": "station_name_oebb_salzburg_sam.opus"
+  },
+  {
+    "station": "Salzburg Gnigl",
+    "raw": "Salzburg Gnigl",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_salzburg_gnigl.opus",
+    "clip": "station_name_oebb_salzburg_gnigl.opus"
+  },
+  {
+    "station": "Salzburg Parsch",
+    "raw": "Salzburg Parsch",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_salzburg_parsch.opus",
+    "clip": "station_name_oebb_salzburg_parsch.opus"
+  },
+  {
+    "station": "Salzburg Aigen",
+    "raw": "Salzburg Aigen",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_salzburg_aigen.opus",
+    "clip": "station_name_oebb_salzburg_aigen.opus"
+  },
+  {
+    "station": "Salzburg Süd",
+    "raw": "Salzburg Süd",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_salzburg_sued.opus",
+    "clip": "station_name_oebb_salzburg_sued.opus"
+  },
+  {
+    "station": "Elsbethen",
+    "raw": "Elsbethen",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_elsbethen.opus",
+    "clip": "station_name_oebb_elsbethen.opus"
+  },
+  {
+    "station": "Puch Urstein",
+    "raw": "Puch Urstein",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_puch_urstein.opus",
+    "clip": "station_name_oebb_puch_urstein.opus"
+  },
+  {
+    "station": "Puch bei Hallein",
+    "raw": "Puch bei Hallein",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_puch_bei_hallein.opus",
+    "clip": "station_name_oebb_puch_bei_hallein.opus"
+  },
+  {
+    "station": "Oberalm",
+    "raw": "Oberalm",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_oberalm.opus",
+    "clip": "station_name_oebb_oberalm.opus"
+  },
+  {
+    "station": "Hallein",
+    "raw": "Hallein",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_hallein.opus",
+    "clip": "station_name_oebb_hallein.opus"
+  },
+  {
+    "station": "Hallein Burgfried",
+    "raw": "Hallein Burgfried",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_hallein_burgfried.opus",
+    "clip": "station_name_oebb_hallein_burgfried.opus"
+  },
+  {
+    "station": "Bad Vigaun",
+    "raw": "Bad Vigaun",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_bad_vigaun.opus",
+    "clip": "station_name_oebb_bad_vigaun.opus"
+  },
+  {
+    "station": "Kuchl Garnei",
+    "raw": "Kuchl Garnei",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_kuchl_garnei.opus",
+    "clip": "station_name_oebb_kuchl_garnei.opus"
+  },
+  {
+    "station": "Kuchl",
+    "raw": "Kuchl",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_kuchl.opus",
+    "clip": "station_name_oebb_kuchl.opus"
+  },
+  {
+    "station": "Golling-Abtenau",
+    "raw": "Golling-Abtenau",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_golling_abtenau.opus",
+    "clip": "station_name_oebb_golling_abtenau.opus"
+  },
+  {
+    "station": "Tenneck",
+    "raw": "Tenneck",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_tenneck.opus",
+    "clip": "station_name_oebb_tenneck.opus"
+  },
+  {
+    "station": "Werfen",
+    "raw": "Werfen",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_werfen.opus",
+    "clip": "station_name_oebb_werfen.opus"
+  },
+  {
+    "station": "Pfarrwerfen",
+    "raw": "Pfarrwerfen",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_pfarrwerfen.opus",
+    "clip": "station_name_oebb_pfarrwerfen.opus"
+  },
+  {
+    "station": "Bischofshofen",
+    "raw": "Bischofshofen",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_bischofshofen.opus",
+    "clip": "station_name_oebb_bischofshofen.opus"
+  },
+  {
+    "station": "Mitterberghütten",
+    "raw": "Mitterberghütten",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_mitterberghuetten.opus",
+    "clip": "station_name_oebb_mitterberghuetten.opus"
+  },
+  {
+    "station": "St.Johann im Pongau",
+    "raw": "St. Johann i. Pongau",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_st_johann_i_pongau.opus",
+    "clip": "station_name_oebb_st_johann_i_pongau.opus"
+  },
+  {
+    "station": "Schwarzach-St. Veit",
+    "raw": "Schwarzach-St. Veit",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_schwarzach_st_veit.opus",
+    "clip": "station_name_oebb_schwarzach_st_veit.opus"
+  },
+  {
+    "station": "Lend",
+    "raw": "Lend",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_lend.opus",
+    "clip": "station_name_oebb_lend.opus"
+  },
+  {
+    "station": "Eschenau",
+    "raw": "Eschenau",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_eschenau.opus",
+    "clip": "station_name_oebb_eschenau.opus"
+  },
+  {
+    "station": "Taxenbach-Rauris",
+    "raw": "Taxenbach-Rauris",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_taxenbach_rauris.opus",
+    "clip": "station_name_oebb_taxenbach_rauris.opus"
+  },
+  {
+    "station": "Gries im Pinzgau",
+    "raw": "Gries i. Pinzgau",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_gries_i_pinzgau.opus",
+    "clip": "station_name_oebb_gries_i_pinzgau.opus"
+  },
+  {
+    "station": "Bruck-Fusch",
+    "raw": "Bruck-Fusch",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_bruck_fusch.opus",
+    "clip": "station_name_oebb_bruck_fusch.opus"
+  },
+  {
+    "station": "Zell am See",
+    "raw": "Zell am See",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_zell_am_see.opus",
+    "clip": "station_name_oebb_zell_am_see.opus"
+  },
+  {
+    "station": "Maishofen-Saalbach",
+    "raw": "Maishofen-Saalbach",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_maishofen_saalbach.opus",
+    "clip": "station_name_oebb_maishofen_saalbach.opus"
+  },
+  {
+    "station": "Gerling im Pinzgau",
+    "raw": "Gerling i. Pinzgau",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_gerling_i_pinzgau.opus",
+    "clip": "station_name_oebb_gerling_i_pinzgau.opus"
+  },
+  {
+    "station": "Saalfelden",
+    "raw": "Saalfelden",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_saalfelden.opus",
+    "clip": "station_name_oebb_saalfelden.opus"
   }
 ]

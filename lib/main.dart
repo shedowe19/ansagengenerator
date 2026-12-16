@@ -593,14 +593,14 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
   String get _networkSubtitle => switch (_network) {
     StationNetwork.db => 'Deutschland · DB-Stationen und DB-RIL-100-Codes',
     StationNetwork.oebb =>
-      'Österreich · DB640-Verkehrsstationen 2027 und RIL-100 XA',
+      'Österreich · DB640-Verkehrsstationen 2027 inkl. 5 AT-Stationen im DB-Gebiet · RIL-100 XA',
     StationNetwork.sbb => 'Schweiz · DIDOK-Abkürzungen 2026 und RIL-100 XS',
   };
 
   String get _targetSubtitle => switch (_network) {
     StationNetwork.db => 'Bahnhof oder RIL-100-Code eingeben',
     StationNetwork.oebb =>
-      'ÖBB-Verkehrsstation, BST-Code oder RIL-100-Code (XA…)',
+      'ÖBB-Verkehrsstation, BST-Code, AT-Station oder RIL-100-Code (XA…)',
     StationNetwork.sbb =>
       'Schweizer DIDOK-Eintrag, Abkürzung oder RIL-100-Code (XS…)',
   };
@@ -618,7 +618,7 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
       StationNetwork.db =>
         '${data.stationCount} DB-Stationen · ${data.rilCountFor(StationNetwork.db)} RL100-Einträge · ${data.inTrainByFile.length} Im-Zug-Stationen',
       StationNetwork.oebb =>
-        '${data.oebbStationCount} ÖBB-Verkehrsstationen · ${data.rilCountFor(StationNetwork.oebb)} RIL-100-Codes (XA)',
+        '${data.oebbStationCount} ÖBB-/AT-Stationen · ${data.rilCountFor(StationNetwork.oebb)} RIL-100-Codes (XA)',
       StationNetwork.sbb =>
         '${data.sbbStationCount} DIDOK-Einträge · ${data.rilCountFor(StationNetwork.sbb)} RIL-100-Codes (XS)',
     };
@@ -1253,7 +1253,8 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
     subtitle: _dataSubtitle,
     child: const Text(
       'Die Ansicht ist in DB, ÖBB und SBB geteilt. Die Verzeichnisse „ÖBB DB640 Verkehrsstationen 2027“ und „Schweiz DIDOK Abkürzungen 2026“ sind vollständig eingebunden; RIL-100-Codes XA (Österreich) und XS (Schweiz) sind den passenden Bereichen zugeordnet. '
-      'Audioclips werden verwendet, sofern die Offline-Bibliothek einen passenden Stationsclip enthält. '
+      'Im ÖBB-Bereich nutzen 41 Stationen die ÖBB-Stimme von Chris Lohner (Im-Zug-Ansage); die fünf im DB-Gebiet liegenden Haltestellen Piding, Hammerau, Ainring, Freilassing Hofham und Freilassing sind dort zusätzlich mit „AT“ gekennzeichnet. '
+      'Übrige Audioclips werden verwendet, sofern die Offline-Bibliothek einen passenden Stationsclip enthält. '
       'Android nutzt die vollständige Opus-Bibliothek direkt aus dem eingebetteten ZIP64-Asset und kopiert nur benötigte Clips kurz in den Cache. Die Flutter-Zielprojekte für iOS, Web und Desktop enthalten dieselbe UI und Generatorlogik.',
       style: TextStyle(color: Color(0xffbbc7d8)),
     ),

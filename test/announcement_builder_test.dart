@@ -69,6 +69,27 @@ void main() {
     expect(playlist.any((path) => path.contains('9999')), isFalse);
   });
 
+  test('uses an ÖBB station asset directly without archive wrapping', () {
+    const clip =
+        'asset:/inzug/station_name_only/station_name_oebb_salzburg_hbf.opus';
+    final playlist = AnnouncementBuilder(
+      draft: const AnnouncementDraft(
+        mode: AnnouncementMode.entry,
+        language: AnnouncementLanguage.german,
+        targetFile: clip,
+        platform: '1',
+        hour: '18',
+        minute: '59',
+        trainType: 'RE',
+        trainNumbers: <String>['5'],
+      ),
+      stationFileResolver: (raw, fallback) => raw,
+    ).build();
+
+    expect(playlist, contains(clip));
+    expect(playlist.any((path) => path.contains('dt/ziele/')), isFalse);
+  });
+
   test('uses the manual In-Train sequence unchanged', () {
     final playlist = AnnouncementBuilder(
       draft: AnnouncementDraft(

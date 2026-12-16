@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:ansagengenerator/core/announcement_builder.dart';
 import 'package:ansagengenerator/core/station_search.dart';
 import 'package:ansagengenerator/data/station_search_worker.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -26,7 +27,7 @@ void main() {
         .toList(growable: false);
 
     expect(db, hasLength(7178));
-    expect(oebb, hasLength(1055));
+    expect(oebb, hasLength(1060));
     expect(sbb, hasLength(5164));
     expect(
       ril.where((entry) => entry.network == StationNetwork.oebb),
@@ -60,7 +61,11 @@ void main() {
       expect(salzburg.first.title, 'Salzburg Hbf');
       expect(salzburg.first.subtitle, contains('ÖBB'));
       expect(salzburg.first.subtitle, contains('BST Sb'));
-      expect(salzburg.first.filepath, '8100002.wav');
+      expect(salzburg.first.subtitle, contains('ÖBB-Stimme (Im Zug)'));
+      expect(
+        salzburg.first.filepath,
+        'asset:/inzug/station_name_only/station_name_oebb_salzburg_hbf.opus',
+      );
       expect(salzburg.first.hasAudio, isTrue);
 
       final byCode = index.search('Abf H1', network: StationNetwork.oebb);
@@ -71,7 +76,10 @@ void main() {
       final ril = index.search('XASB', network: StationNetwork.oebb);
       expect(ril.first.title, 'Salzburg Hbf');
       expect(ril.first.subtitle, 'RIL-100 XASB · ÖBB');
-      expect(ril.first.filepath, '8100002.wav');
+      expect(
+        ril.first.filepath,
+        'asset:/inzug/station_name_only/station_name_oebb_salzburg_hbf.opus',
+      );
 
       expect(
         index.search('Abfaltersbach', network: StationNetwork.db),
@@ -80,12 +88,19 @@ void main() {
       expect(index.search('XASB', network: StationNetwork.db), isEmpty);
       expect(
         index.resolveFile('Salzburg Hbf', '', network: StationNetwork.oebb),
-        '8100002.wav',
+        'asset:/inzug/station_name_only/station_name_oebb_salzburg_hbf.opus',
       );
       expect(
         index.resolveFile('Abfaltersbach', '', network: StationNetwork.oebb),
         isEmpty,
       );
+
+      final playlist = AnnouncementBuilder(
+        draft: AnnouncementDraft(targetFile: salzburg.first.filepath),
+        stationFileResolver: (raw, fallback) =>
+            index.resolveFile(raw, fallback, network: StationNetwork.oebb),
+      ).build();
+      expect(playlist, contains(salzburg.first.filepath));
     },
   );
 
@@ -114,6 +129,122 @@ void main() {
       expect(ril.first.filepath, '8509002.wav');
 
       expect(index.search('Aarau', network: StationNetwork.db), isEmpty);
+    },
+  );
+
+  test(
+    'adds 41 ÖBB voice clips and AT entries for the five DB-area stops',
+    () async {
+      final index = await loadIndex();
+      Future<List<Map<String, dynamic>>> readObjects(String name) async =>
+          (jsonDecode(await File('$assets/$name').readAsString()) as List)
+              .whereType<Map>()
+              .map((row) => Map<String, dynamic>.from(row))
+              .toList(growable: false);
+
+      final oebbRows = await readObjects('oebb_stations.json');
+      final voiceRows = oebbRows
+          .where(
+            (row) => '${row['filepath']}'.startsWith(
+              'asset:/inzug/station_name_only/station_name_oebb_',
+            ),
+          )
+          .toList();
+      expect(voiceRows, hasLength(41));
+
+      for (final row in voiceRows) {
+        final path = '${row['filepath']}';
+        final clip = path.substring('asset:/inzug/station_name_only/'.length);
+        final file = File('$assets/inzug/station_name_only/$clip');
+        expect(await file.exists(), isTrue, reason: clip);
+        expect(await file.length(), greaterThan(1000), reason: clip);
+      }
+
+      final atRows = voiceRows
+          .where((row) => row['country'] == 'AT')
+          .toList(growable: false);
+      expect(atRows.map((row) => row['station']).toSet(), {
+        'Piding',
+        'Hammerau',
+        'Ainring',
+        'Freilassing Hofham',
+        'Freilassing',
+      });
+      for (final row in atRows) {
+        expect(row['code'], 'AT');
+        expect('${row['id']}', startsWith('oebb:AT:'));
+        expect('${row['subtitle']}', contains('AT'));
+        expect('${row['subtitle']}', contains('ÖBB-Stimme'));
+        expect('${row['detail']}', contains('DB-Gebiet'));
+      }
+
+      final atResults = index.search('AT', network: StationNetwork.oebb);
+      expect(
+        atResults.map((result) => result.title),
+        containsAll(<String>[
+          'Piding',
+          'Hammerau',
+          'Ainring',
+          'Freilassing Hofham',
+          'Freilassing',
+        ]),
+      );
+      expect(
+        index.search('AT', network: StationNetwork.oebb).first.subtitle,
+        contains('AT'),
+      );
+
+      final pidingOebb = index.search('Piding', network: StationNetwork.oebb);
+      expect(
+        pidingOebb.first.filepath,
+        'asset:/inzug/station_name_only/station_name_oebb_piding.opus',
+      );
+      expect(
+        index.findResult(StationNetwork.oebb, 'oebb:AT:8004815')?.title,
+        'Piding',
+      );
+
+      for (final entry in <String, String>{
+        'Piding': '8004815.wav',
+        'Hammerau': '8002570.wav',
+        'Ainring': '8000459.wav',
+        'Freilassing': '8000108.wav',
+      }.entries) {
+        final results = index.search(entry.key, network: StationNetwork.db);
+        expect(results.first.filepath, entry.value, reason: entry.key);
+      }
+      expect(
+        index
+            .search('Freilassing Hofham', network: StationNetwork.db)
+            .where((result) => result.title == 'Freilassing Hofham'),
+        isEmpty,
+      );
+
+      for (final entry in <String, String>{
+        'St.Johann im Pongau': 'station_name_oebb_st_johann_i_pongau.opus',
+        'Gries im Pinzgau': 'station_name_oebb_gries_i_pinzgau.opus',
+        'Gerling im Pinzgau': 'station_name_oebb_gerling_i_pinzgau.opus',
+      }.entries) {
+        expect(
+          index.resolveFile(entry.key, '', network: StationNetwork.oebb),
+          'asset:/inzug/station_name_only/${entry.value}',
+        );
+      }
+
+      final mapping = await readObjects('inzug/inzug_station_mapping.json');
+      final voiceMapping = mapping
+          .where((row) => '${row['clip']}'.startsWith('station_name_oebb_'))
+          .toList(growable: false);
+      expect(voiceMapping, hasLength(41));
+      final voiceFilepaths = voiceRows
+          .map((row) => '${row['filepath']}')
+          .toSet();
+      expect(
+        voiceMapping.every(
+          (row) => voiceFilepaths.contains('${row['filepath']}'),
+        ),
+        isTrue,
+      );
     },
   );
 

@@ -223,7 +223,7 @@ class AnnouncementBuilder {
     _module31(out, '012', '022', '042');
     _train(out, draft.trainType, draft.trainNumbers);
     _von(out);
-    out.add('$_lang/ziele/variante2/tief/$_target');
+    out.add(_ziel('variante2/tief', _target));
     if (draft.continueEnabled) {
       _module31(out, '040', '006', '042');
       _train(out, draft.continueTrain.trainType, draft.continueTrain.numbers);
@@ -285,7 +285,7 @@ class AnnouncementBuilder {
     final onlyUntil = _station(draft.infoOnlyUntil, '');
     if (_hasFile(onlyUntil)) {
       _module31(out, '021', '011', '042');
-      out.add('$_lang/ziele/variante2/tief/$onlyUntil');
+      out.add(_ziel('variante2/tief', onlyUntil));
       _module31(out, '044', '021', '042');
     }
     _halts(out, draft.haltPlus, plus: true);
@@ -369,16 +369,16 @@ class AnnouncementBuilder {
     if (stops.isEmpty) return;
     _module31(out, plus ? '020' : '022', plus ? '037' : '038', '042');
     if (stops.length == 1) {
-      out.add('$_lang/ziele/variante2/tief/${stops.single}');
+      out.add(_ziel('variante2/tief', stops.single));
     } else if (stops.length == 2) {
-      out.add('$_lang/ziele/variante2/hoch/${stops[0]}');
+      out.add(_ziel('variante2/hoch', stops[0]));
       _module31(out, '036', '002', '042');
-      out.add('$_lang/ziele/variante2/tief/${stops[1]}');
+      out.add(_ziel('variante2/tief', stops[1]));
     } else {
-      out.add('$_lang/ziele/variante2/hoch/${stops[0]}');
-      out.add('$_lang/ziele/variante2/hoch/${stops[1]}');
+      out.add(_ziel('variante2/hoch', stops[0]));
+      out.add(_ziel('variante2/hoch', stops[1]));
       _module31(out, '036', '002', '042');
-      out.add('$_lang/ziele/variante2/${plus ? 'tief' : 'hoch'}/${stops[2]}');
+      out.add(_ziel('variante2/${plus ? 'tief' : 'hoch'}', stops[2]));
     }
   }
 
@@ -388,11 +388,11 @@ class AnnouncementBuilder {
     final second = _station(draft.splitSecondTarget, '');
     _module31(out, '045', '030', '042');
     if (draft.splitTwoEnabled && _hasFile(second)) {
-      out.add('$_lang/ziele/variante2/hoch/$first');
+      out.add(_ziel('variante2/hoch', first));
       _module31(out, '036', '002', '042');
-      out.add('$_lang/ziele/variante2/tief/$second');
+      out.add(_ziel('variante2/tief', second));
     } else {
-      out.add('$_lang/ziele/variante2/tief/$first');
+      out.add(_ziel('variante2/tief', first));
     }
     _module31(out, '015', '000', '042');
   }
@@ -417,15 +417,17 @@ class AnnouncementBuilder {
   }) {
     final via = _station(rawVia, '');
     if (_hasFile(via)) {
-      out.add('$_lang/ziele/variante2/hoch/$target');
+      out.add(_ziel('variante2/hoch', target));
       _module31(out, '035', '035', '042');
-      out.add(
-        '$_lang/ziele/${viaVariantOne ? 'variante1' : 'variante2'}/tief/$via',
-      );
+      out.add(_ziel(viaVariantOne ? 'variante1/tief' : 'variante2/tief', via));
     } else {
-      out.add('$_lang/ziele/variante2/tief/$target');
+      out.add(_ziel('variante2/tief', target));
     }
   }
+
+  String _ziel(String variant, String station) => station.startsWith('asset:/')
+      ? station
+      : '$_lang/ziele/$variant/$station';
 
   void _train(List<String> out, String type, List<String> numbers) {
     final safeType = type.trim().isEmpty ? 'ICE' : type.trim().toLowerCase();
