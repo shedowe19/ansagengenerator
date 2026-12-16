@@ -30,7 +30,7 @@ jobs:
         run: python3 tool/offline_archive_parts.py assemble --manifest source-android/app/src/main/assets/offline/ansagengenerator-offline-opus-data.parts.json
 
       - name: Install Flutter stable
-        uses: subosito/flutter-action@fd55f4c5af5b953cc57a2be44cb082c8f6635e8e # v2.21.0
+        uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
         with:
           channel: ${{ env.FLUTTER_CHANNEL }}
           cache: true
@@ -74,7 +74,7 @@ jobs:
           java-version: '21'
 
       - name: Install Flutter stable
-        uses: subosito/flutter-action@fd55f4c5af5b953cc57a2be44cb082c8f6635e8e # v2.21.0
+        uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
         with:
           channel: ${{ env.FLUTTER_CHANNEL }}
           cache: true
@@ -83,7 +83,20 @@ jobs:
         run: flutter pub get
 
       - name: Build debug APK
-        run: flutter build apk --debug
+        shell: bash
+        run: |
+          set -o pipefail
+          for attempt in 1 2 3; do
+            if flutter build apk --debug 2>&1 | tee /tmp/apk-build.log; then
+              exit 0
+            fi
+            if grep -q 'Server returned HTTP response code: 504' /tmp/apk-build.log && [ "$attempt" -lt 3 ]; then
+              rm -rf "$HOME/.gradle/wrapper/dists"
+              sleep 10
+              continue
+            fi
+            exit 1
+          done
 
       - name: Verify APK signature
         shell: bash
@@ -130,7 +143,7 @@ jobs:
             xauth
 
       - name: Install Flutter stable
-        uses: subosito/flutter-action@fd55f4c5af5b953cc57a2be44cb082c8f6635e8e # v2.21.0
+        uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
         with:
           channel: ${{ env.FLUTTER_CHANNEL }}
           cache: true
@@ -142,7 +155,7 @@ jobs:
         run: |
           set -euo pipefail
           url='https://github.com/sk3llo/ffmpeg_kit_flutter/releases/download/8.1.2-audio/ffmpeg-kit-linux-x86_64-audio-8.1.2.tar.gz'
-          expected_sha256='6b01c49cf90d19193317cba84752f2b76150fa4c49b387dbd7f2f237c57b3cfb'
+          expected_sha256='9c1cce49f85167cd7ff393162ede5daf333b455f928a5a5cef52e84f955e428e'
           runtime_root="$RUNNER_TEMP/ffmpeg-kit-audio-8.1.2"
           archive="$RUNNER_TEMP/ffmpeg-kit-linux-x86_64-audio-8.1.2.tar.gz"
           curl --fail --location --retry 3 --retry-all-errors --connect-timeout 20 -o "$archive" "$url"
@@ -182,7 +195,7 @@ jobs:
         run: python tool/offline_archive_parts.py assemble --manifest source-android/app/src/main/assets/offline/ansagengenerator-offline-opus-data.parts.json
 
       - name: Install Flutter stable
-        uses: subosito/flutter-action@fd55f4c5af5b953cc57a2be44cb082c8f6635e8e # v2.21.0
+        uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
         with:
           channel: ${{ env.FLUTTER_CHANNEL }}
           cache: true
@@ -196,7 +209,7 @@ jobs:
         run: |
           $ErrorActionPreference = 'Stop'
           $url = 'https://github.com/sk3llo/ffmpeg_kit_flutter/releases/download/8.1.2-audio/ffmpeg-kit-windows-x86_64-audio-8.1.2.zip'
-          $expectedSha256 = 'dcd9eabb067a3ef34ae8e7c1d01bf06592714978496e3b03c9015d2dc21ea94d'
+          $expectedSha256 = '144d8afd0676a95d90684cc7e7b5d62f0d1df1dd23b58b9b3e317b47939df6d5'
           $runtimeRoot = Join-Path $env:RUNNER_TEMP 'ffmpeg-kit-audio-8.1.2'
           $archive = Join-Path $env:RUNNER_TEMP 'ffmpeg-kit-windows-x86_64-audio-8.1.2.zip'
           Invoke-WebRequest -Uri $url -OutFile $archive
@@ -251,7 +264,7 @@ jobs:
         run: python3 tool/offline_archive_parts.py assemble --manifest source-android/app/src/main/assets/offline/ansagengenerator-offline-opus-data.parts.json
 
       - name: Install Flutter stable
-        uses: subosito/flutter-action@fd55f4c5af5b953cc57a2be44cb082c8f6635e8e # v2.21.0
+        uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
         with:
           channel: ${{ env.FLUTTER_CHANNEL }}
           cache: true
