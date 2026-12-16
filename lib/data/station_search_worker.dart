@@ -11,10 +11,14 @@ class StationSearchPayload {
   const StationSearchPayload({
     required this.stationsJson,
     required this.rilJson,
+    this.oebbStationsJson = '[]',
+    this.sbbStationsJson = '[]',
   });
 
   final String stationsJson;
   final String rilJson;
+  final String oebbStationsJson;
+  final String sbbStationsJson;
 }
 
 /// A single long-lived worker equivalent to the native app's one-thread search
@@ -48,7 +52,7 @@ class StationSearchWorker {
     StationSearchPayload payload,
   ) async {
     final index = StationSearchIndex(
-      stations: _decodeStations(payload.stationsJson),
+      stations: _decodeAllStations(payload),
       rilEntries: _decodeRil(payload.rilJson),
     );
     return StationSearchWorker._inProcess(index);
@@ -65,6 +69,8 @@ class StationSearchWorker {
         'reply': worker._inbox.sendPort,
         'stationsJson': payload.stationsJson,
         'rilJson': payload.rilJson,
+        'oebbStationsJson': payload.oebbStationsJson,
+        'sbbStationsJson': payload.sbbStationsJson,
       },
       debugName: 'station-search',
       errorsAreFatal: true,
@@ -73,7 +79,10 @@ class StationSearchWorker {
     return worker;
   }
 
-  Future<List<StationSearchResult>> search(String query) async {
+  Future<List<StationSearchResult>> search(
+    String query, {
+    StationNetwork network = StationNetwork.db,
+  }) async {
     if (_disposed) {
       throw StateError('Die Stationssuche wurde bereits beendet.');
     }
@@ -81,7 +90,11 @@ class StationSearchWorker {
     if (inProcessIndex != null) {
       // Schedule after the current event so the UI can render its pending state.
       return Future<List<StationSearchResult>>(
-        () => inProcessIndex.search(query, maxResults: _maxResults),
+        () => inProcessIndex.search(
+          query,
+          maxResults: _maxResults,
+          network: network,
+        ),
       );
     }
     await _ready.future;
@@ -93,6 +106,7 @@ class StationSearchWorker {
       'id': requestId,
       'query': query,
       'maxResults': _maxResults,
+      'network': network.name,
     });
     return completion.future;
   }
@@ -135,6 +149,9 @@ class StationSearchWorker {
               subtitle: '${raw['subtitle'] ?? ''}',
               filepath: '${raw['filepath'] ?? ''}',
               score: (raw['score'] as num?)?.toInt() ?? 0,
+              network: stationNetworkFromName(raw['network']),
+              stationId: '${raw['stationId'] ?? ''}',
+              detail: '${raw['detail'] ?? ''}',
             ),
           )
           .toList(growable: false),
@@ -165,7 +182,14 @@ class StationSearchWorker {
 void _workerMain(Map<String, Object?> config) {
   final reply = config['reply']! as SendPort;
   try {
-    final stations = _decodeStations(config['stationsJson'] as String);
+    final stations = _decodeAllStations(
+      StationSearchPayload(
+        stationsJson: config['stationsJson'] as String,
+        rilJson: config['rilJson'] as String,
+        oebbStationsJson: config['oebbStationsJson'] as String,
+        sbbStationsJson: config['sbbStationsJson'] as String,
+      ),
+    );
     final ril = _decodeRil(config['rilJson'] as String);
     final index = StationSearchIndex(stations: stations, rilEntries: ril);
     final inbox = ReceivePort();
@@ -175,9 +199,14 @@ void _workerMain(Map<String, Object?> config) {
       final requestId = message['id'];
       final query = message['query'];
       final maxResults = message['maxResults'];
+      final network = stationNetworkFromName(message['network']);
       if (requestId is! int || query is! String || maxResults is! int) return;
       try {
-        final results = index.search(query, maxResults: maxResults);
+        final results = index.search(
+          query,
+          maxResults: maxResults,
+          network: network,
+        );
         reply.send(<String, Object?>{
           'type': 'results',
           'id': requestId,
@@ -188,6 +217,9 @@ void _workerMain(Map<String, Object?> config) {
                   'subtitle': result.subtitle,
                   'filepath': result.filepath,
                   'score': result.score,
+                  'network': result.network.name,
+                  'stationId': result.stationId,
+                  'detail': result.detail,
                 },
               )
               .toList(growable: false),
@@ -204,10 +236,18 @@ void _workerMain(Map<String, Object?> config) {
   }
 }
 
-List<StationEntry> _decodeStations(String raw) {
+List<StationEntry> _decodeAllStations(StationSearchPayload payload) {
+  return <StationEntry>[
+    ..._decodeStations(payload.stationsJson, 'stations.json'),
+    ..._decodeStations(payload.oebbStationsJson, 'oebb_stations.json'),
+    ..._decodeStations(payload.sbbStationsJson, 'sbb_stations.json'),
+  ];
+}
+
+List<StationEntry> _decodeStations(String raw, String assetName) {
   final decoded = jsonDecode(raw);
   if (decoded is! List) {
-    throw const FormatException('stations.json ist ungültig.');
+    throw FormatException('$assetName ist ungültig.');
   }
   return decoded
       .whereType<Map>()

@@ -66,6 +66,8 @@ flutter:
   assets:
     - source-android/app/src/main/assets/stations.json
     - source-android/app/src/main/assets/ril100.json
+    - source-android/app/src/main/assets/oebb_stations.json
+    - source-android/app/src/main/assets/sbb_stations.json
     - source-android/app/src/main/assets/train_types.json
     - source-android/app/src/main/assets/inzug/inzug_station_mapping.json
     - source-android/app/src/main/assets/inzug/text/

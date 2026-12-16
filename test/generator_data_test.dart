@@ -8,6 +8,8 @@ void main() {
     const assets = <String>[
       'stations.json',
       'ril100.json',
+      'oebb_stations.json',
+      'sbb_stations.json',
       'train_types.json',
       'inzug/inzug_station_mapping.json',
     ];

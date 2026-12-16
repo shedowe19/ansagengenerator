@@ -86,6 +86,7 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
   bool _suppressSearch = false;
   List<StationSearchResult> _results = const <StationSearchResult>[];
   StationSearchResult? _selected;
+  StationNetwork _network = StationNetwork.db;
   AnnouncementMode _mode = AnnouncementMode.entry;
   AnnouncementLanguage _language = AnnouncementLanguage.german;
   String _trainType = 'ICE';
@@ -190,18 +191,24 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
       _searchError = null;
     });
     if (query.isEmpty) return;
+    final network = _network;
     _searchDebounce = Timer(const Duration(milliseconds: 180), () {
-      unawaited(_runSearch(generation, query));
+      unawaited(_runSearch(generation, query, network));
     });
   }
 
-  Future<void> _runSearch(int generation, String query) async {
+  Future<void> _runSearch(
+    int generation,
+    String query,
+    StationNetwork network,
+  ) async {
     final worker = _searchWorker;
     if (worker == null) return;
     try {
-      final results = await worker.search(query);
+      final results = await worker.search(query, network: network);
       if (!mounted ||
           generation != _searchGeneration ||
+          network != _network ||
           query != _search.text.trim()) {
         return;
       }
@@ -210,7 +217,9 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
         _searchPending = false;
       });
     } catch (error) {
-      if (!mounted || generation != _searchGeneration) return;
+      if (!mounted || generation != _searchGeneration || network != _network) {
+        return;
+      }
       setState(() {
         _searchPending = false;
         _searchError = error;
@@ -231,7 +240,25 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
     });
   }
 
+  void _switchNetwork(StationNetwork network) {
+    if (network == _network) return;
+    ++_searchGeneration;
+    _searchDebounce?.cancel();
+    _suppressSearch = true;
+    _search.clear();
+    _suppressSearch = false;
+    setState(() {
+      _network = network;
+      _selected = null;
+      _results = const <StationSearchResult>[];
+      _searchPending = false;
+      _searchError = null;
+    });
+  }
+
   String get _selectedTitle => _selected == null ? '' : _selected!.title;
+
+  int get _networkStationCount => _data?.stationCountFor(_network) ?? 0;
 
   AnnouncementDraft _draft() {
     final connections = <ConnectionDraft>[];
@@ -320,12 +347,27 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
 
   List<String> _playlist() => AnnouncementBuilder(
     draft: _draft(),
-    stationFileResolver: _data?.index.resolveFile,
+    stationFileResolver: _data == null
+        ? null
+        : (raw, fallback) =>
+              _data!.index.resolveFile(raw, fallback, network: _network),
   ).build();
+
+  bool get _selectedNeedsAudio =>
+      _mode != AnnouncementMode.inTrain &&
+      _mode.requiresTrainDetails &&
+      _selected != null &&
+      !_selected!.hasAudio;
 
   Future<void> _play() async {
     if (_mode != AnnouncementMode.inTrain && _selected == null) {
       _notice('Bitte zuerst einen Zielbahnhof auswählen.');
+      return;
+    }
+    if (_selectedNeedsAudio) {
+      _notice(
+        'Für $_selectedTitle ist kein Audioclip in der Offline-Bibliothek vorhanden.',
+      );
       return;
     }
     if (_mode == AnnouncementMode.inTrain && _inTrainSequence.isEmpty) {
@@ -348,6 +390,12 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
   Future<void> _export() async {
     if (_mode != AnnouncementMode.inTrain && _selected == null) {
       _notice('Bitte zuerst einen Zielbahnhof auswählen.');
+      return;
+    }
+    if (_selectedNeedsAudio) {
+      _notice(
+        'Für $_selectedTitle ist kein Audioclip in der Offline-Bibliothek vorhanden.',
+      );
       return;
     }
     try {
@@ -388,6 +436,8 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
     'title': '${_mode.label}${_selected == null ? '' : ' · $_selectedTitle'}',
     'mode': _mode.index,
     'language': _language.index,
+    'network': _network.name,
+    'stationId': _selected?.stationId ?? '',
     'target': _selected?.filepath ?? '',
     'platform': _platform.text,
     'hour': _hour.text,
@@ -405,21 +455,27 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
     if (data == null) return;
     final mode = int.tryParse('${preset['mode']}') ?? 0;
     final language = int.tryParse('${preset['language']}') ?? 0;
+    final network = stationNetworkFromName(preset['network']);
+    final stationId = '${preset['stationId'] ?? ''}';
     final filepath = '${preset['target'] ?? ''}';
-    final station = data.index.findByFile(filepath);
+    final selected =
+        data.index.findResult(
+          network,
+          stationId.isNotEmpty ? stationId : filepath,
+        ) ??
+        (network == StationNetwork.db
+            ? data.index.findResult(StationNetwork.db, filepath)
+            : null);
     setState(() {
+      _network = network;
+      _results = const <StationSearchResult>[];
+      _searchPending = false;
+      _searchError = null;
       _mode = AnnouncementMode
           .values[mode.clamp(0, AnnouncementMode.values.length - 1)];
       _language = AnnouncementLanguage
           .values[language.clamp(0, AnnouncementLanguage.values.length - 1)];
-      _selected = station == null
-          ? null
-          : StationSearchResult(
-              title: station.name,
-              subtitle: 'IBNR ${station.ibnr}',
-              filepath: station.filepath,
-              score: 0,
-            );
+      _selected = selected;
       _platform.text = '${preset['platform'] ?? '1'}';
       _hour.text = '${preset['hour'] ?? '18'}';
       _minute.text = '${preset['minute'] ?? '59'}';
@@ -533,44 +589,112 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
     ),
   );
 
+  String get _networkSubtitle => switch (_network) {
+    StationNetwork.db => 'Deutschland · DB-Stationen und DB-RIL-100-Codes',
+    StationNetwork.oebb =>
+      'Österreich · DB640-Verkehrsstationen 2027 und RIL-100 XA',
+    StationNetwork.sbb => 'Schweiz · DIDOK-Abkürzungen 2026 und RIL-100 XS',
+  };
+
+  String get _targetSubtitle => switch (_network) {
+    StationNetwork.db => 'Bahnhof oder RIL-100-Code eingeben',
+    StationNetwork.oebb =>
+      'ÖBB-Verkehrsstation, BST-Code oder RIL-100-Code (XA…)',
+    StationNetwork.sbb =>
+      'Schweizer DIDOK-Eintrag, Abkürzung oder RIL-100-Code (XS…)',
+  };
+
+  String get _searchHint => switch (_network) {
+    StationNetwork.db => 'z. B. KASZ, Köln Hbf oder Cottbus',
+    StationNetwork.oebb => 'z. B. Salzburg Hbf, Sb oder XASB',
+    StationNetwork.sbb => 'z. B. Zürich HB, ZUE oder XSZH',
+  };
+
+  String get _dataSubtitle {
+    final data = _data;
+    if (data == null) return 'Lokale Daten werden geladen …';
+    return switch (_network) {
+      StationNetwork.db =>
+        '${data.stationCount} DB-Stationen · ${data.rilCountFor(StationNetwork.db)} RL100-Einträge · ${data.inTrainByFile.length} Im-Zug-Stationen',
+      StationNetwork.oebb =>
+        '${data.oebbStationCount} ÖBB-Verkehrsstationen · ${data.rilCountFor(StationNetwork.oebb)} RIL-100-Codes (XA)',
+      StationNetwork.sbb =>
+        '${data.sbbStationCount} DIDOK-Einträge · ${data.rilCountFor(StationNetwork.sbb)} RIL-100-Codes (XS)',
+    };
+  }
+
   Widget _hero() => Card(
     child: Padding(
       padding: const EdgeInsets.all(16),
-      child: Row(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: <Widget>[
-          CircleAvatar(
-            backgroundColor: Theme.of(context).colorScheme.primary,
-            child: const Icon(Icons.volume_up_outlined),
-          ),
-          const SizedBox(width: 12),
-          const Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: <Widget>[
-                Text(
-                  'Ansagengenerator',
-                  style: TextStyle(fontSize: 22, fontWeight: FontWeight.w700),
+          Row(
+            children: <Widget>[
+              CircleAvatar(
+                backgroundColor: Theme.of(context).colorScheme.primary,
+                child: const Icon(Icons.volume_up_outlined),
+              ),
+              const SizedBox(width: 12),
+              const Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: <Widget>[
+                    FittedBox(
+                      fit: BoxFit.scaleDown,
+                      alignment: Alignment.centerLeft,
+                      child: Text(
+                        'Ansagengenerator',
+                        style: TextStyle(
+                          fontSize: 22,
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
+                    ),
+                    SizedBox(height: 3),
+                    Text('Ziel wählen · Ansage konfigurieren · abspielen'),
+                  ],
                 ),
-                SizedBox(height: 3),
-                Text('Ziel wählen · Ansage konfigurieren · abspielen'),
-              ],
-            ),
+              ),
+              _data == null
+                  ? const SizedBox(
+                      width: 20,
+                      height: 20,
+                      child: CircularProgressIndicator(strokeWidth: 2),
+                    )
+                  : Chip(label: Text('$_networkStationCount Ziele')),
+            ],
           ),
-          _data == null
-              ? const SizedBox(
-                  width: 20,
-                  height: 20,
-                  child: CircularProgressIndicator(strokeWidth: 2),
+          const SizedBox(height: 14),
+          SegmentedButton<StationNetwork>(
+            segments: StationNetwork.values
+                .map(
+                  (network) => ButtonSegment<StationNetwork>(
+                    value: network,
+                    label: Text(network.label),
+                  ),
                 )
-              : Chip(label: Text('${_data!.stationCount} Ziele')),
+                .toList(growable: false),
+            selected: <StationNetwork>{_network},
+            showSelectedIcon: false,
+            style: const ButtonStyle(visualDensity: VisualDensity.compact),
+            onSelectionChanged: (selection) => _switchNetwork(selection.first),
+          ),
+          const SizedBox(height: 8),
+          Text(
+            _networkSubtitle,
+            style: const TextStyle(color: Color(0xffbbc7d8)),
+          ),
         ],
       ),
     ),
   );
 
   Widget _targetCard() => _card(
-    title: 'Zielbahnhof',
-    subtitle: 'Bahnhof oder RIL-100-Code eingeben',
+    title: _network == StationNetwork.db
+        ? 'Zielbahnhof'
+        : 'Zielbahnhof · ${_network.label}',
+    subtitle: _targetSubtitle,
     child: Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
@@ -579,7 +703,7 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
           enabled: _data != null && _searchWorker != null,
           decoration: InputDecoration(
             labelText: 'Suchen',
-            hintText: 'z. B. KASZ, Köln Hbf oder Cottbus',
+            hintText: _searchHint,
             suffixIcon: _search.text.isEmpty
                 ? null
                 : IconButton(
@@ -599,7 +723,32 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
                 color: Color(0xff10b981),
               ),
               title: Text(_selected!.title),
-              subtitle: Text(_selected!.subtitle),
+              subtitle: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: <Widget>[
+                  Text(_selected!.subtitle),
+                  if (_selected!.detail.isNotEmpty)
+                    Text(
+                      _selected!.detail,
+                      style: const TextStyle(
+                        color: Color(0xff9aa9bf),
+                        fontSize: 12,
+                      ),
+                    ),
+                  if (!_selected!.hasAudio)
+                    const Padding(
+                      padding: EdgeInsets.only(top: 4),
+                      child: Text(
+                        'Kein Audioclip in der Offline-Bibliothek vorhanden.',
+                        style: TextStyle(
+                          color: Color(0xfff59e0b),
+                          fontSize: 12,
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                    ),
+                ],
+              ),
               trailing: IconButton(
                 icon: const Icon(Icons.close),
                 onPressed: () => setState(() => _selected = null),
@@ -629,7 +778,18 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
               dense: true,
               leading: const Icon(Icons.train_outlined),
               title: Text(result.title),
-              subtitle: Text(result.subtitle),
+              subtitle: Text(
+                result.detail.isEmpty
+                    ? result.subtitle
+                    : '${result.subtitle}\n${result.detail}',
+              ),
+              isThreeLine: result.detail.isNotEmpty,
+              trailing: result.network != StationNetwork.db && !result.hasAudio
+                  ? const Tooltip(
+                      message: 'Kein Audioclip vorhanden',
+                      child: Icon(Icons.volume_off_outlined, size: 18),
+                    )
+                  : null,
               onTap: () => _select(result),
             ),
           ),
@@ -638,9 +798,11 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
             _search.text.trim().isNotEmpty &&
             _results.isEmpty &&
             _searchError == null)
-          const Padding(
-            padding: EdgeInsets.only(top: 8),
-            child: Text('Keine passenden Stationen oder RL100-Codes.'),
+          Padding(
+            padding: const EdgeInsets.only(top: 8),
+            child: Text(
+              'Keine passenden Stationen oder RIL-100-Codes für ${_network.label}.',
+            ),
           ),
         if (_searchError != null)
           Padding(
@@ -1087,12 +1249,11 @@ class _GeneratorScreenState extends State<GeneratorScreen> {
 
   Widget _dataCard() => _card(
     title: 'App & Daten',
-    subtitle: _data == null
-        ? 'Lokale Daten werden geladen …'
-        : '${_data!.rilCount} RL100-Einträge · ${_data!.inTrainByFile.length} Im-Zug-Stationen',
+    subtitle: _dataSubtitle,
     child: const Text(
-      'Android nutzt die vollständige Opus-Bibliothek direkt aus dem eingebetteten ZIP64-Asset und kopiert nur benötigte Clips kurz in den Cache. '
-      'Die Flutter-Zielprojekte für iOS, Web und Desktop enthalten dieselbe UI und Generatorlogik; für die komplette historische Offline-Bibliothek benötigen diese Plattformen einen gleichartigen lokalen Datenpaket-Adapter.',
+      'Die Ansicht ist in DB, ÖBB und SBB geteilt. Die Verzeichnisse „ÖBB DB640 Verkehrsstationen 2027“ und „Schweiz DIDOK Abkürzungen 2026“ sind vollständig eingebunden; RIL-100-Codes XA (Österreich) und XS (Schweiz) sind den passenden Bereichen zugeordnet. '
+      'Audioclips werden verwendet, sofern die Offline-Bibliothek einen passenden Stationsclip enthält. '
+      'Android nutzt die vollständige Opus-Bibliothek direkt aus dem eingebetteten ZIP64-Asset und kopiert nur benötigte Clips kurz in den Cache. Die Flutter-Zielprojekte für iOS, Web und Desktop enthalten dieselbe UI und Generatorlogik.',
       style: TextStyle(color: Color(0xffbbc7d8)),
     ),
   );
