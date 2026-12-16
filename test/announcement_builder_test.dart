@@ -104,16 +104,18 @@ void main() {
     ]);
   });
 
-  test('selects the localized ÖBB Next Stop clip for English In-Train', () {
+  test('plays Nächster Halt and Next Stop independently in one playlist', () {
     final playlist = AnnouncementBuilder(
       draft: const AnnouncementDraft(
         mode: AnnouncementMode.inTrain,
-        language: AnnouncementLanguage.english,
-        inTrainSequence: <String>['oebb_next_halt'],
+        inTrainSequence: <String>['oebb_naechster_halt', 'oebb_next_stop'],
       ),
     ).build();
 
-    expect(playlist, <String>['asset:/oebb_voice/text/oebb_next_stop.opus']);
+    expect(playlist, <String>[
+      'asset:/oebb_voice/text/oebb_naechster_halt.opus',
+      'asset:/oebb_voice/text/oebb_next_stop.opus',
+    ]);
   });
 
   test('matches the original Abfertigung playlist exactly', () {

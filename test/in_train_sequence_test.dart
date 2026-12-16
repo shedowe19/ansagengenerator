@@ -227,19 +227,21 @@ void main() {
   );
 
   test('separates Im-Zug blocks by DB, ÖBB and SBB', () {
-    expect(InTrainSequence.labelsFor(StationNetwork.db), hasLength(19));
-    expect(InTrainSequence.labelsFor(StationNetwork.sbb), isEmpty);
-    expect(InTrainSequence.labelsFor(StationNetwork.oebb), <String>[
+    const oebbLabels = <String>[
       'Gong',
       'Begrüßung',
       'Nächster Halt',
+      'Next Stop',
       'Anschlüsse (Bahnsteig)',
       'Umsteigemöglichkeit (Stadtverkehr)',
       'Umsteigemöglichkeit (Stadt- und Regionalverkehr)',
       'Umsteigemöglichkeit (Stadt-, Regional- und Fernverkehr)',
       'Vorsicht (Aus- und Einsteigen)',
       'Mind the Gap',
-    ]);
+    ];
+    expect(InTrainSequence.labelsFor(StationNetwork.db), hasLength(19));
+    expect(InTrainSequence.labelsFor(StationNetwork.sbb), isEmpty);
+    expect(InTrainSequence.labelsFor(StationNetwork.oebb), oebbLabels);
 
     expect(
       InTrainSequence.languagesFor(StationNetwork.db),
@@ -261,17 +263,7 @@ void main() {
         StationNetwork.oebb,
         language: AnnouncementLanguage.english,
       ),
-      <String>[
-        'Gong',
-        'Begrüßung',
-        'Next Stop',
-        'Anschlüsse (Bahnsteig)',
-        'Umsteigemöglichkeit (Stadtverkehr)',
-        'Umsteigemöglichkeit (Stadt- und Regionalverkehr)',
-        'Umsteigemöglichkeit (Stadt-, Regional- und Fernverkehr)',
-        'Vorsicht (Aus- und Einsteigen)',
-        'Mind the Gap',
-      ],
+      oebbLabels,
     );
     expect(
       InTrainSequence.labelsFor(
@@ -305,15 +297,11 @@ void main() {
     );
     expect(
       InTrainSequence.idForLabel('Nächster Halt', network: StationNetwork.oebb),
-      'oebb_next_halt',
+      'oebb_naechster_halt',
     );
     expect(
-      InTrainSequence.idForLabel(
-        'Next Stop',
-        network: StationNetwork.oebb,
-        language: AnnouncementLanguage.english,
-      ),
-      'oebb_next_halt',
+      InTrainSequence.idForLabel('Next Stop', network: StationNetwork.oebb),
+      'oebb_next_stop',
     );
     expect(
       InTrainSequence.idForLabel(
@@ -341,7 +329,14 @@ void main() {
       isFalse,
     );
     expect(
-      InTrainSequence.isKnown('oebb_next_halt', network: StationNetwork.oebb),
+      InTrainSequence.isKnown(
+        'oebb_naechster_halt',
+        network: StationNetwork.oebb,
+      ),
+      isTrue,
+    );
+    expect(
+      InTrainSequence.isKnown('oebb_next_stop', network: StationNetwork.oebb),
       isTrue,
     );
     expect(
@@ -352,22 +347,17 @@ void main() {
       isTrue,
     );
     expect(
-      InTrainSequence.isKnown('oebb_next_halt', network: StationNetwork.db),
+      InTrainSequence.isKnown('oebb_next_stop', network: StationNetwork.db),
       isFalse,
     );
-    expect(InTrainSequence.labelForId('oebb_next_halt'), 'Nächster Halt');
-    expect(
-      InTrainSequence.labelForId(
-        'oebb_next_halt',
-        language: AnnouncementLanguage.english,
-      ),
-      'Next Stop',
-    );
+    expect(InTrainSequence.labelForId('oebb_naechster_halt'), 'Nächster Halt');
+    expect(InTrainSequence.labelForId('oebb_next_stop'), 'Next Stop');
     expect(
       InTrainSequence.toAssetPlaylist(<String>[
         'oebb_gong',
         'oebb_begruessung',
-        'oebb_next_halt',
+        'oebb_naechster_halt',
+        'oebb_next_stop',
         'oebb_anschluesse_bahnsteig',
         'oebb_umsteigemoeglichkeit_stadtverkehr',
         'oebb_umsteigemoeglichkeit_stadt_regionalverkehr',
@@ -379,6 +369,7 @@ void main() {
         'asset:/oebb_voice/text/oebb_gong.opus',
         'asset:/oebb_voice/text/oebb_begruessung.opus',
         'asset:/oebb_voice/text/oebb_naechster_halt.opus',
+        'asset:/oebb_voice/text/oebb_next_stop.opus',
         'asset:/oebb_voice/text/oebb_anschluesse_bahnsteig.opus',
         'asset:/oebb_voice/text/oebb_umsteigemoeglichkeit_stadtverkehr.opus',
         'asset:/oebb_voice/text/oebb_umsteigemoeglichkeit_stadt_regionalverkehr.opus',
@@ -389,15 +380,18 @@ void main() {
     );
     expect(
       InTrainSequence.toAssetPlaylist(
-        <String>['oebb_next_halt'],
+        <String>['oebb_naechster_halt', 'oebb_next_stop'],
         selectedStationClip: '',
         language: AnnouncementLanguage.english,
       ),
-      <String>['asset:/oebb_voice/text/oebb_next_stop.opus'],
+      <String>[
+        'asset:/oebb_voice/text/oebb_naechster_halt.opus',
+        'asset:/oebb_voice/text/oebb_next_stop.opus',
+      ],
     );
     expect(
       InTrainSequence.toAssetPlaylist(
-        <String>['oebb_anschluesse_bahnsteig', 'oebb_next_halt'],
+        <String>['oebb_anschluesse_bahnsteig', 'oebb_next_stop'],
         selectedStationClip: '',
         language: AnnouncementLanguage.english,
       ),

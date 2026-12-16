@@ -2,40 +2,11 @@ import 'announcement_language.dart';
 import 'station_search.dart';
 
 /// One selectable Im-Zug announcement block with its bundled Opus asset.
-///
-/// A block can carry language variants (for example „Nächster Halt“ in German
-/// and „Next Stop“ in English). Block IDs stay stable across languages so a
-/// sequence item resolves to the matching clip for the selected language.
 class _InTrainBlock {
-  const _InTrainBlock(
-    this.germanLabel,
-    this.germanAsset, {
-    this.englishLabel,
-    this.englishAsset,
-  });
+  const _InTrainBlock(this.label, this.assetPath);
 
-  final String germanLabel;
-  final String germanAsset;
-  final String? englishLabel;
-  final String? englishAsset;
-
-  String? labelFor(AnnouncementLanguage language) => switch (language) {
-    AnnouncementLanguage.german => germanLabel,
-    AnnouncementLanguage.english => englishLabel,
-    AnnouncementLanguage.french => null,
-  };
-
-  String? assetFor(AnnouncementLanguage language) => switch (language) {
-    AnnouncementLanguage.german => germanAsset,
-    AnnouncementLanguage.english => englishAsset,
-    AnnouncementLanguage.french => null,
-  };
-
-  Iterable<AnnouncementLanguage> get languages => <AnnouncementLanguage>[
-    AnnouncementLanguage.german,
-    if (englishLabel != null && englishAsset != null)
-      AnnouncementLanguage.english,
-  ];
+  final String label;
+  final String assetPath;
 }
 
 /// Pure mapping for freely ordered, bundled Im-Zug announcement atoms.
@@ -128,11 +99,13 @@ abstract final class InTrainSequence {
       'Begrüßung',
       'asset:/oebb_voice/text/oebb_begruessung.opus',
     ),
-    'oebb_next_halt': _InTrainBlock(
+    'oebb_naechster_halt': _InTrainBlock(
       'Nächster Halt',
       'asset:/oebb_voice/text/oebb_naechster_halt.opus',
-      englishLabel: 'Next Stop',
-      englishAsset: 'asset:/oebb_voice/text/oebb_next_stop.opus',
+    ),
+    'oebb_next_stop': _InTrainBlock(
+      'Next Stop',
+      'asset:/oebb_voice/text/oebb_next_stop.opus',
     ),
     'oebb_anschluesse_bahnsteig': _InTrainBlock(
       'Anschlüsse (Bahnsteig)',
@@ -176,26 +149,25 @@ abstract final class InTrainSequence {
 
   static final Set<String> _gongAssetPaths = _blocksByNetwork.values
       .expand((blocks) => blocks.values)
-      .where((block) => block.germanLabel == 'Gong')
-      .map((block) => block.germanAsset)
+      .where((block) => block.label == 'Gong')
+      .map((block) => block.assetPath)
       .toSet();
 
   static List<String> get labels => labelsFor(StationNetwork.db);
 
-  static List<AnnouncementLanguage> languagesFor(StationNetwork network) {
-    final blocks = _blocksByNetwork[network];
-    if (blocks == null || blocks.isEmpty) {
-      return const <AnnouncementLanguage>[AnnouncementLanguage.german];
-    }
-    final supported = <AnnouncementLanguage>{};
-    for (final block in blocks.values) {
-      supported.addAll(block.languages);
-    }
-    return <AnnouncementLanguage>[
-      for (final language in AnnouncementLanguage.values)
-        if (supported.contains(language)) language,
-    ];
-  }
+  static List<AnnouncementLanguage> languagesFor(StationNetwork network) =>
+      switch (network) {
+        StationNetwork.db => const <AnnouncementLanguage>[
+          AnnouncementLanguage.german,
+        ],
+        StationNetwork.oebb => const <AnnouncementLanguage>[
+          AnnouncementLanguage.german,
+          AnnouncementLanguage.english,
+        ],
+        StationNetwork.sbb => const <AnnouncementLanguage>[
+          AnnouncementLanguage.german,
+        ],
+      };
 
   static List<String> labelsFor(
     StationNetwork network, {
@@ -204,10 +176,7 @@ abstract final class InTrainSequence {
     final blocks = _blocksByNetwork[network];
     if (blocks == null || blocks.isEmpty) return const <String>[];
     if (!languagesFor(network).contains(language)) return const <String>[];
-    return <String>[
-      for (final block in blocks.values)
-        block.labelFor(language) ?? block.germanLabel,
-    ];
+    return blocks.values.map((block) => block.label).toList(growable: false);
   }
 
   static String stationItem(String stationClip) {
@@ -289,12 +258,11 @@ abstract final class InTrainSequence {
     StationNetwork network = StationNetwork.db,
     AnnouncementLanguage language = AnnouncementLanguage.german,
   }) {
+    if (!languagesFor(network).contains(language)) return null;
     final blocks = _blocksByNetwork[network];
     if (blocks != null) {
       for (final entry in blocks.entries) {
-        final blockLabel =
-            entry.value.labelFor(language) ?? entry.value.germanLabel;
-        if (blockLabel == label) return entry.key;
+        if (entry.value.label == label) return entry.key;
       }
     }
     return network == StationNetwork.db ? _labelAliases[label] : null;
@@ -306,10 +274,7 @@ abstract final class InTrainSequence {
   }) {
     if (isStationItem(id)) return 'Station in Wiedergabeliste';
     final block = _blockFor(_canonicalBlockId(id));
-    if (block == null) return 'Unbekannter Baustein';
-    return block.labelFor(language) ??
-        block.labelFor(AnnouncementLanguage.german) ??
-        'Unbekannter Baustein';
+    return block?.label ?? 'Unbekannter Baustein';
   }
 
   static List<String> toAssetPlaylist(
@@ -338,13 +303,7 @@ abstract final class InTrainSequence {
       if (block == null) {
         throw ArgumentError('Unbekannter Im-Zug-Baustein: $blockId');
       }
-      final asset =
-          block.assetFor(language) ??
-          block.assetFor(AnnouncementLanguage.german);
-      if (asset == null) {
-        throw ArgumentError('Unbekannter Im-Zug-Baustein: $blockId');
-      }
-      output.add(asset);
+      output.add(block.assetPath);
     }
     return output;
   }
