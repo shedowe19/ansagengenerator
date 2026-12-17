@@ -18,16 +18,20 @@ void main() {
     },
   );
 
-  test('loads all eleven ÖBB Im-Zug text clips', () async {
+  test('loads all fifteen ÖBB Im-Zug text clips', () async {
     AnnouncementAudioController.configureCuratedAssetCache();
     const clips = <String>[
       'oebb_anschluesse_bahnsteig.opus',
+      'oebb_ausstieg_links.opus',
+      'oebb_ausstieg_rechts.opus',
       'oebb_begruessung.opus',
       'oebb_gong.opus',
+      'oebb_kurzfristige_streckensperre_stoerung_bus.opus',
       'oebb_mind_the_gap.opus',
       'oebb_naechster_halt.opus',
       'oebb_next_stop.opus',
       'oebb_niveauunterschied_bahnsteigkante.opus',
+      'oebb_schienenersatzverkehr_bauarbeiten.opus',
       'oebb_umsteigemoeglichkeit_stadt_regional_fernverkehr.opus',
       'oebb_umsteigemoeglichkeit_stadt_regionalverkehr.opus',
       'oebb_umsteigemoeglichkeit_stadtverkehr.opus',

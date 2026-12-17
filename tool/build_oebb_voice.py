@@ -26,12 +26,20 @@ VOICE_TEXT_ASSET_DIR = ASSET_DIR / "oebb_voice" / "text"
 
 OEBB_TEXT_CLIPS = {
     "Anschlüsse (Bahnsteig)": "oebb_anschluesse_bahnsteig.opus",
+    "Ausstieg (links)": "oebb_ausstieg_links.opus",
+    "Ausstieg (rechts)": "oebb_ausstieg_rechts.opus",
     "Begrüßung": "oebb_begruessung.opus",
     "Gong": "oebb_gong.opus",
+    "Kurzfristige Streckensperre - Störung (mit Umstieg auf Bus)": (
+        "oebb_kurzfristige_streckensperre_stoerung_bus.opus"
+    ),
     "Mind the Gap": "oebb_mind_the_gap.opus",
     "Nächster Halt": "oebb_naechster_halt.opus",
     "Niveauunterschied (Bahnsteigkante)": (
         "oebb_niveauunterschied_bahnsteigkante.opus"
+    ),
+    "Schienenersatzverkehr (SEV) wegen Bauarbeiten": (
+        "oebb_schienenersatzverkehr_bauarbeiten.opus"
     ),
     "Next Stop": "oebb_next_stop.opus",
     "Umsteigemöglichkeit (Stadt-, Regional- und Fernverkehr)": (

@@ -132,156 +132,181 @@ void main() {
     },
   );
 
-  test(
-    'adds 111 ÖBB voice clips and AT entries for the five DB-area stops',
-    () async {
-      final index = await loadIndex();
-      Future<List<Map<String, dynamic>>> readObjects(String name) async =>
-          (jsonDecode(await File('$assets/$name').readAsString()) as List)
-              .whereType<Map>()
-              .map((row) => Map<String, dynamic>.from(row))
-              .toList(growable: false);
+  test('adds 148 ÖBB voice clips and AT entries for the five DB-area stops', () async {
+    final index = await loadIndex();
+    Future<List<Map<String, dynamic>>> readObjects(String name) async =>
+        (jsonDecode(await File('$assets/$name').readAsString()) as List)
+            .whereType<Map>()
+            .map((row) => Map<String, dynamic>.from(row))
+            .toList(growable: false);
 
-      final oebbRows = await readObjects('oebb_stations.json');
-      final voiceRows = oebbRows
-          .where(
-            (row) => '${row['filepath']}'.startsWith(
-              'asset:/inzug/station_name_only/station_name_oebb_',
-            ),
-          )
-          .toList();
-      expect(voiceRows, hasLength(111));
+    final oebbRows = await readObjects('oebb_stations.json');
+    final voiceRows = oebbRows
+        .where(
+          (row) => '${row['filepath']}'.startsWith(
+            'asset:/inzug/station_name_only/station_name_oebb_',
+          ),
+        )
+        .toList();
+    expect(voiceRows, hasLength(148));
 
-      for (final row in voiceRows) {
-        final path = '${row['filepath']}';
-        final clip = path.substring('asset:/inzug/station_name_only/'.length);
-        final file = File('$assets/inzug/station_name_only/$clip');
-        expect(await file.exists(), isTrue, reason: clip);
-        expect(await file.length(), greaterThan(1000), reason: clip);
-      }
+    for (final row in voiceRows) {
+      final path = '${row['filepath']}';
+      final clip = path.substring('asset:/inzug/station_name_only/'.length);
+      final file = File('$assets/inzug/station_name_only/$clip');
+      expect(await file.exists(), isTrue, reason: clip);
+      expect(await file.length(), greaterThan(1000), reason: clip);
+    }
 
-      final atRows = voiceRows
-          .where((row) => row['country'] == 'AT')
-          .toList(growable: false);
-      expect(atRows.map((row) => row['station']).toSet(), {
+    final atRows = voiceRows
+        .where((row) => row['country'] == 'AT')
+        .toList(growable: false);
+    expect(atRows.map((row) => row['station']).toSet(), {
+      'Piding',
+      'Hammerau',
+      'Ainring',
+      'Freilassing Hofham',
+      'Freilassing',
+    });
+    for (final row in atRows) {
+      expect(row['code'], 'AT');
+      expect('${row['id']}', startsWith('oebb:AT:'));
+      expect('${row['subtitle']}', contains('AT'));
+      expect('${row['subtitle']}', contains('ÖBB-Stimme'));
+      expect('${row['detail']}', contains('DB-Gebiet'));
+    }
+
+    final atResults = index.search('AT', network: StationNetwork.oebb);
+    expect(
+      atResults.map((result) => result.title),
+      containsAll(<String>[
         'Piding',
         'Hammerau',
         'Ainring',
         'Freilassing Hofham',
         'Freilassing',
-      });
-      for (final row in atRows) {
-        expect(row['code'], 'AT');
-        expect('${row['id']}', startsWith('oebb:AT:'));
-        expect('${row['subtitle']}', contains('AT'));
-        expect('${row['subtitle']}', contains('ÖBB-Stimme'));
-        expect('${row['detail']}', contains('DB-Gebiet'));
-      }
+      ]),
+    );
+    expect(
+      index.search('AT', network: StationNetwork.oebb).first.subtitle,
+      contains('AT'),
+    );
 
-      final atResults = index.search('AT', network: StationNetwork.oebb);
-      expect(
-        atResults.map((result) => result.title),
-        containsAll(<String>[
-          'Piding',
-          'Hammerau',
-          'Ainring',
-          'Freilassing Hofham',
-          'Freilassing',
-        ]),
-      );
-      expect(
-        index.search('AT', network: StationNetwork.oebb).first.subtitle,
-        contains('AT'),
-      );
+    final pidingOebb = index.search('Piding', network: StationNetwork.oebb);
+    expect(
+      pidingOebb.first.filepath,
+      'asset:/inzug/station_name_only/station_name_oebb_piding.opus',
+    );
+    expect(
+      index.findResult(StationNetwork.oebb, 'oebb:AT:8004815')?.title,
+      'Piding',
+    );
 
-      final pidingOebb = index.search('Piding', network: StationNetwork.oebb);
-      expect(
-        pidingOebb.first.filepath,
-        'asset:/inzug/station_name_only/station_name_oebb_piding.opus',
-      );
-      expect(
-        index.findResult(StationNetwork.oebb, 'oebb:AT:8004815')?.title,
-        'Piding',
-      );
+    expect(
+      index
+          .search('Salzburg Kasern', network: StationNetwork.oebb)
+          .first
+          .filepath,
+      'asset:/inzug/station_name_only/station_name_oebb_salzburg_kasern.opus',
+    );
+    expect(
+      index.search('Köstendorf', network: StationNetwork.oebb).first.filepath,
+      'asset:/inzug/station_name_only/station_name_oebb_koestendorf_weng.opus',
+    );
+    expect(
+      index.search('Linz Hbf', network: StationNetwork.oebb).first.filepath,
+      'asset:/inzug/station_name_only/station_name_oebb_linz_hbf.opus',
+    );
+    expect(
+      index.search('Linz Hbf', network: StationNetwork.db).first.filepath,
+      '8100013.wav',
+    );
+    expect(
+      index
+          .search('Innsbruck Westbahnhof', network: StationNetwork.oebb)
+          .first
+          .title,
+      'Innsbruck Westbf',
+    );
+    expect(
+      index.resolveFile('Innsbruck Westbf', '', network: StationNetwork.oebb),
+      'asset:/inzug/station_name_only/station_name_oebb_innsbruck_westbahnhof.opus',
+    );
+    expect(
+      index.search('Leogang', network: StationNetwork.oebb).first.filepath,
+      startsWith('asset:/inzug/station_name_only/station_name_oebb_'),
+    );
+    expect(
+      index
+          .search('Niedernfritz-Sankt Martin', network: StationNetwork.oebb)
+          .first
+          .title,
+      'Niedernfritz-St.Martin',
+    );
+    expect(
+      index.resolveFile(
+        'Niedernfritz-St.Martin',
+        '',
+        network: StationNetwork.oebb,
+      ),
+      'asset:/inzug/station_name_only/station_name_oebb_niedernfritz_sankt_martin.opus',
+    );
+    expect(
+      index
+          .search('Straßwalchen West', network: StationNetwork.oebb)
+          .first
+          .filepath,
+      'asset:/inzug/station_name_only/station_name_oebb_strasswalchen_west.opus',
+    );
+    expect(
+      index.search('Nüziders', network: StationNetwork.oebb).first.filepath,
+      'asset:/inzug/station_name_only/station_name_oebb_nueziders.opus',
+    );
+    expect(
+      index.search('Schaan-Vaduz', network: StationNetwork.oebb).first.filepath,
+      'asset:/inzug/station_name_only/station_name_oebb_schaan_vaduz.opus',
+    );
 
-      expect(
-        index
-            .search('Salzburg Kasern', network: StationNetwork.oebb)
-            .first
-            .filepath,
-        'asset:/inzug/station_name_only/station_name_oebb_salzburg_kasern.opus',
-      );
-      expect(
-        index.search('Köstendorf', network: StationNetwork.oebb).first.filepath,
-        'asset:/inzug/station_name_only/station_name_oebb_koestendorf_weng.opus',
-      );
-      expect(
-        index.search('Linz Hbf', network: StationNetwork.oebb).first.filepath,
-        'asset:/inzug/station_name_only/station_name_oebb_linz_hbf.opus',
-      );
-      expect(
-        index.search('Linz Hbf', network: StationNetwork.db).first.filepath,
-        '8100013.wav',
-      );
-      expect(
-        index
-            .search('Innsbruck Westbahnhof', network: StationNetwork.oebb)
-            .first
-            .title,
-        'Innsbruck Westbf',
-      );
-      expect(
-        index.resolveFile('Innsbruck Westbf', '', network: StationNetwork.oebb),
-        'asset:/inzug/station_name_only/station_name_oebb_innsbruck_westbahnhof.opus',
-      );
-      expect(
-        index.search('Leogang', network: StationNetwork.oebb).first.filepath,
-        startsWith('asset:/inzug/station_name_only/station_name_oebb_'),
-      );
+    for (final entry in <String, String>{
+      'Piding': '8004815.wav',
+      'Hammerau': '8002570.wav',
+      'Ainring': '8000459.wav',
+      'Freilassing': '8000108.wav',
+    }.entries) {
+      final results = index.search(entry.key, network: StationNetwork.db);
+      expect(results.first.filepath, entry.value, reason: entry.key);
+    }
+    expect(
+      index
+          .search('Freilassing Hofham', network: StationNetwork.db)
+          .where((result) => result.title == 'Freilassing Hofham'),
+      isEmpty,
+    );
 
-      for (final entry in <String, String>{
-        'Piding': '8004815.wav',
-        'Hammerau': '8002570.wav',
-        'Ainring': '8000459.wav',
-        'Freilassing': '8000108.wav',
-      }.entries) {
-        final results = index.search(entry.key, network: StationNetwork.db);
-        expect(results.first.filepath, entry.value, reason: entry.key);
-      }
+    for (final entry in <String, String>{
+      'St.Johann im Pongau': 'station_name_oebb_st_johann_i_pongau.opus',
+      'Gries im Pinzgau': 'station_name_oebb_gries_i_pinzgau.opus',
+      'Gerling im Pinzgau': 'station_name_oebb_gerling_i_pinzgau.opus',
+    }.entries) {
       expect(
-        index
-            .search('Freilassing Hofham', network: StationNetwork.db)
-            .where((result) => result.title == 'Freilassing Hofham'),
-        isEmpty,
+        index.resolveFile(entry.key, '', network: StationNetwork.oebb),
+        'asset:/inzug/station_name_only/${entry.value}',
       );
+    }
 
-      for (final entry in <String, String>{
-        'St.Johann im Pongau': 'station_name_oebb_st_johann_i_pongau.opus',
-        'Gries im Pinzgau': 'station_name_oebb_gries_i_pinzgau.opus',
-        'Gerling im Pinzgau': 'station_name_oebb_gerling_i_pinzgau.opus',
-      }.entries) {
-        expect(
-          index.resolveFile(entry.key, '', network: StationNetwork.oebb),
-          'asset:/inzug/station_name_only/${entry.value}',
-        );
-      }
-
-      final mapping = await readObjects('inzug/inzug_station_mapping.json');
-      final voiceMapping = mapping
-          .where((row) => '${row['clip']}'.startsWith('station_name_oebb_'))
-          .toList(growable: false);
-      expect(voiceMapping, hasLength(111));
-      final voiceFilepaths = voiceRows
-          .map((row) => '${row['filepath']}')
-          .toSet();
-      expect(
-        voiceMapping.every(
-          (row) => voiceFilepaths.contains('${row['filepath']}'),
-        ),
-        isTrue,
-      );
-    },
-  );
+    final mapping = await readObjects('inzug/inzug_station_mapping.json');
+    final voiceMapping = mapping
+        .where((row) => '${row['clip']}'.startsWith('station_name_oebb_'))
+        .toList(growable: false);
+    expect(voiceMapping, hasLength(148));
+    final voiceFilepaths = voiceRows.map((row) => '${row['filepath']}').toSet();
+    expect(
+      voiceMapping.every(
+        (row) => voiceFilepaths.contains('${row['filepath']}'),
+      ),
+      isTrue,
+    );
+  });
 
   test(
     'search worker forwards the selected network in-process and natively',

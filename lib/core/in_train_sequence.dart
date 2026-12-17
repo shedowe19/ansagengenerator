@@ -127,9 +127,25 @@ abstract final class InTrainSequence {
       'Vorsicht (Aus- und Einsteigen)',
       'asset:/oebb_voice/text/oebb_vorsicht_aus_einsteigen.opus',
     ),
+    'oebb_ausstieg_links': _InTrainBlock(
+      'Ausstieg (links)',
+      'asset:/oebb_voice/text/oebb_ausstieg_links.opus',
+    ),
+    'oebb_ausstieg_rechts': _InTrainBlock(
+      'Ausstieg (rechts)',
+      'asset:/oebb_voice/text/oebb_ausstieg_rechts.opus',
+    ),
     'oebb_niveauunterschied_bahnsteigkante': _InTrainBlock(
       'Niveauunterschied (Bahnsteigkante)',
       'asset:/oebb_voice/text/oebb_niveauunterschied_bahnsteigkante.opus',
+    ),
+    'oebb_kurzfristige_streckensperre_stoerung_bus': _InTrainBlock(
+      'Kurzfristige Streckensperre - Störung (mit Umstieg auf Bus)',
+      'asset:/oebb_voice/text/oebb_kurzfristige_streckensperre_stoerung_bus.opus',
+    ),
+    'oebb_schienenersatzverkehr_bauarbeiten': _InTrainBlock(
+      'Schienenersatzverkehr (SEV) wegen Bauarbeiten',
+      'asset:/oebb_voice/text/oebb_schienenersatzverkehr_bauarbeiten.opus',
     ),
     'oebb_mind_the_gap': _InTrainBlock(
       'Mind the Gap',

@@ -1,0 +1,929 @@
+# Fehlende ÖBB-Im-Zug-Stationsnamen
+
+Stand: 148 von 1060 ÖBB-Einträgen haben einen ÖBB-Im-Zug-Clip; 912 fehlen (895 ohne Clip, 17 nur mit älterem DB-Clip).
+
+## Oberösterreich (183)
+- Achenlohe — BST Nst H4H, BST-ID 499
+- Achleitnersiedlung — BST Puw H1A, BST-ID 1787
+- Aigen-Schlägl — BST Ai, BST-ID 24
+- Aisthofen — BST P H1, BST-ID 1652
+- Altmünster am Traunsee — BST Er, BST-ID 376
+- Andorf — BST Af, BST-ID 13
+- Ansfelden — BST T H1, BST-ID 2192
+- Antiesenhofen — BST Ant, BST-ID 66
+- Arbing — BST Arb, BST-ID 80
+- Asten-Fisching — BST Ens H1, BST-ID 1397220
+- Aurachkirchen — BST Ak, BST-ID 34
+- Aurolzmünster — BST Rd H2M, BST-ID 1826
+- Bad Goisern — BST Stg H1, BST-ID 666
+- Bad Ischl — BST Il, BST-ID 940
+- Bad Ried — BST Rd H1M, BST-ID 1825
+- Bad Schallerbach-Wallern — BST Wa, BST-ID 2365
+- Baumgartenberg — BST Bb, BST-ID 130
+- Bergern — BST Otg H1, BST-ID 1644
+- Braunau am Inn — BST Bru, BST-ID 231
+- Dietrichshofen — BST Ant H1, BST-ID 69
+- Dornach — BST Gbk H1, BST-ID 561
+- Dürnbach — BST Lf H1, BST-ID 1202
+- Dürnberg — BST Puw H1, BST-ID 1786
+- Ebensee — BST En, BST-ID 363
+- Ebensee Landungsplatz — BST En H1, BST-ID 364
+- Eberschwang — BST Otg H4, BST-ID 390
+- Enns — BST Ens, BST-ID 370
+- Franckstraße — BST Lfs, BST-ID 1204
+- Freistadt — BST Fr, BST-ID 486
+- Friedburg — BST Nsf, BST-ID 496
+- Gaflenz — BST Ob H2, BST-ID 1599
+- Gaisbach-Wartberg — BST Ga, BST-ID 545
+- Garsten — BST Gst, BST-ID 716
+- Geinberg — BST Gur H1, BST-ID 746
+- Gerling OÖ — BST Rog H2, BST-ID 1880
+- Gmunden — BST Gz, BST-ID 752
+- Goisern Jodschwefelbad — BST Gj, BST-ID 599
+- Gopperding — BST Ant H3, BST-ID 2240
+- Grein-Bad Kreuzen — BST Gbk, BST-ID 560
+- Grein Stadt — BST Ges, BST-ID 579
+- Grieskirchen-Gallspach — BST Gk, BST-ID 601
+- Großendorf — BST Gdf, BST-ID 563
+- Großraming — BST Rei H2, BST-ID 700
+- Grünau im Almtal — BST Gue, BST-ID 736
+- Gurten — BST Gur, BST-ID 745
+- Hagenau im Innkreis — BST Mig H1, BST-ID 1419
+- Haiding — BST Had, BST-ID 768
+- Hallstatt — BST Oa H1, BST-ID 1596
+- Hart im Innkreis — BST Mn H1, BST-ID 1441
+- Haslach — BST Hah, BST-ID 774
+- Hausruck — BST Otg H3, BST-ID 896
+- Hinterstoder — BST Hst, BST-ID 899
+- Holzleithen — BST Otg H2, BST-ID 883
+- Iglmühle — BST Nef H2, BST-ID 1516
+- Kammer-Schörfling — BST Kms, BST-ID 1064
+- Kastenreith — BST Wey H1, BST-ID 2442
+- Katsdorf — BST Lu H1, BST-ID 1281
+- Kefermarkt — BST Kf, BST-ID 1024
+- Kematen-Piberbach — BST Kek, BST-ID 1015
+- Kimpling — BST Neu H1, BST-ID 1529
+- Kirchdorf a.d.Krems — BST Kik, BST-ID 1039
+- Klaus — BST Kus, BST-ID 1111
+- Kleinreifling — BST Kg, BST-ID 1031
+- Kleinzell — BST Nen H1, BST-ID 1520
+- Kothmühle — BST Ssm H1, BST-ID 2086
+- Kremsmünster — BST Kre, BST-ID 1084
+- Kumpfmühl — BST Neu H2, BST-ID 1531
+- Küpfern Haltestelle — BST Rei H3, BST-ID 1416
+- Lacken — BST Rog H1, BST-ID 1879
+- Lahrndorf — BST Lf, BST-ID 1201
+- Lasberg-St.Oswald — BST Kf H1, BST-ID 1025
+- Lauffen — BST Gj H1, BST-ID 600
+- Lehen-Altensam — BST At H1, BST-ID 92
+- Lengau — BST Nst H2H, BST-ID 497
+- Lenzing — BST Lng, BST-ID 1248
+- Lenzing Ort — BST Lng H1, BST-ID 1250
+- Linz Ebelsberg — BST Ast H2, BST-ID 88
+- Linz Oed — BST Lz H1W, BST-ID 1297
+- Linz Pichling — BST Ast H1, BST-ID 87
+- Linz Urfahr — BST Uf, BST-ID 2280
+- Linz Wegscheid — BST Wd, BST-ID 2398
+- Losenstein — BST Lon, BST-ID 1261
+- Lungitz — BST Lu, BST-ID 1280
+- Mattighofen — BST Mho, BST-ID 1407
+- Mauerkirchen — BST Mau, BST-ID 1364
+- Mauthausen — BST Mh, BST-ID 1401
+- Micheldorf — BST Mid, BST-ID 1413
+- Mining — BST Mig, BST-ID 1418
+- Mühlheim — BST Ath H1, BST-ID 96
+- Munderfing — BST Mun, BST-ID 1475
+- Nettingsdorf — BST Net, BST-ID 1526
+- Neufelden — BST Nef, BST-ID 1514
+- Neuhaus-Niederwaldkirchen — BST Nen, BST-ID 1519
+- Neuhofen a.d.Krems — BST Nkr, BST-ID 1557
+- Neukirchen-Gampern — BST Tm H1, BST-ID 2229
+- Neumarkt-Kallham — BST Neu, BST-ID 1528
+- Neuratting — BST Rd H3, BST-ID 1827
+- Nöstlbach-St.Marien — BST Net H1, BST-ID 1527
+- Nußbach — BST Wak H1, BST-ID 2377
+- Oberbrunn — BST Otg H5, BST-ID 392
+- Oberhart — BST Sth H1, BST-ID 2107
+- Oberland Haltestelle — BST Ob H1H, BST-ID 5275915
+- Obernberg-Altheim — BST Ath, BST-ID 95
+- Obersee — BST Oa H2, BST-ID 1597
+- Oberthalheim-Timelkam — BST Vk H1, BST-ID 2327
+- Obertrattnach-Markt Hofkirchen — BST Gk H1, BST-ID 603
+- Obertraun-Dachsteinhöhlen — BST Oa, BST-ID 1593
+- Obertraun-Koppenbrüllerhöhle — BST Au H1, BST-ID 98
+- Oepping — BST Oep, BST-ID 1611
+- Ottensheim — BST Ott, BST-ID 1646
+- Ottnang-Wolfsegg — BST Otg, BST-ID 1643
+- Perg — BST P, BST-ID 1650
+- Perg Schulzentrum — BST Arb H1, BST-ID 81
+- Peterskirchen — BST Pra H2, BST-ID 1748
+- Pettenbach — BST Peb, BST-ID 1680
+- Pinsdorf — BST Gz H1, BST-ID 753
+- Pram-Haag — BST Pra, BST-ID 1745
+- Pregarten — BST Pre, BST-ID 1749
+- Puchenau — BST Uf H1, BST-ID 2281
+- Puchenau West — BST Puw, BST-ID 1785
+- Pulgarn — BST Sy H1, BST-ID 2183
+- Reichraming — BST Rei, BST-ID 1834
+- Ried im Innkreis — BST Rd, BST-ID 1819
+- Riedau — BST Ri, BST-ID 1851
+- Rohr-Bad Hall — BST Rr, BST-ID 1885
+- Rohrbach-Berg — BST Rob, BST-ID 1876
+- Roßleithen — BST Piv H1, BST-ID 1708
+- Rottenegg — BST Rog, BST-ID 1877
+- Sattledt — BST Sad, BST-ID 1927
+- Saxen — BST Ax, BST-ID 112
+- Schalchen-Mattighofen — BST Mun H1, BST-ID 5267955
+- Schärding — BST Sch, BST-ID 1965
+- Scharnstein-Mühldorf — BST Ssm, BST-ID 2085
+- Schauersberg — BST Scb, BST-ID 1964
+- Schlägl — BST Oep H1, BST-ID 1613
+- Schlierbach — BST Srb, BST-ID 2077
+- Schloß Haus — BST Ga H1, BST-ID 546
+- Schlüßlberg — BST Wa H1, BST-ID 2366
+- Schwertberg — BST Swb, BST-ID 2173
+- Siebenmühlen-Rosenau — BST Lng H2, BST-ID 1251
+- Spital am Pyhrn — BST Spi, BST-ID 2066
+- St.Georgen a.d.Gusen — BST Sge, BST-ID 1999
+- St.Georgen a.d.Gusen Ort — BST Sge H1, BST-ID 2000
+- St.Georgen a.d.Mattig — BST Mau H1, BST-ID 1366
+- St.Martin im Innkreis — BST Mn, BST-ID 1439
+- St.Nikola-Struden — BST Nk, BST-ID 1555
+- St.Pantaleon Pyburg — BST Mh H1, BST-ID 1405
+- Stadl-Paura — BST Stp, BST-ID 2123
+- Steeg-Gosau — BST Stg, BST-ID 2104
+- Steinbachbrücke — BST Sbb, BST-ID 1946
+- Steinhaus bei Wels — BST Sth, BST-ID 2105
+- Steinkogel — BST Law H2, BST-ID 1160
+- Steyr — BST Stb, BST-ID 2099
+- Steyr Münichholz — BST Sbw H1, BST-ID 1849
+- Steyregg — BST Sy, BST-ID 2182
+- Suben — BST Ant H2, BST-ID 70
+- Summerau — BST Smr, BST-ID 2034
+- Taufkirchen a.d. Pram — BST Tp, BST-ID 2236
+- Teichstätt — BST Nst H3H, BST-ID 498
+- Ternberg — BST Te, BST-ID 2209
+- Trattenbach — BST Te H1, BST-ID 2210
+- Traun — BST T, BST-ID 2190
+- Traun St.Martin — BST Wd H1, BST-ID 2399
+- Traunkirchen — BST Tk, BST-ID 2226
+- Traunkirchen Ort — BST En H2, BST-ID 365
+- Traxenbichl — BST Tx, BST-ID 2275
+- Unterhart — BST Uh, BST-ID 2282
+- Uttendorf-Helpfau — BST Mho H2, BST-ID 1409
+- Viechtwang — BST Viw, BST-ID 2325
+- Voitsdorf — BST Voi, BST-ID 2340
+- Walding — BST Ott H1, BST-ID 1647
+- Wankham — BST Ak H1, BST-ID 37
+- Wartberg a.d.Krems — BST Wak, BST-ID 2375
+- Wels Lokalbahn — BST Wl, BST-ID 2480
+- Wels Messe — BST Wl H1, BST-ID 2482
+- Wendling — BST Neu H1P, BST-ID 1530
+- Wernstein — BST Sch H1, BST-ID 2426
+- Weyer — BST Wey, BST-ID 2441
+- Wiesmühle — BST Gdf H1, BST-ID 564
+- Wilfling — BST Voi H2, BST-ID 2342
+- Windischgarsten — BST Win, BST-ID 2468
+- Wolfshütte — BST At H2, BST-ID 93
+- Zell a.d.Pram — BST Ri H1, BST-ID 1852
+
+## Niederösterreich (333)
+- Absdorf-Hippersdorf — BST Ah, BST-ID 17
+- Achau — BST Ach, BST-ID 11
+- Allentsteig — BST All, BST-ID 41
+- Altenhof — BST Plk H1, BST-ID 1716
+- Amstetten — BST Ams, BST-ID 55
+- Angern — BST Ag, BST-ID 15
+- Aschbach Haltestelle — BST Ams H2, BST-ID 1265643
+- Aspang Markt — BST Ap, BST-ID 75
+- Atzenbrugg — BST Tfd H2, BST-ID 1387
+- Ausschlag-Zöbern — BST Auz, BST-ID 99
+- Bad Deutsch Altenburg — BST Bde, BST-ID 143
+- Bad Erlach — BST Ela, BST-ID 359
+- Bad Fischau — BST Fwa H1, BST-ID 442
+- Bad Fischau-Brunn — BST Fib, BST-ID 440
+- Bad Vöslau — BST Bvs, BST-ID 253
+- Baden — BST Bf H1, BST-ID 149
+- Berndorf Fabrik — BST Tf, BST-ID 2214
+- Berndorf Stadt — BST Tf H1, BST-ID 2215
+- Bernhardsthal — BST Beh, BST-ID 145
+- Bisamberg — BST J H2, BST-ID 960
+- Blindenmarkt — BST Kar H2, BST-ID 177
+- Böheimkirchen — BST Bh, BST-ID 163
+- Böhlerwerk a.d.Ybbs — BST Hk H3, BST-ID 1889
+- Breiteneich bei Horn — BST Sh H1H, BST-ID 2010
+- Breitensee N.Ö. — BST Sfl H1, BST-ID 1996
+- Breitenstein — BST Bt, BST-ID 248
+- Breitenwaida — BST Gr H1, BST-ID 680
+- Bruck a.d.Leitha — BST Bl, BST-ID 172
+- Brunn a.d.Pitten — BST Ela H1, BST-ID 360
+- Brunn an der Schneebergbahn — BST Fib H1, BST-ID 441
+- Brunn-Maria Enzersdorf — BST Bu, BST-ID 252
+- Buchberg — BST Gas H1, BST-ID 555
+- Deutsch Wagram — BST Wg, BST-ID 2447
+- Dorf a.d.Enns — BST Ern H1, BST-ID 384
+- Dreistetten — BST Pie H1, BST-ID 1706
+- Drösing — BST Drg, BST-ID 299
+- Dürnkrut — BST Due, BST-ID 301
+- Dürrwien — BST Pm H2, BST-ID 1720
+- Ebenfurth — BST Ef, BST-ID 325
+- Ebreichsdorf — BST Ebr, BST-ID 309
+- Edlitz-Grimmenstein — BST Edl, BST-ID 321
+- Eggenburg — BST Egg, BST-ID 336
+- Eichberg — BST Eib, BST-ID 341
+- Eichgraben-Altlengbach — BST Rw H1, BST-ID 1905
+- Ennsdorf — BST Sv H1, BST-ID 2152
+- Enzersdorf bei Staatz — BST Enz, BST-ID 373
+- Enzesfeld-Lindabrunn — BST Ez, BST-ID 394
+- Erlauf — BST Erf, BST-ID 379
+- Ernsthofen — BST Ern, BST-ID 383
+- Etsdorf-Straß — BST Edo, BST-ID 324
+- Felixdorf — BST Fld, BST-ID 462
+- Fels — BST Fs, BST-ID 506
+- Feuerwerksanstalt — BST Fwa, BST-ID 443
+- Fischamend — BST Fam, BST-ID 402
+- Flughafen Wien — BST Fws, BST-ID 528
+- Frättingsdorf — BST Ft, BST-ID 510
+- Furth-Göttweig — BST Fh H1, BST-ID 431
+- Furth-Palt — BST Fh, BST-ID 430
+- Gaisruck — BST Hui H1, BST-ID 2143
+- Gänserndorf — BST Gae, BST-ID 547
+- Gars-Thunau — BST Gas, BST-ID 554
+- Gedersdorf — BST Hfa H1H, BST-ID 822
+- Gemeinlebarn — BST Mos H3, BST-ID 1449
+- Gerasdorf — BST Gef, BST-ID 570
+- Getzersdorf — BST Tra H1, BST-ID 2252
+- Gleißenfeld — BST Ses H1, BST-ID 1990
+- Glinzendorf — BST Raf H1, BST-ID 1813
+- Gloggnitz — BST Glo, BST-ID 626
+- Gmünd NÖ — BST Gm, BST-ID 630
+- Gobelsburg — BST Lis H1, BST-ID 1235
+- Göllersdorf — BST Gr, BST-ID 679
+- Göpfritz — BST Gf, BST-ID 580
+- Götzendorf — BST Goe, BST-ID 654
+- Gramatneusiedl — BST Gn, BST-ID 642
+- Greifenstein-Altenberg — BST Kz H2, BST-ID 1119
+- Greinsfurth — BST Ams H1U, BST-ID 59
+- Groß Sierning — BST Sie, BST-ID 1676
+- Großweikersdorf — BST Wk, BST-ID 2472
+- Grünbach am Schneeberg — BST Gru, BST-ID 706
+- Grünbach Kohlenwerk — BST Gru H2, BST-ID 709
+- Grünbach Schule — BST Gru H1, BST-ID 708
+- Gumpoldskirchen — BST Md H2, BST-ID 1379
+- Guntersdorf — BST Gud, BST-ID 734
+- Guntramsdorf-Kaiserau Haltestelle — BST Guk H1, BST-ID 740
+- Guntramsdorf Thallern — BST Md H1, BST-ID 1378
+- Gutenstein — BST Gt, BST-ID 722
+- Hadersdorf am Kamp — BST Hfa, BST-ID 820
+- Hainburg a.d.Donau Kulturfabrik — BST Hai, BST-ID 775
+- Hainburg a.d.Donau Personenbf — BST Hai H1, BST-ID 777
+- Hainburg a.d.Donau Ungartor — BST Hai H2, BST-ID 778
+- Hainfeld — BST Hn, BST-ID 852
+- Haslau a.d.Donau — BST Hlu, BST-ID 850
+- Hausleiten — BST Hui, BST-ID 2144
+- Hautzendorf — BST Snb H1, BST-ID 2041
+- Helmahof — BST Wg H1, BST-ID 2448
+- Hennersdorf — BST Hnd, BST-ID 856
+- Herzogenburg — BST Ho, BST-ID 858
+- Herzogenburg Stadt — BST Tra H2, BST-ID 2253
+- Herzogenburg-Wielandsthal — BST Stf H1, BST-ID 2103
+- Herzograd — BST Sv H1E, BST-ID 2153
+- Hetzmannsdorf-Wullersdorf — BST Hm, BST-ID 851
+- Hilm-Kematen — BST Hk, BST-ID 839
+- Himberg — BST Him, BST-ID 835
+- Hirschbach — BST Vit H1, BST-ID 2324
+- Hirtenberg — BST Ez H1, BST-ID 396
+- Höbersdorf — BST Si H1, BST-ID 2013
+- Höflein a.d.Donau — BST Kz H1, BST-ID 1118
+- Hohenau — BST Nh, BST-ID 1543
+- Hollabrunn — BST Oh, BST-ID 1617
+- Hörersdorf — BST Mb H3, BST-ID 1372
+- Horn — BST Hna, BST-ID 855
+- Hötzelsdorf-Geras — BST Hgr, BST-ID 829
+- Irnfritz — BST Irn, BST-ID 947
+- Jedenspeigen — BST Due H1, BST-ID 302
+- Kamegg — BST Hna H3, BST-ID 1818
+- Kapellerfeld — BST Gef H1, BST-ID 571
+- Katzelsdorf a.d.Leitha — BST Nbo, BST-ID 1500
+- Kirchberg am Wagram — BST Kch, BST-ID 1007
+- Kirchstetten — BST Krt, BST-ID 1090
+- Klamm-Schottwien — BST Eib H1, BST-ID 1093
+- Kledering — BST Za, BST-ID 2548
+- Klosterneuburg-Kierling — BST Ken H1, BST-ID 1020
+- Klosterneuburg-Weidling — BST Ken, BST-ID 1019
+- Korneuburg — BST Ko, BST-ID 1066
+- Kottingbrunn — BST Bvs H1, BST-ID 254
+- Kottingneusiedl — BST Enz H1, BST-ID 374
+- Kreisbach — BST Trn H3, BST-ID 2257
+- Krems a.d.Donau — BST Kr, BST-ID 1076
+- Krenstetten-Biberbach — BST Ams H3, BST-ID 5
+- Kritzendorf — BST Kz, BST-ID 1113
+- Kröllendorf — BST Ul H1, BST-ID 2287
+- Krummnußbaum — BST Poe H1, BST-ID 1060
+- Küb — BST Pr H1, BST-ID 1742
+- Laa a.d.Thaya — BST Laa, BST-ID 1131
+- Ladendorf — BST Ldf, BST-ID 1566016
+- Langenlebarn — BST Aw H3, BST-ID 111
+- Langenlois — BST Lis, BST-ID 1234
+- Langenzersdorf — BST J H1, BST-ID 959
+- Lanzendorf-Rannersdorf — BST Zs, BST-ID 2578
+- Lanzenkirchen — BST Kw, BST-ID 1112
+- Laxenburg-Biedermannsdorf — BST Lx, BST-ID 1290
+- Leobendorf-Burg Kreuzenstein — BST Ko H1, BST-ID 1073
+- Leobersdorf — BST Lb, BST-ID 1161
+- Lilienfeld — BST Lil, BST-ID 1223
+- Lilienfeld Krankenhaus — BST Shr H1, BST-ID 492
+- Limberg-Maissau — BST Lim, BST-ID 1228
+- Loosdorf — BST Los, BST-ID 1264
+- Mannswörth — BST Msw, BST-ID 713
+- Marchegg — BST Mac, BST-ID 1318
+- Maria Anzbach — BST Hu H2, BST-ID 912
+- Maria Ellend — BST Mae, BST-ID 1319
+- Maria Lanzendorf — BST Mar, BST-ID 1341
+- Markersdorf a.d.Pielach — BST Pd H1, BST-ID 1675
+- Marktl — BST Lil H1, BST-ID 1226
+- Mauer-Öhling — BST Ams H1, BST-ID 1240764
+- Melk — BST Los H1, BST-ID 1433
+- Michelhausen — BST Tfd H1, BST-ID 1386
+- Miesenbach-Waidmannsfeld — BST Oed H1, BST-ID 1610
+- Mistelbach — BST Mb, BST-ID 1370
+- Mistelbach Stadt — BST Mb H1H, BST-ID 1945177
+- Mödling — BST Md, BST-ID 1377
+- Möllersdorf Aspangbahn — BST Guk H2, BST-ID 741
+- Moosbierbaum-Heiligeneich — BST Mos, BST-ID 1444
+- Muckendorf-Wipfing — BST Aw H2, BST-ID 110
+- Mühling — BST Wie H1, BST-ID 2461
+- Mühling-Plaika — BST Wie H2, BST-ID 2462
+- Münchendorf — BST Mue, BST-ID 1469
+- Neubau-Kreuzstetten — BST N, BST-ID 1495
+- Neulengbach — BST Nl, BST-ID 1558
+- Neulengbach Stadt — BST Hu H4, BST-ID 914
+- Neumarkt a.d.Y-Karlsbach — BST Kar H1, BST-ID 2531
+- Neunkirchen NÖ — BST Nek, BST-ID 1517
+- Niederkreuzstetten — BST Snb H2, BST-ID 2042
+- Ober Piesting — BST Op, BST-ID 1626
+- Ober Radlberg — BST Ho H1, BST-ID 862
+- Ober Waltersdorf — BST Ti H1, BST-ID 2221
+- Obereggendorf — BST Ed, BST-ID 314
+- Oberolberndorf — BST Su H1, BST-ID 2142
+- Obersdorf Haltestelle — BST Gef H3, BST-ID 573
+- Oberweiden — BST On, BST-ID 1625
+- Oed — BST Oed, BST-ID 1609
+- Ollersbach — BST Nl H1, BST-ID 1559
+- Ortmann — BST Ort, BST-ID 1636
+- Paasdorf — BST Ldf H1, BST-ID 1496
+- Paudorf — BST Pau, BST-ID 1665
+- Payerbach-Reichenau — BST Pr, BST-ID 1741
+- Perchtoldsdorf — BST Lg H1, BST-ID 1206
+- Pernitz-Muggendorf — BST Pem, BST-ID 1683
+- Pernitz Raimundviertel — BST Pem H1, BST-ID 1048281
+- Pernitz Wipfelhofstraße — BST Ort H1, BST-ID 1637
+- Petersbaumgarten — BST Sgk H1, BST-ID 2004
+- Petronell-Carnuntum — BST Pet, BST-ID 1685
+- Petzenkirchen — BST Erf H1, BST-ID 382
+- Pfaffstätten — BST Bf, BST-ID 148
+- Pfennigbach — BST Gru H3, BST-ID 710
+- Piesting — BST Pie, BST-ID 1705
+- Piesting Harzwerk — BST Woe H2, BST-ID 1048252
+- Pitten — BST Ptt, BST-ID 1766
+- Plank am Kamp — BST Plk, BST-ID 1715
+- Platt — BST Gud H1, BST-ID 735
+- Pöchlarn — BST Poe, BST-ID 1725
+- Pottenbrunn — BST Wgm, BST-ID 1762
+- Pottendorf-Landegg — BST Wp H1, BST-ID 2501
+- Pottenstein a.d.Triesting — BST Pt, BST-ID 1759
+- Pottschach — BST Tn H1, BST-ID 2233
+- Pressbaum — BST Pm H1, BST-ID 1719
+- Prinzersdorf — BST Pd, BST-ID 1674
+- Puchberg am Schneeberg — BST Pub, BST-ID 1773
+- Pürbach-Schrems — BST Pue, BST-ID 1776
+- Purgstall — BST Pus, BST-ID 1780
+- Purkersdorf Sanatorium — BST Hf H4, BST-ID 808
+- Purkersdorf Zentrum — BST Upz, BST-ID 2290
+- Raasdorf — BST Raf, BST-ID 1811
+- Rabensburg — BST Nh H1, BST-ID 1544
+- Rainfeld-Kleinzell — BST Br H1, BST-ID 854
+- Ramingdorf-Haidershofen — BST Rh, BST-ID 1846
+- Regelsbrunn — BST Reg, BST-ID 1832
+- Rekawinkel — BST Rw, BST-ID 1904
+- Retz — BST R, BST-ID 1801
+- Rohrbach a.d.Gölsen — BST Hn H1, BST-ID 853
+- Rohrendorf — BST Hfa H1, BST-ID 821
+- Rosenau — BST Hk H1, BST-ID 1886
+- Rosenburg — BST Hna H1, BST-ID 1816
+- Rothengrub — BST Wil H1A, BST-ID 1045853
+- Saffen — BST Pus H2, BST-ID 1784
+- Sarasdorf — BST Goe H1, BST-ID 655
+- Säusenstein — BST Poe H2, BST-ID 1061
+- Sautern-Schiltern — BST Ptt H1, BST-ID 1768
+- Schauboden — BST Wie H3, BST-ID 2463
+- Scheibbs — BST Sbs, BST-ID 1955
+- Scheiblingkirchen-Warth — BST Sgk, BST-ID 2002
+- Schleinbach — BST Snb, BST-ID 2040
+- Schlöglmühl — BST Glo H1, BST-ID 629
+- Schönberg am Kamp — BST Sbk, BST-ID 1948
+- Schönborn-Mallebarn — BST Si H2, BST-ID 2014
+- Schönfeld-Lassee — BST Sfl, BST-ID 1995
+- Schrambach — BST Shr, BST-ID 493
+- Schwarzenau — BST Swu, BST-ID 2179
+- Schwechat — BST Gs, BST-ID 711
+- Seebenstein — BST Ses, BST-ID 1989
+- Semmering — BST Sem, BST-ID 1984
+- Seyring — BST Gef H2, BST-ID 572
+- Siebenbrunn-Leopoldsdorf — BST Sbl, BST-ID 1950
+- Siebenhirten — BST Mb H2H, BST-ID 1371
+- Sierndorf — BST Si, BST-ID 2012
+- Sierndorf a.d.March — BST Due H2, BST-ID 303
+- Sigmundsherberg — BST Sh, BST-ID 2009
+- Silberwald — BST Str H1, BST-ID 2126
+- Sitzenberg-Reidling — BST Mos H2H, BST-ID 1450
+- Sollenau — BST Lb H1, BST-ID 1240760
+- Sölling — BST Pus H1, BST-ID 1783
+- Sonntagberg — BST Hk H2, BST-ID 1888
+- Spillern — BST Ko H2, BST-ID 1074
+- St.Andrä-Wördern — BST Aw, BST-ID 100
+- St.Egyden — BST Nb H1S, BST-ID 333
+- St.Georgen am Steinfelde — BST Wm H1, BST-ID 2485
+- St.Johann-Weistrach — BST Spw H1, BST-ID 2055
+- St.Peter-Seitenstetten — BST Sp, BST-ID 2054
+- St.Pölten Bildungscampus — BST Spr H3, BST-ID 5743597
+- St.Pölten Hbf — BST Pb, BST-ID 1669 *(nur DB-Stimme)*
+- St.Pölten-Kaiserwald — BST Pl, BST-ID 1714
+- St.Pölten-Porschestraße — BST Spr H2, BST-ID 2070
+- St.Pölten Traisenpark — BST Vn H1, BST-ID 1253979
+- St.Valentin — BST Sv, BST-ID 2150
+- St.Veit a.d.Gölsen — BST Br H2, BST-ID 2317
+- St.Veit a.d.Triesting — BST Ez H2, BST-ID 397
+- Staatz — BST Enz K1, BST-ID 375
+- Stadt Haag — BST Spw H2, BST-ID 763
+- Stadt Waidhofen a.d.Ybbs — BST Wh H1, BST-ID 2453
+- Statzendorf — BST Stf, BST-ID 2102
+- Stiefern — BST Plk H2, BST-ID 2121
+- Stillfried — BST Ag H1, BST-ID 16
+- Stockerau — BST Su, BST-ID 2140
+- Strasshof Haltestelle — BST Shf, BST-ID 2449
+- Tallesbrunn — BST Gae H2, BST-ID 551
+- Tattendorf — BST Tat, BST-ID 2199
+- Teesdorf — BST Tat H1, BST-ID 2208
+- Ternitz — BST Tn, BST-ID 2232
+- Theresienfeld — BST Fld H1, BST-ID 467
+- Traisen — BST Trn, BST-ID 2254
+- Traisen Markt — BST Lil H2, BST-ID 1227
+- Traiskirchen Aspangbahn — BST Ti, BST-ID 2218
+- Traismauer — BST Tra, BST-ID 2251
+- Trasdorf — BST Mos H1, BST-ID 1448
+- Trautmannsdorf a.d.L. — BST Goe H1A, BST-ID 657
+- Trumau — BST Ti K1, BST-ID 2220
+- Tulln an der Donau — BST Tu, BST-ID 2262
+- Tulln Stadt — BST Tus, BST-ID 2269
+- Tullnerbach-Pressbaum — BST Pm, BST-ID 1718
+- Tullnerfeld — BST Tfd, BST-ID 4384321
+- Ulmerfeld-Hausmening — BST Ul, BST-ID 2284
+- Ulrichskirchen — BST Wol H1, BST-ID 2498
+- Unter Höflein — BST Wil H1, BST-ID 2467
+- Unter Purkersdorf — BST Up, BST-ID 2289
+- Unter Radlberg — BST Hor, BST-ID 863
+- Unter Tullnerbach — BST Up H2, BST-ID 2291
+- Untereggendorf — BST Ef H1, BST-ID 327
+- Unterkritzendorf — BST Ken H2, BST-ID 1021
+- Unterretzbach — BST R H1H, BST-ID 2968346
+- Untersiebenbrunn — BST Sbl H1, BST-ID 1952
+- Urschendorf — BST Wz H1, BST-ID 2528
+- Viehofen — BST Vn, BST-ID 2334
+- Vitis — BST Vit, BST-ID 2323
+- Wagram-Grafenegg — BST Fs H1, BST-ID 507
+- Waidhofen a.d.Ybbs — BST Wh, BST-ID 2452
+- Waldegg — BST Wag, BST-ID 2372
+- Waldegg-Dürnbach — BST Wag H1, BST-ID 1252109
+- Wampersdorf — BST Wp, BST-ID 2499
+- Weikendorf-Dörfles — BST Gae H1, BST-ID 549
+- Weissenbach-Neuhaus — BST Web, BST-ID 2409
+- Wiener Neustadt Anemonensee — BST Nb H1A, BST-ID 1501
+- Wiener Neustadt Civitas Nova — BST Ed H1, BST-ID 315
+- Wiener Neustadt Hbf — BST Nb, BST-ID 1499
+- Wiener Neustadt Nord — BST Fld H2, BST-ID 468
+- Wieselburg a.d.Erlauf — BST Wie, BST-ID 2459
+- Wiesenfeld-Schwarzenbach — BST Br H3, BST-ID 2318
+- Wildungsmauer — BST Reg H1, BST-ID 1833
+- Wilfleinsdorf — BST Goe H2, BST-ID 656
+- Wilhelmsburg a.d.Traisen — BST Wm, BST-ID 2484
+- Willendorf — BST Wil, BST-ID 2466
+- Winzendorf — BST Wz, BST-ID 2527
+- Wittmannsdorf — BST Wit, BST-ID 2469
+- Wolfsbergkogel — BST Bt H1, BST-ID 249
+- Wolfsthal — BST Wof, BST-ID 2493
+- Wolkersdorf — BST Wol, BST-ID 2497
+- Wöllersdorf — BST Woe, BST-ID 2492
+- Wöllersdorf Marchgraben — BST Woe H1A, BST-ID 1265698
+- Wopfing — BST Op H1, BST-ID 1630
+- Ybbs a.d.Donau — BST Y, BST-ID 2529
+- Zeiselmauer-Königstetten — BST Aw H1, BST-ID 109
+- Zellerndorf — BST Zd, BST-ID 2550
+- Ziersdorf — BST Zf, BST-ID 2554
+- Zöbing — BST Sbk H1, BST-ID 1949
+
+## Wien (50)
+- Geiselbergstraße — BST Sah H1, BST-ID 1251761
+- Gersthof — BST Ht H3, BST-ID 904
+- Handelskai — BST Nw H2, BST-ID 1586
+- Handelskai — BST Hak, BST-ID 779
+- Hernals — BST Hns, BST-ID 857
+- Jedlersdorf — BST J, BST-ID 956
+- Kaiserebersdorf — BST Kls, BST-ID 1059
+- Krottenbachstraße — BST Ht H2, BST-ID 903
+- Leopoldau — BST Lp, BST-ID 1266
+- Liesing — BST Lg, BST-ID 1205
+- Nußdorf — BST Nf, BST-ID 1534
+- Ottakring — BST Ok, BST-ID 1620
+- Rennweg — BST Ren, BST-ID 1352
+- Siemensstraße — BST F H1, BST-ID 399
+- Vienna Biocenter-St.Marx — BST Nw H1H, BST-ID 1251757
+- Wien Aspern Nord — BST Sty, BST-ID 4773541
+- Wien Atzgersdorf — BST Lga, BST-ID 115
+- Wien Blumental — BST Id, BST-ID 934
+- Wien Breitensee — BST Ok H1, BST-ID 1621
+- Wien Brünner Straße — BST F H1S, BST-ID 400
+- Wien Erzherzog-Karl-Straße — BST Stk, BST-ID 2095
+- Wien Floridsdorf — BST F, BST-ID 398
+- Wien Franz-Josefs-Bf — BST Wf, BST-ID 2444 *(nur DB-Stimme)*
+- Wien Grillgasse — BST Sg, BST-ID 1998
+- Wien Hadersdorf — BST Hf H2, BST-ID 805
+- Wien Haidestraße — BST Wbf H2, BST-ID 2396
+- Wien Hauptbahnhof, Wien Hauptbahnhof Südtiroler Platz — BST Wbf; Wsp, BST-ID 2393; 4773103
+- Wien Heiligenstadt — BST Ht, BST-ID 901
+- Wien Hetzendorf — BST Het, BST-ID 1348
+- Wien Hirschstetten — BST Stc, BST-ID 2096
+- Wien Hütteldorf — BST Hf, BST-ID 804
+- Wien Matzleinsdorfer Platz — BST Wbf H1S, BST-ID 1349
+- Wien Meidling — BST Mi, BST-ID 1410
+- Wien Mitte, Wien Mitte CAT — BST Hz; Cat, BST-ID 926; 4747985
+- Wien Oberdöbling — BST Ht H1, BST-ID 902
+- Wien Penzing — BST Pz, BST-ID 1797
+- Wien Praterkai — BST El H1, BST-ID 353
+- Wien Praterstern — BST Nw, BST-ID 1584 *(nur DB-Stimme)*
+- Wien Quartier Belvedere — BST Wwb, BST-ID 1351
+- Wien Simmering — BST Wbf H1, BST-ID 4741048
+- Wien Speising — BST Hf H1A, BST-ID 806
+- Wien Spittelau — BST Wf H1, BST-ID 2446
+- Wien Stadlau — BST El H3, BST-ID 4407597
+- Wien Strebersdorf — BST Sdf, BST-ID 1969
+- Wien Süßenbrunn — BST Sue, BST-ID 2145
+- Wien Traisengasse — BST Nw H1, BST-ID 1585
+- Wien Weidlingau — BST Hf H3, BST-ID 807
+- Wien Westbf — BST Ws, BST-ID 2511 *(nur DB-Stimme)*
+- Wien Wolf in der Au — BST Hf H1, BST-ID 2968384
+- Zentralfriedhof — BST Cf, BST-ID 263
+
+## Burgenland (29)
+- Bad Sauerbrunn — BST Sau, BST-ID 1939
+- Breitenbrunn — BST Pur H1H, BST-ID 224
+- Deutschkreutz — BST Dk, BST-ID 278
+- Donnerskirchen — BST Sag H2, BST-ID 1778
+- Eisenstadt — BST E, BST-ID 305
+- Eisenstadt Schule — BST Esu, BST-ID 389
+- Gattendorf — BST Gtt, BST-ID 726
+- Jennersdorf — BST Jd, BST-ID 968
+- Jois — BST Pur H3H, BST-ID 1569
+- Kittsee — BST Ktt, BST-ID 1103
+- Loipersbach-Schattendorf — BST Ls, BST-ID 1270
+- Marz-Rohrbach — BST Mr H1, BST-ID 1455
+- Mattersburg — BST Mr, BST-ID 1454
+- Mattersburg Hirtengasse — BST Sau H2, BST-ID 1940
+- Mogersdorf — BST Mog, BST-ID 1442
+- Neudorf/Novo Selo — BST Par H1, BST-ID 1661
+- Neudörfl — BST Nel, BST-ID 1518
+- Neusiedl am See — BST Ns, BST-ID 1568
+- Nickelsdorf — BST Nif, BST-ID 1551
+- Pama/Bijelo Selo — BST Gtt H1, BST-ID 727
+- Parndorf Ort/Pandrof mjesto — BST Apo H1, BST-ID 1240762
+- Parndorf/Pandrof — BST Par, BST-ID 1660
+- Purbach am Neusiedlersee — BST Pur, BST-ID 1777
+- Schützen am Gebirge — BST Sag, BST-ID 1933
+- Schützen Ruster Straße — BST Sag H1, BST-ID 1779
+- Wiesen-Sigleß — BST Sau H1, BST-ID 1941
+- Winden am See — BST Pur H2H, BST-ID 1570
+- Wulkaprodersdorf Rathausgasse/Vulkaprodrstof Rathausgasse — BST Wul H1H, BST-ID 306
+- Zurndorf — BST Zu, BST-ID 2580
+
+## Steiermark (153)
+- Admont — BST Ad, BST-ID 12
+- Aich-Assach — BST Grb H2, BST-ID 688
+- Allerheiligen-Mürzhofen — BST Ki H1, BST-ID 1033
+- Alling-Tobisegg — BST Lnn H2, BST-ID 1253
+- Ardning — BST Ar, BST-ID 79
+- Bad Aussee — BST Au, BST-ID 97
+- Bad Blumau — BST Seb H3, BST-ID 1975
+- Bad Mitterndorf — BST Bam, BST-ID 127
+- Bad Mitterndorf-Heilbrunn — BST Bam H1, BST-ID 128
+- Bad Radkersburg — BST Ra, BST-ID 1805
+- Bad Schwanberg — BST Dlb H2, BST-ID 2175
+- Bad Waltersdorf — BST Seb H1, BST-ID 1973
+- Bärnbach — BST Vob K3, BST-ID 131
+- Bierbaum — BST Bib, BST-ID 170
+- Bruck a.d.Mur — BST Bm, BST-ID 188
+- Dechantskirchen — BST Fd H1H, BST-ID 415
+- Deutschlandsberg Stadt — BST Dlb, BST-ID 281
+- Dietmannsdorf — BST Bgl H1, BST-ID 158
+- Ehrenhausen — BST Rzn H1, BST-ID 1910
+- Fehring — BST Feg, BST-ID 418
+- Feldbach — BST Fb, BST-ID 404
+- Feldkirchen-Seiersberg — BST Pu H1A, BST-ID 542
+- Fentsch-St.Lorenzen — BST Fes, BST-ID 429
+- Flughafen Graz-Feldkirchen — BST Pu H1, BST-ID 1770
+- Frauental-Bad Gams — BST Frt, BST-ID 505
+- Friedberg — BST Fd, BST-ID 412
+- Frohnleiten — BST Fro, BST-ID 502
+- Fürstenfeld — BST Fue, BST-ID 512
+- Gaishorn — BST Gai, BST-ID 553
+- Gleisdorf — BST Gld, BST-ID 620
+- Gniebing — BST Stu H2, BST-ID 2137
+- Gosdorf — BST Gof, BST-ID 662
+- Grafendorf — BST Gd, BST-ID 562
+- Gratwein-Gratkorn — BST Gw, BST-ID 747
+- Graz Don Bosco — BST Gdb, BST-ID 2566531
+- Graz Hbf — BST G, BST-ID 541 *(nur DB-Stimme)*
+- Graz Köflacherbf — BST Gkf, BST-ID 608
+- Graz Liebenau-Murpark — BST Gob H1, BST-ID 1730
+- Graz Ostbf-Messe — BST Gob, BST-ID 652
+- Graz Puntigam — BST Pu, BST-ID 1769
+- Graz Straßgang — BST Sgg, BST-ID 2001
+- Graz Webling — BST Gkf H2, BST-ID 611
+- Graz Wetzelsdorf — BST Gkf H1, BST-ID 610
+- Gröbming — BST Grb, BST-ID 686
+- Groß St.Florian — BST Gfl, BST-ID 584
+- Gstatterboden im Nationalpark — BST Gb, BST-ID 557
+- Gussendorf — BST Wtt H1, BST-ID 1790
+- Halbenrain — BST Hal, BST-ID 780
+- Hart bei Graz — BST Mes H2, BST-ID 4609072
+- Hartberg — BST Har, BST-ID 781
+- Hatzendorf — BST Sou H2, BST-ID 2053
+- Haus — BST Hau, BST-ID 784
+- Hengsberg — BST Hen, BST-ID 4609057
+- Hieflau — BST Hi, BST-ID 832
+- Hohenbrugg a.d.Raab — BST Feg H1, BST-ID 419
+- Hollenegg — BST Dlb H1, BST-ID 282
+- Johnsbach im Nationalpark — BST Gb H1, BST-ID 558
+- Judenburg — BST Jg, BST-ID 971
+- Judendorf-Straßengel — BST Gw H1, BST-ID 748
+- Kaindorf a.d.Sulm — BST Wi H2, BST-ID 699
+- Kainisch — BST Kai, BST-ID 995
+- Kalsdorf — BST Kal, BST-ID 997
+- Kalwang — BST Kag, BST-ID 992
+- Kammern — BST Sei H1, BST-ID 1981
+- Kapfenberg — BST Ka, BST-ID 990
+- Kapfenberg Fachhochschule — BST Mas H1H, BST-ID 1343
+- Kindberg — BST Ki, BST-ID 1032
+- Knittelfeld — BST Kd, BST-ID 1008
+- Köflach — BST Kfl, BST-ID 1029
+- Köppling — BST Smk H1, BST-ID 2033
+- Kraubath — BST Kra, BST-ID 1078
+- Krems in Steiermark — BST Kro K1, BST-ID 1089
+- Krieglach — BST Ke, BST-ID 1014
+- Krottendorf-Ligist — BST Kro, BST-ID 1087
+- Langenwang — BST Mz H2, BST-ID 1489
+- Lannach — BST Lnn, BST-ID 1252
+- Laßnitzhöhe — BST Lah, BST-ID 1142
+- Laßnitzthal — BST Laz, BST-ID 1145
+- Lebring — BST Wi H1, BST-ID 2458
+- Leibnitz — BST Lei, BST-ID 1193
+- Leoben Hbf — BST Leb, BST-ID 1183 *(nur DB-Stimme)*
+- Leoben Lerchenfeld — BST Ni H1, BST-ID 5402655
+- Lichendorf — BST Sd H2, BST-ID 1968
+- Lieboch — BST Lbo, BST-ID 1166
+- Lieboch Schadendorf — BST Lbo H1, BST-ID 1169
+- Liezen — BST Ln, BST-ID 1243
+- Lödersdorf — BST Fb H1, BST-ID 405
+- Mariahof-St.Lambrecht — BST Mah, BST-ID 1322
+- Mautern — BST Mu, BST-ID 1466
+- Mitterdorf-Veitsch — BST Mv, BST-ID 1476
+- Mixnitz-Bärenschützklamm — BST Mx, BST-ID 1479
+- Mureck — BST Mug, BST-ID 1470
+- Mürzzuschlag — BST Mz, BST-ID 1485
+- Neumarkt in Steiermark — BST Nes, BST-ID 1524
+- Niederöblarn — BST Mag H1, BST-ID 1321
+- Niklasdorf — BST Ni, BST-ID 1545
+- Öblarn — BST Oeb, BST-ID 1607
+- Oisnitz-St.Josef — BST Lnn H1, BST-ID 1254
+- Peggau-Deutschfeistritz — BST Pg, BST-ID 1698
+- Pernegg — BST Pn, BST-ID 1724
+- Pichl — BST Pic, BST-ID 1704
+- Pinggau Markt — BST Tau H1, BST-ID 2202
+- Pölfing-Brunn — BST Bgl H1A, BST-ID 1695
+- Preding-Wieselsdorf — BST Pwd, BST-ID 1789
+- Premstätten-Tobelbad — BST Pms, BST-ID 1723
+- Pruggern — BST Grb H1, BST-ID 687
+- Pürgg — BST Rg H1K, BST-ID 1844
+- Purkla — BST Gof H3, BST-ID 665
+- Raaba — BST Mra, BST-ID 1391
+- Rohr — BST Stu H1, BST-ID 2136
+- Rohrbach-Vorau — BST Rv H1, BST-ID 5865935
+- Scheifling — BST Sf, BST-ID 1994
+- Schladming — BST Sdg, BST-ID 1970
+- Sebersdorf — BST Seb, BST-ID 1972
+- Selzthal — BST Sl, BST-ID 2023 *(nur DB-Stimme)*
+- Skiflugschanze Kulm — BST Ku H1, BST-ID 1106
+- Söchau — BST Sou, BST-ID 2051
+- Söding-Mooskirchen — BST Smk, BST-ID 2032
+- Spielberg — BST Kd H1, BST-ID 1013
+- Spielfeld-Straß — BST Sd, BST-ID 1966
+- Spital am Semmering — BST Sps, BST-ID 2072
+- St.Georgen ob Judenburg — BST Tel H1, BST-ID 2212
+- St.Johann i.d.Haide — BST Gd H1, BST-ID 972
+- St.Marein-St.Lorenzen — BST Mas, BST-ID 1342
+- St.Martin i.S.-Bergla — BST Bgl, BST-ID 156
+- St.Michael — BST M, BST-ID 1304
+- St.Peter im Sulmtal — BST Dlb H3, BST-ID 2176
+- Stadt Rottenmann — BST Rms, BST-ID 1864
+- Stainach-Irdning — BST Rg, BST-ID 1842
+- Stein a.d.Enns — BST Oeb H1, BST-ID 1608
+- Steinhaus — BST Sem H1, BST-ID 1985
+- Stübing — BST Pg H1, BST-ID 1699
+- Studenzen-Fladnitz — BST Stu, BST-ID 2134
+- Takern-St.Margarethen — BST Tak, BST-ID 625
+- Tauchen-Schaueregg — BST Tau, BST-ID 2201
+- Tauplitz — BST Ku, BST-ID 1105
+- Thalheim-Pöls — BST Tel, BST-ID 2211
+- Trieben — BST Tb, BST-ID 2203
+- Übersbach — BST Fue H1, BST-ID 514
+- Unzmarkt — BST Um, BST-ID 2288
+- Voitsberg — BST Vob, BST-ID 2339
+- Wald am Schoberpaß — BST Was, BST-ID 2386
+- Wartberg im Mürztal — BST War, BST-ID 2385
+- Weißenbach-St.Gallen — BST Weg, BST-ID 2415
+- Weitersfeld a.d.Mur — BST Wem, BST-ID 2420
+- Werndorf — BST Wr, BST-ID 2504
+- Weststeiermark — BST Wst, BST-ID 5705361
+- Wettmannstätten — BST Wtt, BST-ID 1791
+- Wies-Eibiswald — BST Wew, BST-ID 2440
+- Wies Markt — BST Bgl H2, BST-ID 1696
+- Wildon — BST Wi, BST-ID 2456
+- Wörschach — BST Ln H1, BST-ID 2397
+- Zeltweg — BST Zg, BST-ID 2556
+
+## Kärnten (97)
+- Annenheim — BST Saf H1, BST-ID 1932
+- Arnoldstein — BST Dr, BST-ID 296
+- Berg im Drautal — BST De H1, BST-ID 273
+- Bleiburg/Pliberk — BST Ble, BST-ID 173
+- Bleiburg Stadt/Pliberk mesto — BST Blg, BST-ID 388
+- Dellach im Drautal — BST De, BST-ID 272
+- Emmersdorf — BST Noe H1, BST-ID 1565
+- Faak am See — BST Fas, BST-ID 403
+- Feldkirchen in Kärnten — BST Fel, BST-ID 426
+- Ferndorf — BST Ro H1, BST-ID 1872
+- Finkenstein — BST Vu H2, BST-ID 2338
+- Föderlach — BST Foe, BST-ID 482
+- Friesach — BST Fi, BST-ID 433
+- Fürnitz — BST Fn, BST-ID 481
+- Glandorf — BST Vps H1, BST-ID 2347
+- Glanegg — BST Gla, BST-ID 618
+- Gödersdorf — BST Vu H1, BST-ID 2337
+- Görtschach-Förolach — BST Ssv H1, BST-ID 723
+- Grafenstein — BST Gra, BST-ID 683
+- Greifenburg-Weißensee — BST Gre, BST-ID 689
+- Hermagor — BST Her, BST-ID 799
+- Irschen — BST Od H1, BST-ID 1604
+- Kappel am Krappfeld — BST Tr H1, BST-ID 2246
+- Klagenfurt Annabichl — BST Mal H1, BST-ID 1336
+- Klagenfurt Ebenthal — BST Gra H1, BST-ID 685
+- Klagenfurt Hbf — BST Kt, BST-ID 1098 *(nur DB-Stimme)*
+- Klagenfurt Lend — BST Kt H1, BST-ID 1099
+- Klagenfurt Ostbf — BST Kto, BST-ID 1337
+- Klagenfurt Süd — BST Kts, BST-ID 5091980
+- Klagenfurt West — BST Kt H2, BST-ID 5091977
+- Kleblach-Lind — BST Kel, BST-ID 1016
+- Kolbnitz — BST Kl, BST-ID 1050
+- Köttmannsdorf Lambichl — BST Kt H1A, BST-ID 5738657
+- Krumpendorf — BST Krd, BST-ID 1082
+- Kühnsdorf Klopeiner See — BST Khd, BST-ID 5012219
+- Launsdorf-Hochosterwitz — BST Lad, BST-ID 1133
+- Ledenitzen — BST Fas H1, BST-ID 5270173
+- Lendorf — BST Ssn H1, BST-ID 2088
+- Liebenfels Haltestelle — BST Vs H2, BST-ID 2649
+- Lind-Rosegg — BST Vel H1, BST-ID 2312
+- Mallnitz-Obervellach — BST Ma, BST-ID 1311
+- Maria Rain — BST Mrn, BST-ID 1456
+- Maria Saal — BST Mal, BST-ID 1332
+- Markt Paternion — BST Ro H2, BST-ID 1873
+- Markt Sachsenburg — BST Kel H1, BST-ID 1018
+- Mautbrücken — BST Gla H1, BST-ID 619
+- Micheldorf-Hirt — BST Fi H1, BST-ID 436
+- Mittlern — BST Ble H2, BST-ID 176
+- Möllbrücke-Sachsenburg — BST Ssn, BST-ID 2087
+- Mühldorf-Möllbrücke — BST Kl H1, BST-ID 1394
+- Neuhaus a.d.Gail — BST Fn H1, BST-ID 2356
+- Nötsch — BST Noe, BST-ID 1564
+- Oberdrauburg — BST Od, BST-ID 1603
+- Ossiach-Bodensdorf — BST Oi, BST-ID 1618
+- Passering — BST Tr H2, BST-ID 2247
+- Paternion-Feistritz — BST Pf H1, BST-ID 5078010
+- Pöckau — BST Vw H1, BST-ID 2357
+- Pörtschach am Wörthersee — BST Pow, BST-ID 1731
+- Pressegger See — BST Ssv H2, BST-ID 724
+- Pritschitz — BST Krd H1, BST-ID 1083
+- Puch — BST Pf H3, BST-ID 1692
+- Pusarnitz — BST Uz, BST-ID 2301
+- Rosenbach — BST Rn, BST-ID 1867
+- Rothenthurn — BST Ro, BST-ID 1869
+- Sattendorf — BST Saf, BST-ID 1931
+- Spittal-Millstättersee — BST Stt, BST-ID 2131 *(nur DB-Stimme)*
+- St.Andrä im Lavanttal — BST An, BST-ID 64
+- St.Georgen am Längsee — BST Lad H1, BST-ID 1134
+- St.Martin-Sittich — BST Sms, BST-ID 2036
+- St.Michael ob Bleiburg/Smihel nad Pliberkom — BST Ble H1, BST-ID 175
+- St.Paul im Lavanttal — BST Lav, BST-ID 5705364
+- St.Stefan im Lavanttal — BST Ssl, BST-ID 2082
+- St.Stefan-Vorderberg — BST Ssv, BST-ID 2089
+- St.Urban am Ossiachersee — BST Oi H1, BST-ID 1619
+- St.Veit a.d.Glan — BST Vps, BST-ID 2345
+- St.Veit a.d.Glan Westbf — BST Vs, BST-ID 2352
+- Steindorf am Ossiachersee — BST Sos, BST-ID 2050
+- Steinfeld im Drautal — BST Std, BST-ID 2100
+- Tauchendorf-Haidensee — BST Lif H1, BST-ID 1222
+- Thörl-Maglern — BST Th, BST-ID 2216
+- Tiffen — BST Fel H1, BST-ID 427
+- Töschling — BST Pow H1, BST-ID 1732
+- Treibach-Althofen — BST Tr, BST-ID 2245
+- Velden am Wörthersee — BST Vel, BST-ID 2310
+- Vellach-Khünburg — BST Ssv H3, BST-ID 725
+- Villach Hbf — BST Vb, BST-ID 2306 *(nur DB-Stimme)*
+- Villach Hbf Autoreisezug — BST Vba, BST-ID 1474
+- Villach Landskron — BST Ru H1, BST-ID 5402526
+- Villach Seebach — BST Foe H1, BST-ID 483
+- Villach St.Ruprecht — BST Ru, BST-ID 1895
+- Villach Warmbad — BST Vf H1, BST-ID 2316
+- Villach Westbf — BST Vf, BST-ID 2315
+- Weissenstein-Kellerberg — BST Pf H2, BST-ID 1691
+- Weizelsdorf — BST Wef, BST-ID 2412
+- Wiederndorf-Aich/Vidra vas-Dob — BST Wia, BST-ID 5012210
+- Wolfsberg — BST Wog, BST-ID 2494
+- Wolfsberg Reding — BST Wog H1, BST-ID 2496
+
+## Tirol (67)
+- Abfaltersbach — BST Abf H1, BST-ID 5517155
+- Bichlbach-Almkopfbahn — BST Bch H1H, BST-ID 1262120
+- Bichlbach-Berwang — BST Bch, BST-ID 139
+- Brixlegg — BST Bri, BST-ID 217
+- Dölsach — BST Doe, BST-ID 291
+- Ehrwald-Zugspitzbahn — BST Eh, BST-ID 340
+- Flaurling — BST Zl K1, BST-ID 2570
+- Fritzens-Wattens — BST Fw, BST-ID 517
+- Gießenbach — BST Set K1, BST-ID 1993
+- Gries — BST Sti K1, BST-ID 2112
+- Haiming — BST Siz H1, BST-ID 2019
+- Hall in Tirol — BST H, BST-ID 754
+- Hall-Thaur — BST H H1, BST-ID 4872531
+- Hatting — BST Zl H2, BST-ID 2569
+- Heinfels — BST Sil H1H, BST-ID 5517158
+- Heiterwang-Plansee — BST Bch H2H, BST-ID 140
+- Imst-Pitztal — BST Im, BST-ID 942 *(nur DB-Stimme)*
+- Imsterberg — BST Im H1, BST-ID 946
+- Innsbruck Messe — BST H H3, BST-ID 4872534
+- Inzing — BST Zl H1, BST-ID 2568
+- Jenbach — BST Jb, BST-ID 961 *(nur DB-Stimme)*
+- Kematen in Tirol — BST Vl H1, BST-ID 2330
+- Kirchbichl — BST Kir, BST-ID 1044
+- Kufstein — BST K, BST-ID 984 *(nur DB-Stimme)*
+- Kundl — BST Kn, BST-ID 1065
+- Lähn — BST Ler H1, BST-ID 1197
+- Landeck-Zams — BST Le, BST-ID 1180 *(nur DB-Stimme)*
+- Lermoos — BST Ler, BST-ID 1196
+- Lienz — BST Lie, BST-ID 1217
+- Lienz-Peggetz — BST Lie H1, BST-ID 4749447
+- Matrei — BST Mei, BST-ID 1388
+- Mittewald a.d.Drau — BST Abf K1, BST-ID 8
+- Mötz — BST Sts H1, BST-ID 2130
+- Münster-Wiesing — BST Bri H1, BST-ID 218
+- Musau — BST Rt H2, BST-ID 1893
+- Nikolsdorf — BST Doe H1, BST-ID 292
+- Oberhofen im Inntal — BST Zl H3, BST-ID 1400441
+- Ötztal — BST Oz, BST-ID 1649
+- Pflach — BST Rt H1, BST-ID 1891
+- Pill-Vomperbach — BST Sw H1H, BST-ID 2162
+- Rattenberg-Kramsach — BST Rdf H1, BST-ID 2359
+- Reutte in Tirol — BST Rt, BST-ID 1890 *(nur DB-Stimme)*
+- Reutte in Tirol Schulzentrum — BST Bch H4, BST-ID 142
+- Rietz — BST Ts H1, BST-ID 2260
+- Roppen — BST Rop, BST-ID 1882
+- Rum — BST H H2, BST-ID 756
+- Schaftenau — BST K H1, BST-ID 985
+- Scharnitz — BST Snz, BST-ID 2045
+- Schönwies — BST Ss, BST-ID 2079
+- Schwaz — BST Sw, BST-ID 2160
+- Sillian — BST Sil, BST-ID 2015
+- Silz — BST Siz, BST-ID 2018
+- St.Anton am Arlberg — BST Ao, BST-ID 71 *(nur DB-Stimme)*
+- St.Jodok — BST Sti H1, BST-ID 2110
+- Stams — BST Sts, BST-ID 2129
+- Stans — BST Sns H1, BST-ID 962
+- Steinach in Tirol — BST Sti, BST-ID 2108
+- Tassenbach — BST Sil H2, BST-ID 2016
+- Telfs-Pfaffenhofen — BST Ts, BST-ID 2259 *(nur DB-Stimme)*
+- Terfens-Weer — BST Sw H2, BST-ID 2161
+- Thal — BST Tl, BST-ID 2227
+- Ulrichsbrücke-Füssen — BST Rt H3, BST-ID 1894
+- Vils Stadt — BST Vi H1A, BST-ID 5231615
+- Volders-Baumkirchen — BST Fw H1, BST-ID 518
+- Völs — BST Vl, BST-ID 2329
+- Weitlanbrunn — BST Sc H3, BST-ID 1963
+- Zirl — BST Zl, BST-ID 2567

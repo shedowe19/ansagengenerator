@@ -237,7 +237,11 @@ void main() {
       'Umsteigemöglichkeit (Stadt- und Regionalverkehr)',
       'Umsteigemöglichkeit (Stadt-, Regional- und Fernverkehr)',
       'Vorsicht (Aus- und Einsteigen)',
+      'Ausstieg (links)',
+      'Ausstieg (rechts)',
       'Niveauunterschied (Bahnsteigkante)',
+      'Kurzfristige Streckensperre - Störung (mit Umstieg auf Bus)',
+      'Schienenersatzverkehr (SEV) wegen Bauarbeiten',
       'Mind the Gap',
     ];
     expect(InTrainSequence.labelsFor(StationNetwork.db), hasLength(19));
@@ -364,7 +368,11 @@ void main() {
         'oebb_umsteigemoeglichkeit_stadt_regionalverkehr',
         'oebb_umsteigemoeglichkeit_stadt_regional_fernverkehr',
         'oebb_vorsicht_aus_einsteigen',
+        'oebb_ausstieg_links',
+        'oebb_ausstieg_rechts',
         'oebb_niveauunterschied_bahnsteigkante',
+        'oebb_kurzfristige_streckensperre_stoerung_bus',
+        'oebb_schienenersatzverkehr_bauarbeiten',
         'oebb_mind_the_gap',
       ], selectedStationClip: ''),
       <String>[
@@ -377,7 +385,11 @@ void main() {
         'asset:/oebb_voice/text/oebb_umsteigemoeglichkeit_stadt_regionalverkehr.opus',
         'asset:/oebb_voice/text/oebb_umsteigemoeglichkeit_stadt_regional_fernverkehr.opus',
         'asset:/oebb_voice/text/oebb_vorsicht_aus_einsteigen.opus',
+        'asset:/oebb_voice/text/oebb_ausstieg_links.opus',
+        'asset:/oebb_voice/text/oebb_ausstieg_rechts.opus',
         'asset:/oebb_voice/text/oebb_niveauunterschied_bahnsteigkante.opus',
+        'asset:/oebb_voice/text/oebb_kurzfristige_streckensperre_stoerung_bus.opus',
+        'asset:/oebb_voice/text/oebb_schienenersatzverkehr_bauarbeiten.opus',
         'asset:/oebb_voice/text/oebb_mind_the_gap.opus',
       ],
     );

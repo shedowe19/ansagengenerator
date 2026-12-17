@@ -1,0 +1,913 @@
+Bundesland;Station;BST-Code;BST-ID;Produkt;Anmerkung;Hinweis
+Oberösterreich;Achenlohe;Nst H4H;499;3.d;;kein Clip
+Oberösterreich;Achleitnersiedlung;Puw H1A;1787;3.d;;kein Clip
+Oberösterreich;Aigen-Schlägl;Ai;24;3.d;;kein Clip
+Oberösterreich;Aisthofen;P H1;1652;3.d;;kein Clip
+Oberösterreich;Altmünster am Traunsee;Er;376;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Oberösterreich;Andorf;Af;13;3.c;;kein Clip
+Oberösterreich;Ansfelden;T H1;2192;3.d;;kein Clip
+Oberösterreich;Antiesenhofen;Ant;66;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Oberösterreich;Arbing;Arb;80;3.d;;kein Clip
+Oberösterreich;Asten-Fisching;Ens H1;1397220;3.c;;kein Clip
+Oberösterreich;Aurachkirchen;Ak;34;3.d;;kein Clip
+Oberösterreich;Aurolzmünster;Rd H2M;1826;3.d;;kein Clip
+Oberösterreich;Bad Goisern;Stg H1;666;3.d;;kein Clip
+Oberösterreich;Bad Ischl;Il;940;3.d;;kein Clip
+Oberösterreich;Bad Ried;Rd H1M;1825;3.d;;kein Clip
+Oberösterreich;Bad Schallerbach-Wallern;Wa;2365;3.c;;kein Clip
+Oberösterreich;Baumgartenberg;Bb;130;3.d;;kein Clip
+Oberösterreich;Bergern;Otg H1;1644;3.d;;kein Clip
+Oberösterreich;Braunau am Inn;Bru;231;3.c;;kein Clip
+Oberösterreich;Dietrichshofen;Ant H1;69;3.d;;kein Clip
+Oberösterreich;Dornach;Gbk H1;561;3.d;;kein Clip
+Oberösterreich;Dürnbach;Lf H1;1202;3.d;;kein Clip
+Oberösterreich;Dürnberg;Puw H1;1786;3.d;;kein Clip
+Oberösterreich;Ebensee;En;363;3.d;;kein Clip
+Oberösterreich;Ebensee Landungsplatz;En H1;364;3.d;;kein Clip
+Oberösterreich;Eberschwang;Otg H4;390;3.d;;kein Clip
+Oberösterreich;Enns;Ens;370;3.c;;kein Clip
+Oberösterreich;Franckstraße;Lfs;1204;3.d;;kein Clip
+Oberösterreich;Freistadt;Fr;486;3.d;;kein Clip
+Oberösterreich;Friedburg;Nsf;496;3.d;;kein Clip
+Oberösterreich;Gaflenz;Ob H2;1599;3.d;;kein Clip
+Oberösterreich;Gaisbach-Wartberg;Ga;545;3.d;;kein Clip
+Oberösterreich;Garsten;Gst;716;3.d;;kein Clip
+Oberösterreich;Geinberg;Gur H1;746;3.d;;kein Clip
+Oberösterreich;Gerling OÖ;Rog H2;1880;3.d;;kein Clip
+Oberösterreich;Gmunden;Gz;752;3.d;;kein Clip
+Oberösterreich;Goisern Jodschwefelbad;Gj;599;3.d;;kein Clip
+Oberösterreich;Gopperding;Ant H3;2240;3.d;;kein Clip
+Oberösterreich;Grein-Bad Kreuzen;Gbk;560;3.d;;kein Clip
+Oberösterreich;Grein Stadt;Ges;579;3.d;;kein Clip
+Oberösterreich;Grieskirchen-Gallspach;Gk;601;3.c;;kein Clip
+Oberösterreich;Großendorf;Gdf;563;3.d;;kein Clip
+Oberösterreich;Großraming;Rei H2;700;3.d;;kein Clip
+Oberösterreich;Grünau im Almtal;Gue;736;3.d;;kein Clip
+Oberösterreich;Gurten;Gur;745;3.d;;kein Clip
+Oberösterreich;Hagenau im Innkreis;Mig H1;1419;3.d;;kein Clip
+Oberösterreich;Haiding;Had;768;3.d;;kein Clip
+Oberösterreich;Hallstatt;Oa H1;1596;3.d;;kein Clip
+Oberösterreich;Hart im Innkreis;Mn H1;1441;3.d;;kein Clip
+Oberösterreich;Haslach;Hah;774;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Oberösterreich;Hausruck;Otg H3;896;3.d;;kein Clip
+Oberösterreich;Hinterstoder;Hst;899;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Oberösterreich;Holzleithen;Otg H2;883;3.d;;kein Clip
+Oberösterreich;Iglmühle;Nef H2;1516;3.d;;kein Clip
+Oberösterreich;Kammer-Schörfling;Kms;1064;3.d;;kein Clip
+Oberösterreich;Kastenreith;Wey H1;2442;3.d;;kein Clip
+Oberösterreich;Katsdorf;Lu H1;1281;3.d;;kein Clip
+Oberösterreich;Kefermarkt;Kf;1024;3.d;;kein Clip
+Oberösterreich;Kematen-Piberbach;Kek;1015;3.d;;kein Clip
+Oberösterreich;Kimpling;Neu H1;1529;3.d;;kein Clip
+Oberösterreich;Kirchdorf a.d.Krems;Kik;1039;3.c;;kein Clip
+Oberösterreich;Klaus;Kus;1111;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Oberösterreich;Kleinreifling;Kg;1031;3.d;;kein Clip
+Oberösterreich;Kleinzell;Nen H1;1520;3.d;;kein Clip
+Oberösterreich;Kothmühle;Ssm H1;2086;3.d;;kein Clip
+Oberösterreich;Kremsmünster;Kre;1084;3.d;;kein Clip
+Oberösterreich;Kumpfmühl;Neu H2;1531;3.d;;kein Clip
+Oberösterreich;Küpfern Haltestelle;Rei H3;1416;3.d;;kein Clip
+Oberösterreich;Lacken;Rog H1;1879;3.d;;kein Clip
+Oberösterreich;Lahrndorf;Lf;1201;3.d;;kein Clip
+Oberösterreich;Lasberg-St.Oswald;Kf H1;1025;3.d;;kein Clip
+Oberösterreich;Lauffen;Gj H1;600;3.d;;kein Clip
+Oberösterreich;Lehen-Altensam;At H1;92;3.d;;kein Clip
+Oberösterreich;Lengau;Nst H2H;497;3.d;;kein Clip
+Oberösterreich;Lenzing;Lng;1248;3.d;;kein Clip
+Oberösterreich;Lenzing Ort;Lng H1;1250;3.d;;kein Clip
+Oberösterreich;Linz Ebelsberg;Ast H2;88;3.c;;kein Clip
+Oberösterreich;Linz Oed;Lz H1W;1297;3.d;;kein Clip
+Oberösterreich;Linz Pichling;Ast H1;87;3.d;;kein Clip
+Oberösterreich;Linz Urfahr;Uf;2280;3.d;;kein Clip
+Oberösterreich;Linz Wegscheid;Wd;2398;3.d;;kein Clip
+Oberösterreich;Losenstein;Lon;1261;3.d;;kein Clip
+Oberösterreich;Lungitz;Lu;1280;3.d;;kein Clip
+Oberösterreich;Mattighofen;Mho;1407;3.d;;kein Clip
+Oberösterreich;Mauerkirchen;Mau;1364;3.d;;kein Clip
+Oberösterreich;Mauthausen;Mh;1401;3.d;;kein Clip
+Oberösterreich;Micheldorf;Mid;1413;3.c;;kein Clip
+Oberösterreich;Mining;Mig;1418;3.d;;kein Clip
+Oberösterreich;Mühlheim;Ath H1;96;3.d;;kein Clip
+Oberösterreich;Munderfing;Mun;1475;3.d;;kein Clip
+Oberösterreich;Nettingsdorf;Net;1526;3.d;;kein Clip
+Oberösterreich;Neufelden;Nef;1514;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Oberösterreich;Neuhaus-Niederwaldkirchen;Nen;1519;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Oberösterreich;Neuhofen a.d.Krems;Nkr;1557;3.d;;kein Clip
+Oberösterreich;Neukirchen-Gampern;Tm H1;2229;3.d;;kein Clip
+Oberösterreich;Neumarkt-Kallham;Neu;1528;3.c;;kein Clip
+Oberösterreich;Neuratting;Rd H3;1827;3.d;;kein Clip
+Oberösterreich;Nöstlbach-St.Marien;Net H1;1527;3.d;;kein Clip
+Oberösterreich;Nußbach;Wak H1;2377;3.d;;kein Clip
+Oberösterreich;Oberbrunn;Otg H5;392;3.d;;kein Clip
+Oberösterreich;Oberhart;Sth H1;2107;3.d;;kein Clip
+Oberösterreich;Oberland Haltestelle;Ob H1H;5275915;3.d;;kein Clip
+Oberösterreich;Obernberg-Altheim;Ath;95;3.d;;kein Clip
+Oberösterreich;Obersee;Oa H2;1597;3.d;;kein Clip
+Oberösterreich;Oberthalheim-Timelkam;Vk H1;2327;3.d;;kein Clip
+Oberösterreich;Obertrattnach-Markt Hofkirchen;Gk H1;603;3.d;;kein Clip
+Oberösterreich;Obertraun-Dachsteinhöhlen;Oa;1593;3.d;;kein Clip
+Oberösterreich;Obertraun-Koppenbrüllerhöhle;Au H1;98;3.d;;kein Clip
+Oberösterreich;Oepping;Oep;1611;3.d;;kein Clip
+Oberösterreich;Ottensheim;Ott;1646;3.d;;kein Clip
+Oberösterreich;Ottnang-Wolfsegg;Otg;1643;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Oberösterreich;Perg;P;1650;3.d;;kein Clip
+Oberösterreich;Perg Schulzentrum;Arb H1;81;3.d;;kein Clip
+Oberösterreich;Peterskirchen;Pra H2;1748;3.d;;kein Clip
+Oberösterreich;Pettenbach;Peb;1680;3.d;;kein Clip
+Oberösterreich;Pinsdorf;Gz H1;753;3.d;;kein Clip
+Oberösterreich;Pram-Haag;Pra;1745;3.d;;kein Clip
+Oberösterreich;Pregarten;Pre;1749;3.c;;kein Clip
+Oberösterreich;Puchenau;Uf H1;2281;3.d;;kein Clip
+Oberösterreich;Puchenau West;Puw;1785;3.d;;kein Clip
+Oberösterreich;Pulgarn;Sy H1;2183;3.d;;kein Clip
+Oberösterreich;Reichraming;Rei;1834;3.d;;kein Clip
+Oberösterreich;Ried im Innkreis;Rd;1819;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Oberösterreich;Riedau;Ri;1851;3.d;;kein Clip
+Oberösterreich;Rohr-Bad Hall;Rr;1885;3.d;;kein Clip
+Oberösterreich;Rohrbach-Berg;Rob;1876;3.d;;kein Clip
+Oberösterreich;Roßleithen;Piv H1;1708;3.d;;kein Clip
+Oberösterreich;Rottenegg;Rog;1877;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Oberösterreich;Sattledt;Sad;1927;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Oberösterreich;Saxen;Ax;112;3.d;;kein Clip
+Oberösterreich;Schalchen-Mattighofen;Mun H1;5267955;3.d;;kein Clip
+Oberösterreich;Schärding;Sch;1965;3.c;;kein Clip
+Oberösterreich;Scharnstein-Mühldorf;Ssm;2085;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Oberösterreich;Schauersberg;Scb;1964;3.d;;kein Clip
+Oberösterreich;Schlägl;Oep H1;1613;3.d;;kein Clip
+Oberösterreich;Schlierbach;Srb;2077;3.d;;kein Clip
+Oberösterreich;Schloß Haus;Ga H1;546;3.d;;kein Clip
+Oberösterreich;Schlüßlberg;Wa H1;2366;3.d;;kein Clip
+Oberösterreich;Schwertberg;Swb;2173;3.d;;kein Clip
+Oberösterreich;Siebenmühlen-Rosenau;Lng H2;1251;3.d;;kein Clip
+Oberösterreich;Spital am Pyhrn;Spi;2066;3.d;;kein Clip
+Oberösterreich;St.Georgen a.d.Gusen;Sge;1999;3.c;;kein Clip
+Oberösterreich;St.Georgen a.d.Gusen Ort;Sge H1;2000;3.d;;kein Clip
+Oberösterreich;St.Georgen a.d.Mattig;Mau H1;1366;3.d;;kein Clip
+Oberösterreich;St.Martin im Innkreis;Mn;1439;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Oberösterreich;St.Nikola-Struden;Nk;1555;3.d;;kein Clip
+Oberösterreich;St.Pantaleon Pyburg;Mh H1;1405;3.d;;kein Clip
+Oberösterreich;Stadl-Paura;Stp;2123;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich. Die voraussichtliche Übernahme der Betriebsführung durch ein anderes Eisenbahninfrastrukturunternehmen ist ca. ab Mitte 2028 geplant.;kein Clip
+Oberösterreich;Steeg-Gosau;Stg;2104;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Oberösterreich;Steinbachbrücke;Sbb;1946;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Oberösterreich;Steinhaus bei Wels;Sth;2105;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Oberösterreich;Steinkogel;Law H2;1160;3.d;;kein Clip
+Oberösterreich;Steyr;Stb;2099;3.c;;kein Clip
+Oberösterreich;Steyr Münichholz;Sbw H1;1849;3.d;;kein Clip
+Oberösterreich;Steyregg;Sy;2182;3.d;;kein Clip
+Oberösterreich;Suben;Ant H2;70;3.d;;kein Clip
+Oberösterreich;Summerau;Smr;2034;3.d;;kein Clip
+Oberösterreich;Taufkirchen a.d. Pram;Tp;2236;3.d;;kein Clip
+Oberösterreich;Teichstätt;Nst H3H;498;3.d;;kein Clip
+Oberösterreich;Ternberg;Te;2209;3.d;;kein Clip
+Oberösterreich;Trattenbach;Te H1;2210;3.d;;kein Clip
+Oberösterreich;Traun;T;2190;3.c;;kein Clip
+Oberösterreich;Traun St.Martin;Wd H1;2399;3.d;;kein Clip
+Oberösterreich;Traunkirchen;Tk;2226;3.d;;kein Clip
+Oberösterreich;Traunkirchen Ort;En H2;365;3.d;;kein Clip
+Oberösterreich;Traxenbichl;Tx;2275;3.d;;kein Clip
+Oberösterreich;Unterhart;Uh;2282;3.d;;kein Clip
+Oberösterreich;Uttendorf-Helpfau;Mho H2;1409;3.d;;kein Clip
+Oberösterreich;Viechtwang;Viw;2325;3.d;;kein Clip
+Oberösterreich;Voitsdorf;Voi;2340;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Oberösterreich;Walding;Ott H1;1647;3.d;;kein Clip
+Oberösterreich;Wankham;Ak H1;37;3.d;;kein Clip
+Oberösterreich;Wartberg a.d.Krems;Wak;2375;3.c;;kein Clip
+Oberösterreich;Wels Lokalbahn;Wl;2480;3.d;;kein Clip
+Oberösterreich;Wels Messe;Wl H1;2482;3.d;;kein Clip
+Oberösterreich;Wendling;Neu H1P;1530;3.d;;kein Clip
+Oberösterreich;Wernstein;Sch H1;2426;3.d;;kein Clip
+Oberösterreich;Weyer;Wey;2441;3.d;;kein Clip
+Oberösterreich;Wiesmühle;Gdf H1;564;3.d;;kein Clip
+Oberösterreich;Wilfling;Voi H2;2342;3.d;;kein Clip
+Oberösterreich;Windischgarsten;Win;2468;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Oberösterreich;Wolfshütte;At H2;93;3.d;;kein Clip
+Oberösterreich;Zell a.d.Pram;Ri H1;1852;3.d;;kein Clip
+Niederösterreich;Absdorf-Hippersdorf;Ah;17;3.c;;kein Clip
+Niederösterreich;Achau;Ach;11;3.c;;kein Clip
+Niederösterreich;Allentsteig;All;41;3.d;;kein Clip
+Niederösterreich;Altenhof;Plk H1;1716;3.d;;kein Clip
+Niederösterreich;Amstetten;Ams;55;3.c;;kein Clip
+Niederösterreich;Angern;Ag;15;3.c;;kein Clip
+Niederösterreich;Aschbach Haltestelle;Ams H2;1265643;3.d;;kein Clip
+Niederösterreich;Aspang Markt;Ap;75;3.d;;kein Clip
+Niederösterreich;Atzenbrugg;Tfd H2;1387;3.d;;kein Clip
+Niederösterreich;Ausschlag-Zöbern;Auz;99;3.d;;kein Clip
+Niederösterreich;Bad Deutsch Altenburg;Bde;143;3.d;;kein Clip
+Niederösterreich;Bad Erlach;Ela;359;3.d;;kein Clip
+Niederösterreich;Bad Fischau;Fwa H1;442;3.d;;kein Clip
+Niederösterreich;Bad Fischau-Brunn;Fib;440;3.d;;kein Clip
+Niederösterreich;Bad Vöslau;Bvs;253;3.c;;kein Clip
+Niederösterreich;Baden;Bf H1;149;3.c;;kein Clip
+Niederösterreich;Berndorf Fabrik;Tf;2214;3.d;;kein Clip
+Niederösterreich;Berndorf Stadt;Tf H1;2215;3.d;;kein Clip
+Niederösterreich;Bernhardsthal;Beh;145;3.d;;kein Clip
+Niederösterreich;Bisamberg;J H2;960;3.d;;kein Clip
+Niederösterreich;Blindenmarkt;Kar H2;177;3.c;;kein Clip
+Niederösterreich;Böheimkirchen;Bh;163;3.c;;kein Clip
+Niederösterreich;Böhlerwerk a.d.Ybbs;Hk H3;1889;3.d;;kein Clip
+Niederösterreich;Breiteneich bei Horn;Sh H1H;2010;3.d;;kein Clip
+Niederösterreich;Breitensee N.Ö.;Sfl H1;1996;3.c;;kein Clip
+Niederösterreich;Breitenstein;Bt;248;3.d;;kein Clip
+Niederösterreich;Breitenwaida;Gr H1;680;3.d;;kein Clip
+Niederösterreich;Bruck a.d.Leitha;Bl;172;3.c;;kein Clip
+Niederösterreich;Brunn a.d.Pitten;Ela H1;360;3.d;;kein Clip
+Niederösterreich;Brunn an der Schneebergbahn;Fib H1;441;3.d;;kein Clip
+Niederösterreich;Brunn-Maria Enzersdorf;Bu;252;3.c;;kein Clip
+Niederösterreich;Buchberg;Gas H1;555;3.d;Ab Netzfahrplanperiode 2027 wird die Station voraussichtlich nicht mehr angeboten.;kein Clip
+Niederösterreich;Deutsch Wagram;Wg;2447;3.c;;kein Clip
+Niederösterreich;Dorf a.d.Enns;Ern H1;384;3.d;;kein Clip
+Niederösterreich;Dreistetten;Pie H1;1706;3.d;;kein Clip
+Niederösterreich;Drösing;Drg;299;3.d;;kein Clip
+Niederösterreich;Dürnkrut;Due;301;3.d;;kein Clip
+Niederösterreich;Dürrwien;Pm H2;1720;3.d;;kein Clip
+Niederösterreich;Ebenfurth;Ef;325;3.d;;kein Clip
+Niederösterreich;Ebreichsdorf;Ebr;309;3.c;;kein Clip
+Niederösterreich;Edlitz-Grimmenstein;Edl;321;3.d;;kein Clip
+Niederösterreich;Eggenburg;Egg;336;3.d;;kein Clip
+Niederösterreich;Eichberg;Eib;341;3.d;;kein Clip
+Niederösterreich;Eichgraben-Altlengbach;Rw H1;1905;3.c;;kein Clip
+Niederösterreich;Ennsdorf;Sv H1;2152;3.d;;kein Clip
+Niederösterreich;Enzersdorf bei Staatz;Enz;373;3.d;;kein Clip
+Niederösterreich;Enzesfeld-Lindabrunn;Ez;394;3.d;;kein Clip
+Niederösterreich;Erlauf;Erf;379;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Niederösterreich;Ernsthofen;Ern;383;3.d;;kein Clip
+Niederösterreich;Etsdorf-Straß;Edo;324;3.d;;kein Clip
+Niederösterreich;Felixdorf;Fld;462;3.c;;kein Clip
+Niederösterreich;Fels;Fs;506;3.d;;kein Clip
+Niederösterreich;Feuerwerksanstalt;Fwa;443;3.d;;kein Clip
+Niederösterreich;Fischamend;Fam;402;3.d;;kein Clip
+Niederösterreich;Flughafen Wien;Fws;528;3.c;;kein Clip
+Niederösterreich;Frättingsdorf;Ft;510;3.d;;kein Clip
+Niederösterreich;Furth-Göttweig;Fh H1;431;3.d;;kein Clip
+Niederösterreich;Furth-Palt;Fh;430;3.d;;kein Clip
+Niederösterreich;Gaisruck;Hui H1;2143;3.d;;kein Clip
+Niederösterreich;Gänserndorf;Gae;547;3.c;;kein Clip
+Niederösterreich;Gars-Thunau;Gas;554;3.d;;kein Clip
+Niederösterreich;Gedersdorf;Hfa H1H;822;3.d;;kein Clip
+Niederösterreich;Gemeinlebarn;Mos H3;1449;3.d;;kein Clip
+Niederösterreich;Gerasdorf;Gef;570;3.c;;kein Clip
+Niederösterreich;Getzersdorf;Tra H1;2252;3.d;;kein Clip
+Niederösterreich;Gleißenfeld;Ses H1;1990;3.d;;kein Clip
+Niederösterreich;Glinzendorf;Raf H1;1813;3.d;;kein Clip
+Niederösterreich;Gloggnitz;Glo;626;3.c;;kein Clip
+Niederösterreich;Gmünd NÖ;Gm;630;3.c;;kein Clip
+Niederösterreich;Gobelsburg;Lis H1;1235;3.d;;kein Clip
+Niederösterreich;Göllersdorf;Gr;679;3.d;;kein Clip
+Niederösterreich;Göpfritz;Gf;580;3.d;;kein Clip
+Niederösterreich;Götzendorf;Goe;654;3.d;;kein Clip
+Niederösterreich;Gramatneusiedl;Gn;642;3.c;;kein Clip
+Niederösterreich;Greifenstein-Altenberg;Kz H2;1119;3.d;;kein Clip
+Niederösterreich;Greinsfurth;Ams H1U;59;3.d;;kein Clip
+Niederösterreich;Groß Sierning;Sie;1676;3.d;;kein Clip
+Niederösterreich;Großweikersdorf;Wk;2472;3.d;;kein Clip
+Niederösterreich;Grünbach am Schneeberg;Gru;706;3.d;;kein Clip
+Niederösterreich;Grünbach Kohlenwerk;Gru H2;709;3.d;;kein Clip
+Niederösterreich;Grünbach Schule;Gru H1;708;3.d;;kein Clip
+Niederösterreich;Gumpoldskirchen;Md H2;1379;3.d;;kein Clip
+Niederösterreich;Guntersdorf;Gud;734;3.d;;kein Clip
+Niederösterreich;Guntramsdorf-Kaiserau Haltestelle;Guk H1;740;3.d;;kein Clip
+Niederösterreich;Guntramsdorf Thallern;Md H1;1378;3.d;;kein Clip
+Niederösterreich;Gutenstein;Gt;722;3.d;;kein Clip
+Niederösterreich;Hadersdorf am Kamp;Hfa;820;3.c;;kein Clip
+Niederösterreich;Hainburg a.d.Donau Kulturfabrik;Hai;775;3.d;;kein Clip
+Niederösterreich;Hainburg a.d.Donau Personenbf;Hai H1;777;3.d;;kein Clip
+Niederösterreich;Hainburg a.d.Donau Ungartor;Hai H2;778;3.d;;kein Clip
+Niederösterreich;Hainfeld;Hn;852;3.d;;kein Clip
+Niederösterreich;Haslau a.d.Donau;Hlu;850;3.d;;kein Clip
+Niederösterreich;Hausleiten;Hui;2144;3.d;;kein Clip
+Niederösterreich;Hautzendorf;Snb H1;2041;3.d;;kein Clip
+Niederösterreich;Helmahof;Wg H1;2448;3.d;;kein Clip
+Niederösterreich;Hennersdorf;Hnd;856;3.c;;kein Clip
+Niederösterreich;Herzogenburg;Ho;858;3.c;;kein Clip
+Niederösterreich;Herzogenburg Stadt;Tra H2;2253;3.d;;kein Clip
+Niederösterreich;Herzogenburg-Wielandsthal;Stf H1;2103;3.d;;kein Clip
+Niederösterreich;Herzograd;Sv H1E;2153;3.d;;kein Clip
+Niederösterreich;Hetzmannsdorf-Wullersdorf;Hm;851;3.d;;kein Clip
+Niederösterreich;Hilm-Kematen;Hk;839;3.d;;kein Clip
+Niederösterreich;Himberg;Him;835;3.d;;kein Clip
+Niederösterreich;Hirschbach;Vit H1;2324;3.d;;kein Clip
+Niederösterreich;Hirtenberg;Ez H1;396;3.d;;kein Clip
+Niederösterreich;Höbersdorf;Si H1;2013;3.d;;kein Clip
+Niederösterreich;Höflein a.d.Donau;Kz H1;1118;3.d;;kein Clip
+Niederösterreich;Hohenau;Nh;1543;3.d;;kein Clip
+Niederösterreich;Hollabrunn;Oh;1617;3.c;;kein Clip
+Niederösterreich;Hörersdorf;Mb H3;1372;3.d;;kein Clip
+Niederösterreich;Horn;Hna;855;3.d;;kein Clip
+Niederösterreich;Hötzelsdorf-Geras;Hgr;829;3.d;;kein Clip
+Niederösterreich;Irnfritz;Irn;947;3.d;;kein Clip
+Niederösterreich;Jedenspeigen;Due H1;302;3.d;;kein Clip
+Niederösterreich;Kamegg;Hna H3;1818;3.d;;kein Clip
+Niederösterreich;Kapellerfeld;Gef H1;571;3.d;;kein Clip
+Niederösterreich;Katzelsdorf a.d.Leitha;Nbo;1500;3.d;;kein Clip
+Niederösterreich;Kirchberg am Wagram;Kch;1007;3.c;;kein Clip
+Niederösterreich;Kirchstetten;Krt;1090;3.c;;kein Clip
+Niederösterreich;Klamm-Schottwien;Eib H1;1093;3.d;;kein Clip
+Niederösterreich;Kledering;Za;2548;3.d;;kein Clip
+Niederösterreich;Klosterneuburg-Kierling;Ken H1;1020;3.d;;kein Clip
+Niederösterreich;Klosterneuburg-Weidling;Ken;1019;3.d;;kein Clip
+Niederösterreich;Korneuburg;Ko;1066;3.c;;kein Clip
+Niederösterreich;Kottingbrunn;Bvs H1;254;3.d;;kein Clip
+Niederösterreich;Kottingneusiedl;Enz H1;374;3.d;;kein Clip
+Niederösterreich;Kreisbach;Trn H3;2257;3.d;;kein Clip
+Niederösterreich;Krems a.d.Donau;Kr;1076;3.c;;kein Clip
+Niederösterreich;Krenstetten-Biberbach;Ams H3;5;3.d;;kein Clip
+Niederösterreich;Kritzendorf;Kz;1113;3.d;;kein Clip
+Niederösterreich;Kröllendorf;Ul H1;2287;3.d;;kein Clip
+Niederösterreich;Krummnußbaum;Poe H1;1060;3.d;;kein Clip
+Niederösterreich;Küb;Pr H1;1742;3.d;;kein Clip
+Niederösterreich;Laa a.d.Thaya;Laa;1131;3.c;;kein Clip
+Niederösterreich;Ladendorf;Ldf;1566016;3.d;;kein Clip
+Niederösterreich;Langenlebarn;Aw H3;111;3.d;;kein Clip
+Niederösterreich;Langenlois;Lis;1234;3.d;;kein Clip
+Niederösterreich;Langenzersdorf;J H1;959;3.c;;kein Clip
+Niederösterreich;Lanzendorf-Rannersdorf;Zs;2578;3.d;;kein Clip
+Niederösterreich;Lanzenkirchen;Kw;1112;3.d;;kein Clip
+Niederösterreich;Laxenburg-Biedermannsdorf;Lx;1290;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Niederösterreich;Leobendorf-Burg Kreuzenstein;Ko H1;1073;3.c;;kein Clip
+Niederösterreich;Leobersdorf;Lb;1161;3.c;;kein Clip
+Niederösterreich;Lilienfeld;Lil;1223;3.d;;kein Clip
+Niederösterreich;Lilienfeld Krankenhaus;Shr H1;492;3.d;;kein Clip
+Niederösterreich;Limberg-Maissau;Lim;1228;3.d;;kein Clip
+Niederösterreich;Loosdorf;Los;1264;3.c;;kein Clip
+Niederösterreich;Mannswörth;Msw;713;3.d;;kein Clip
+Niederösterreich;Marchegg;Mac;1318;3.c;;kein Clip
+Niederösterreich;Maria Anzbach;Hu H2;912;3.c;;kein Clip
+Niederösterreich;Maria Ellend;Mae;1319;3.d;;kein Clip
+Niederösterreich;Maria Lanzendorf;Mar;1341;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Niederösterreich;Markersdorf a.d.Pielach;Pd H1;1675;3.d;;kein Clip
+Niederösterreich;Marktl;Lil H1;1226;3.d;;kein Clip
+Niederösterreich;Mauer-Öhling;Ams H1;1240764;3.c;;kein Clip
+Niederösterreich;Melk;Los H1;1433;3.c;;kein Clip
+Niederösterreich;Michelhausen;Tfd H1;1386;3.d;;kein Clip
+Niederösterreich;Miesenbach-Waidmannsfeld;Oed H1;1610;3.d;;kein Clip
+Niederösterreich;Mistelbach;Mb;1370;3.c;;kein Clip
+Niederösterreich;Mistelbach Stadt;Mb H1H;1945177;3.d;;kein Clip
+Niederösterreich;Mödling;Md;1377;3.c;;kein Clip
+Niederösterreich;Möllersdorf Aspangbahn;Guk H2;741;3.d;;kein Clip
+Niederösterreich;Moosbierbaum-Heiligeneich;Mos;1444;3.d;;kein Clip
+Niederösterreich;Muckendorf-Wipfing;Aw H2;110;3.d;;kein Clip
+Niederösterreich;Mühling;Wie H1;2461;3.d;;kein Clip
+Niederösterreich;Mühling-Plaika;Wie H2;2462;3.d;;kein Clip
+Niederösterreich;Münchendorf;Mue;1469;3.c;;kein Clip
+Niederösterreich;Neubau-Kreuzstetten;N;1495;3.d;;kein Clip
+Niederösterreich;Neulengbach;Nl;1558;3.d;;kein Clip
+Niederösterreich;Neulengbach Stadt;Hu H4;914;3.c;;kein Clip
+Niederösterreich;Neumarkt a.d.Y-Karlsbach;Kar H1;2531;3.c;;kein Clip
+Niederösterreich;Neunkirchen NÖ;Nek;1517;3.c;;kein Clip
+Niederösterreich;Niederkreuzstetten;Snb H2;2042;3.d;;kein Clip
+Niederösterreich;Ober Piesting;Op;1626;3.d;;kein Clip
+Niederösterreich;Ober Radlberg;Ho H1;862;3.d;;kein Clip
+Niederösterreich;Ober Waltersdorf;Ti H1;2221;3.d;;kein Clip
+Niederösterreich;Obereggendorf;Ed;314;3.d;;kein Clip
+Niederösterreich;Oberolberndorf;Su H1;2142;3.d;;kein Clip
+Niederösterreich;Obersdorf Haltestelle;Gef H3;573;3.c;;kein Clip
+Niederösterreich;Oberweiden;On;1625;3.d;;kein Clip
+Niederösterreich;Oed;Oed;1609;3.d;;kein Clip
+Niederösterreich;Ollersbach;Nl H1;1559;3.d;;kein Clip
+Niederösterreich;Ortmann;Ort;1636;3.d;;kein Clip
+Niederösterreich;Paasdorf;Ldf H1;1496;3.d;;kein Clip
+Niederösterreich;Paudorf;Pau;1665;3.d;;kein Clip
+Niederösterreich;Payerbach-Reichenau;Pr;1741;3.c;;kein Clip
+Niederösterreich;Perchtoldsdorf;Lg H1;1206;3.d;;kein Clip
+Niederösterreich;Pernitz-Muggendorf;Pem;1683;3.d;;kein Clip
+Niederösterreich;Pernitz Raimundviertel;Pem H1;1048281;3.d;;kein Clip
+Niederösterreich;Pernitz Wipfelhofstraße;Ort H1;1637;3.d;;kein Clip
+Niederösterreich;Petersbaumgarten;Sgk H1;2004;3.d;;kein Clip
+Niederösterreich;Petronell-Carnuntum;Pet;1685;3.d;;kein Clip
+Niederösterreich;Petzenkirchen;Erf H1;382;3.d;;kein Clip
+Niederösterreich;Pfaffstätten;Bf;148;3.d;;kein Clip
+Niederösterreich;Pfennigbach;Gru H3;710;3.d;;kein Clip
+Niederösterreich;Piesting;Pie;1705;3.d;;kein Clip
+Niederösterreich;Piesting Harzwerk;Woe H2;1048252;3.d;;kein Clip
+Niederösterreich;Pitten;Ptt;1766;3.d;;kein Clip
+Niederösterreich;Plank am Kamp;Plk;1715;3.d;;kein Clip
+Niederösterreich;Platt;Gud H1;735;3.d;;kein Clip
+Niederösterreich;Pöchlarn;Poe;1725;3.c;;kein Clip
+Niederösterreich;Pottenbrunn;Wgm;1762;3.d;;kein Clip
+Niederösterreich;Pottendorf-Landegg;Wp H1;2501;3.d;;kein Clip
+Niederösterreich;Pottenstein a.d.Triesting;Pt;1759;3.d;;kein Clip
+Niederösterreich;Pottschach;Tn H1;2233;3.d;;kein Clip
+Niederösterreich;Pressbaum;Pm H1;1719;3.d;;kein Clip
+Niederösterreich;Prinzersdorf;Pd;1674;3.d;;kein Clip
+Niederösterreich;Puchberg am Schneeberg;Pub;1773;3.d;;kein Clip
+Niederösterreich;Pürbach-Schrems;Pue;1776;3.d;;kein Clip
+Niederösterreich;Purgstall;Pus;1780;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Niederösterreich;Purkersdorf Sanatorium;Hf H4;808;3.c;;kein Clip
+Niederösterreich;Purkersdorf Zentrum;Upz;2290;3.d;;kein Clip
+Niederösterreich;Raasdorf;Raf;1811;3.c;;kein Clip
+Niederösterreich;Rabensburg;Nh H1;1544;3.d;;kein Clip
+Niederösterreich;Rainfeld-Kleinzell;Br H1;854;3.d;;kein Clip
+Niederösterreich;Ramingdorf-Haidershofen;Rh;1846;3.d;;kein Clip
+Niederösterreich;Regelsbrunn;Reg;1832;3.d;;kein Clip
+Niederösterreich;Rekawinkel;Rw;1904;3.c;;kein Clip
+Niederösterreich;Retz;R;1801;3.d;;kein Clip
+Niederösterreich;Rohrbach a.d.Gölsen;Hn H1;853;3.d;;kein Clip
+Niederösterreich;Rohrendorf;Hfa H1;821;3.d;;kein Clip
+Niederösterreich;Rosenau;Hk H1;1886;3.d;;kein Clip
+Niederösterreich;Rosenburg;Hna H1;1816;3.d;;kein Clip
+Niederösterreich;Rothengrub;Wil H1A;1045853;3.d;;kein Clip
+Niederösterreich;Saffen;Pus H2;1784;3.d;;kein Clip
+Niederösterreich;Sarasdorf;Goe H1;655;3.d;;kein Clip
+Niederösterreich;Säusenstein;Poe H2;1061;3.d;;kein Clip
+Niederösterreich;Sautern-Schiltern;Ptt H1;1768;3.d;;kein Clip
+Niederösterreich;Schauboden;Wie H3;2463;3.d;;kein Clip
+Niederösterreich;Scheibbs;Sbs;1955;3.d;;kein Clip
+Niederösterreich;Scheiblingkirchen-Warth;Sgk;2002;3.d;;kein Clip
+Niederösterreich;Schleinbach;Snb;2040;3.d;;kein Clip
+Niederösterreich;Schlöglmühl;Glo H1;629;3.d;;kein Clip
+Niederösterreich;Schönberg am Kamp;Sbk;1948;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Niederösterreich;Schönborn-Mallebarn;Si H2;2014;3.d;;kein Clip
+Niederösterreich;Schönfeld-Lassee;Sfl;1995;3.c;;kein Clip
+Niederösterreich;Schrambach;Shr;493;3.d;;kein Clip
+Niederösterreich;Schwarzenau;Swu;2179;3.d;;kein Clip
+Niederösterreich;Schwechat;Gs;711;3.c;;kein Clip
+Niederösterreich;Seebenstein;Ses;1989;3.d;;kein Clip
+Niederösterreich;Semmering;Sem;1984;3.d;;kein Clip
+Niederösterreich;Seyring;Gef H2;572;3.d;;kein Clip
+Niederösterreich;Siebenbrunn-Leopoldsdorf;Sbl;1950;3.c;;kein Clip
+Niederösterreich;Siebenhirten;Mb H2H;1371;3.d;;kein Clip
+Niederösterreich;Sierndorf;Si;2012;3.d;;kein Clip
+Niederösterreich;Sierndorf a.d.March;Due H2;303;3.d;;kein Clip
+Niederösterreich;Sigmundsherberg;Sh;2009;3.c;;kein Clip
+Niederösterreich;Silberwald;Str H1;2126;3.c;;kein Clip
+Niederösterreich;Sitzenberg-Reidling;Mos H2H;1450;3.d;;kein Clip
+Niederösterreich;Sollenau;Lb H1;1240760;3.d;;kein Clip
+Niederösterreich;Sölling;Pus H1;1783;3.d;;kein Clip
+Niederösterreich;Sonntagberg;Hk H2;1888;3.d;;kein Clip
+Niederösterreich;Spillern;Ko H2;1074;3.d;;kein Clip
+Niederösterreich;St.Andrä-Wördern;Aw;100;3.c;;kein Clip
+Niederösterreich;St.Egyden;Nb H1S;333;3.d;;kein Clip
+Niederösterreich;St.Georgen am Steinfelde;Wm H1;2485;3.d;;kein Clip
+Niederösterreich;St.Johann-Weistrach;Spw H1;2055;3.d;;kein Clip
+Niederösterreich;St.Peter-Seitenstetten;Sp;2054;3.c;;kein Clip
+Niederösterreich;St.Pölten Bildungscampus;Spr H3;5743597;3.d;;kein Clip
+Niederösterreich;St.Pölten Hbf;Pb;1669;3.b;;nur DB-Stimme vorhanden
+Niederösterreich;St.Pölten-Kaiserwald;Pl;1714;3.d;;kein Clip
+Niederösterreich;St.Pölten-Porschestraße;Spr H2;2070;3.d;;kein Clip
+Niederösterreich;St.Pölten Traisenpark;Vn H1;1253979;3.d;;kein Clip
+Niederösterreich;St.Valentin;Sv;2150;3.c;;kein Clip
+Niederösterreich;St.Veit a.d.Gölsen;Br H2;2317;3.d;;kein Clip
+Niederösterreich;St.Veit a.d.Triesting;Ez H2;397;3.d;;kein Clip
+Niederösterreich;Staatz;Enz K1;375;3.d;;kein Clip
+Niederösterreich;Stadt Haag;Spw H2;763;3.c;;kein Clip
+Niederösterreich;Stadt Waidhofen a.d.Ybbs;Wh H1;2453;3.d;;kein Clip
+Niederösterreich;Statzendorf;Stf;2102;3.d;;kein Clip
+Niederösterreich;Stiefern;Plk H2;2121;3.d;;kein Clip
+Niederösterreich;Stillfried;Ag H1;16;3.d;;kein Clip
+Niederösterreich;Stockerau;Su;2140;3.c;;kein Clip
+Niederösterreich;Strasshof Haltestelle;Shf;2449;3.c;;kein Clip
+Niederösterreich;Tallesbrunn;Gae H2;551;3.d;;kein Clip
+Niederösterreich;Tattendorf;Tat;2199;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Niederösterreich;Teesdorf;Tat H1;2208;3.d;;kein Clip
+Niederösterreich;Ternitz;Tn;2232;3.c;;kein Clip
+Niederösterreich;Theresienfeld;Fld H1;467;3.d;;kein Clip
+Niederösterreich;Traisen;Trn;2254;3.d;;kein Clip
+Niederösterreich;Traisen Markt;Lil H2;1227;3.d;;kein Clip
+Niederösterreich;Traiskirchen Aspangbahn;Ti;2218;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Niederösterreich;Traismauer;Tra;2251;3.d;;kein Clip
+Niederösterreich;Trasdorf;Mos H1;1448;3.d;;kein Clip
+Niederösterreich;Trautmannsdorf a.d.L.;Goe H1A;657;3.d;;kein Clip
+Niederösterreich;Trumau;Ti K1;2220;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Niederösterreich;Tulln an der Donau;Tu;2262;3.c;;kein Clip
+Niederösterreich;Tulln Stadt;Tus;2269;3.c;;kein Clip
+Niederösterreich;Tullnerbach-Pressbaum;Pm;1718;3.c;;kein Clip
+Niederösterreich;Tullnerfeld;Tfd;4384321;3.c;;kein Clip
+Niederösterreich;Ulmerfeld-Hausmening;Ul;2284;3.d;;kein Clip
+Niederösterreich;Ulrichskirchen;Wol H1;2498;3.d;;kein Clip
+Niederösterreich;Unter Höflein;Wil H1;2467;3.d;;kein Clip
+Niederösterreich;Unter Purkersdorf;Up;2289;3.c;;kein Clip
+Niederösterreich;Unter Radlberg;Hor;863;3.d;;kein Clip
+Niederösterreich;Unter Tullnerbach;Up H2;2291;3.d;;kein Clip
+Niederösterreich;Untereggendorf;Ef H1;327;3.d;;kein Clip
+Niederösterreich;Unterkritzendorf;Ken H2;1021;3.d;;kein Clip
+Niederösterreich;Unterretzbach;R H1H;2968346;3.d;;kein Clip
+Niederösterreich;Untersiebenbrunn;Sbl H1;1952;3.d;;kein Clip
+Niederösterreich;Urschendorf;Wz H1;2528;3.d;;kein Clip
+Niederösterreich;Viehofen;Vn;2334;3.d;;kein Clip
+Niederösterreich;Vitis;Vit;2323;3.d;;kein Clip
+Niederösterreich;Wagram-Grafenegg;Fs H1;507;3.d;;kein Clip
+Niederösterreich;Waidhofen a.d.Ybbs;Wh;2452;3.d;;kein Clip
+Niederösterreich;Waldegg;Wag;2372;3.d;;kein Clip
+Niederösterreich;Waldegg-Dürnbach;Wag H1;1252109;3.d;;kein Clip
+Niederösterreich;Wampersdorf;Wp;2499;3.c;;kein Clip
+Niederösterreich;Weikendorf-Dörfles;Gae H1;549;3.d;;kein Clip
+Niederösterreich;Weissenbach-Neuhaus;Web;2409;3.d;;kein Clip
+Niederösterreich;Wiener Neustadt Anemonensee;Nb H1A;1501;3.d;;kein Clip
+Niederösterreich;Wiener Neustadt Civitas Nova;Ed H1;315;3.d;;kein Clip
+Niederösterreich;Wiener Neustadt Hbf;Nb;1499;3.b;;kein Clip
+Niederösterreich;Wiener Neustadt Nord;Fld H2;468;3.d;;kein Clip
+Niederösterreich;Wieselburg a.d.Erlauf;Wie;2459;3.d;;kein Clip
+Niederösterreich;Wiesenfeld-Schwarzenbach;Br H3;2318;3.d;;kein Clip
+Niederösterreich;Wildungsmauer;Reg H1;1833;3.d;;kein Clip
+Niederösterreich;Wilfleinsdorf;Goe H2;656;3.d;;kein Clip
+Niederösterreich;Wilhelmsburg a.d.Traisen;Wm;2484;3.d;;kein Clip
+Niederösterreich;Willendorf;Wil;2466;3.d;;kein Clip
+Niederösterreich;Winzendorf;Wz;2527;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Niederösterreich;Wittmannsdorf;Wit;2469;3.d;;kein Clip
+Niederösterreich;Wolfsbergkogel;Bt H1;249;3.d;;kein Clip
+Niederösterreich;Wolfsthal;Wof;2493;3.d;;kein Clip
+Niederösterreich;Wolkersdorf;Wol;2497;3.c;;kein Clip
+Niederösterreich;Wöllersdorf;Woe;2492;3.d;;kein Clip
+Niederösterreich;Wöllersdorf Marchgraben;Woe H1A;1265698;3.d;;kein Clip
+Niederösterreich;Wopfing;Op H1;1630;3.d;;kein Clip
+Niederösterreich;Ybbs a.d.Donau;Y;2529;3.c;;kein Clip
+Niederösterreich;Zeiselmauer-Königstetten;Aw H1;109;3.d;;kein Clip
+Niederösterreich;Zellerndorf;Zd;2550;3.c;;kein Clip
+Niederösterreich;Ziersdorf;Zf;2554;3.d;;kein Clip
+Niederösterreich;Zöbing;Sbk H1;1949;3.d;;kein Clip
+Wien;Geiselbergstraße;Sah H1;1251761;3.c;;kein Clip
+Wien;Gersthof;Ht H3;904;3.c;;kein Clip
+Wien;Handelskai;Nw H2;1586;3.c;;kein Clip
+Wien;Handelskai;Hak;779;3.d;;kein Clip
+Wien;Hernals;Hns;857;3.c;;kein Clip
+Wien;Jedlersdorf;J;956;3.c;;kein Clip
+Wien;Kaiserebersdorf;Kls;1059;3.c;;kein Clip
+Wien;Krottenbachstraße;Ht H2;903;3.c;;kein Clip
+Wien;Leopoldau;Lp;1266;3.c;;kein Clip
+Wien;Liesing;Lg;1205;3.c;;kein Clip
+Wien;Nußdorf;Nf;1534;3.d;;kein Clip
+Wien;Ottakring;Ok;1620;3.c;;kein Clip
+Wien;Rennweg;Ren;1352;3.c;;kein Clip
+Wien;Siemensstraße;F H1;399;3.c;;kein Clip
+Wien;Vienna Biocenter-St.Marx;Nw H1H;1251757;3.c;;kein Clip
+Wien;Wien Aspern Nord;Sty;4773541;3.c;;kein Clip
+Wien;Wien Atzgersdorf;Lga;115;3.c;;kein Clip
+Wien;Wien Blumental;Id;934;3.d;;kein Clip
+Wien;Wien Breitensee;Ok H1;1621;3.c;;kein Clip
+Wien;Wien Brünner Straße;F H1S;400;3.c;;kein Clip
+Wien;Wien Erzherzog-Karl-Straße;Stk;2095;3.c;;kein Clip
+Wien;Wien Floridsdorf;F;398;3.b;;kein Clip
+Wien;Wien Franz-Josefs-Bf;Wf;2444;3.d;;nur DB-Stimme vorhanden
+Wien;Wien Grillgasse;Sg;1998;3.c;;kein Clip
+Wien;Wien Hadersdorf;Hf H2;805;3.c;;kein Clip
+Wien;Wien Haidestraße;Wbf H2;2396;3.d;;kein Clip
+Wien;Wien Hauptbahnhof, Wien Hauptbahnhof Südtiroler Platz;"Wbf; Wsp";"2393; 4773103";3.a;;kein Clip
+Wien;Wien Heiligenstadt;Ht;901;3.c;;kein Clip
+Wien;Wien Hetzendorf;Het;1348;3.c;;kein Clip
+Wien;Wien Hirschstetten;Stc;2096;3.c;;kein Clip
+Wien;Wien Hütteldorf;Hf;804;3.c;;kein Clip
+Wien;Wien Matzleinsdorfer Platz;Wbf H1S;1349;3.c;;kein Clip
+Wien;Wien Meidling;Mi;1410;3.a;;kein Clip
+Wien;Wien Mitte, Wien Mitte CAT;"Hz; Cat";"926; 4747985";3.c;;kein Clip
+Wien;Wien Oberdöbling;Ht H1;902;3.c;;kein Clip
+Wien;Wien Penzing;Pz;1797;3.c;;kein Clip
+Wien;Wien Praterkai;El H1;353;3.d;;kein Clip
+Wien;Wien Praterstern;Nw;1584;3.b;;nur DB-Stimme vorhanden
+Wien;Wien Quartier Belvedere;Wwb;1351;3.c;;kein Clip
+Wien;Wien Simmering;Wbf H1;4741048;3.c;;kein Clip
+Wien;Wien Speising;Hf H1A;806;3.d;;kein Clip
+Wien;Wien Spittelau;Wf H1;2446;3.c;;kein Clip
+Wien;Wien Stadlau;El H3;4407597;3.c;;kein Clip
+Wien;Wien Strebersdorf;Sdf;1969;3.d;;kein Clip
+Wien;Wien Süßenbrunn;Sue;2145;3.c;;kein Clip
+Wien;Wien Traisengasse;Nw H1;1585;3.c;;kein Clip
+Wien;Wien Weidlingau;Hf H3;807;3.c;;kein Clip
+Wien;Wien Westbf;Ws;2511;3.a;;nur DB-Stimme vorhanden
+Wien;Wien Wolf in der Au;Hf H1;2968384;3.c;;kein Clip
+Wien;Zentralfriedhof;Cf;263;3.c;;kein Clip
+Burgenland;Bad Sauerbrunn;Sau;1939;3.d;;kein Clip
+Burgenland;Breitenbrunn;Pur H1H;224;3.d;;kein Clip
+Burgenland;Deutschkreutz;Dk;278;3.d;;kein Clip
+Burgenland;Donnerskirchen;Sag H2;1778;3.d;;kein Clip
+Burgenland;Eisenstadt;E;305;3.d;;kein Clip
+Burgenland;Eisenstadt Schule;Esu;389;3.d;;kein Clip
+Burgenland;Gattendorf;Gtt;726;3.d;;kein Clip
+Burgenland;Jennersdorf;Jd;968;3.d;;kein Clip
+Burgenland;Jois;Pur H3H;1569;3.d;;kein Clip
+Burgenland;Kittsee;Ktt;1103;3.d;;kein Clip
+Burgenland;Loipersbach-Schattendorf;Ls;1270;3.d;;kein Clip
+Burgenland;Marz-Rohrbach;Mr H1;1455;3.d;;kein Clip
+Burgenland;Mattersburg;Mr;1454;3.c;;kein Clip
+Burgenland;Mattersburg Hirtengasse;Sau H2;1940;3.d;;kein Clip
+Burgenland;Mogersdorf;Mog;1442;3.d;;kein Clip
+Burgenland;Neudorf/Novo Selo;Par H1;1661;3.d;;kein Clip
+Burgenland;Neudörfl;Nel;1518;3.d;;kein Clip
+Burgenland;Neusiedl am See;Ns;1568;3.c;;kein Clip
+Burgenland;Nickelsdorf;Nif;1551;3.d;;kein Clip
+Burgenland;Pama/Bijelo Selo;Gtt H1;727;3.d;;kein Clip
+Burgenland;Parndorf Ort/Pandrof mjesto;Apo H1;1240762;3.c;;kein Clip
+Burgenland;Parndorf/Pandrof;Par;1660;3.d;;kein Clip
+Burgenland;Purbach am Neusiedlersee;Pur;1777;3.d;;kein Clip
+Burgenland;Schützen am Gebirge;Sag;1933;3.d;;kein Clip
+Burgenland;Schützen Ruster Straße;Sag H1;1779;3.d;;kein Clip
+Burgenland;Wiesen-Sigleß;Sau H1;1941;3.d;;kein Clip
+Burgenland;Winden am See;Pur H2H;1570;3.d;;kein Clip
+Burgenland;Wulkaprodersdorf Rathausgasse/Vulkaprodrstof Rathausgasse;Wul H1H;306;3.d;;kein Clip
+Burgenland;Zurndorf;Zu;2580;3.d;;kein Clip
+Steiermark;Admont;Ad;12;3.d;;kein Clip
+Steiermark;Aich-Assach;Grb H2;688;3.d;;kein Clip
+Steiermark;Allerheiligen-Mürzhofen;Ki H1;1033;3.d;;kein Clip
+Steiermark;Alling-Tobisegg;Lnn H2;1253;3.d;;kein Clip
+Steiermark;Ardning;Ar;79;3.d;;kein Clip
+Steiermark;Bad Aussee;Au;97;3.d;;kein Clip
+Steiermark;Bad Blumau;Seb H3;1975;3.d;;kein Clip
+Steiermark;Bad Mitterndorf;Bam;127;3.d;;kein Clip
+Steiermark;Bad Mitterndorf-Heilbrunn;Bam H1;128;3.d;;kein Clip
+Steiermark;Bad Radkersburg;Ra;1805;3.d;;kein Clip
+Steiermark;Bad Schwanberg;Dlb H2;2175;3.d;;kein Clip
+Steiermark;Bad Waltersdorf;Seb H1;1973;3.d;;kein Clip
+Steiermark;Bärnbach;Vob K3;131;3.d;;kein Clip
+Steiermark;Bierbaum;Bib;170;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Steiermark;Bruck a.d.Mur;Bm;188;3.b;;kein Clip
+Steiermark;Dechantskirchen;Fd H1H;415;3.d;;kein Clip
+Steiermark;Deutschlandsberg Stadt;Dlb;281;3.c;;kein Clip
+Steiermark;Dietmannsdorf;Bgl H1;158;3.d;;kein Clip
+Steiermark;Ehrenhausen;Rzn H1;1910;3.d;;kein Clip
+Steiermark;Fehring;Feg;418;3.c;;kein Clip
+Steiermark;Feldbach;Fb;404;3.c;;kein Clip
+Steiermark;Feldkirchen-Seiersberg;Pu H1A;542;3.c;;kein Clip
+Steiermark;Fentsch-St.Lorenzen;Fes;429;3.d;;kein Clip
+Steiermark;Flughafen Graz-Feldkirchen;Pu H1;1770;3.c;;kein Clip
+Steiermark;Frauental-Bad Gams;Frt;505;3.d;;kein Clip
+Steiermark;Friedberg;Fd;412;3.d;;kein Clip
+Steiermark;Frohnleiten;Fro;502;3.c;;kein Clip
+Steiermark;Fürstenfeld;Fue;512;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Steiermark;Gaishorn;Gai;553;3.d;;kein Clip
+Steiermark;Gleisdorf;Gld;620;3.c;;kein Clip
+Steiermark;Gniebing;Stu H2;2137;3.d;;kein Clip
+Steiermark;Gosdorf;Gof;662;3.d;;kein Clip
+Steiermark;Grafendorf;Gd;562;3.d;;kein Clip
+Steiermark;Gratwein-Gratkorn;Gw;747;3.d;;kein Clip
+Steiermark;Graz Don Bosco;Gdb;2566531;3.c;;kein Clip
+Steiermark;Graz Hbf;G;541;3.a;;nur DB-Stimme vorhanden
+Steiermark;Graz Köflacherbf;Gkf;608;3.c;;kein Clip
+Steiermark;Graz Liebenau-Murpark;Gob H1;1730;3.d;;kein Clip
+Steiermark;Graz Ostbf-Messe;Gob;652;3.c;;kein Clip
+Steiermark;Graz Puntigam;Pu;1769;3.c;;kein Clip
+Steiermark;Graz Straßgang;Sgg;2001;3.d;;kein Clip
+Steiermark;Graz Webling;Gkf H2;611;3.d;;kein Clip
+Steiermark;Graz Wetzelsdorf;Gkf H1;610;3.d;;kein Clip
+Steiermark;Gröbming;Grb;686;3.d;;kein Clip
+Steiermark;Groß St.Florian;Gfl;584;3.d;;kein Clip
+Steiermark;Gstatterboden im Nationalpark;Gb;557;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Steiermark;Gussendorf;Wtt H1;1790;3.d;;kein Clip
+Steiermark;Halbenrain;Hal;780;3.d;;kein Clip
+Steiermark;Hart bei Graz;Mes H2;4609072;3.d;;kein Clip
+Steiermark;Hartberg;Har;781;3.d;;kein Clip
+Steiermark;Hatzendorf;Sou H2;2053;3.d;;kein Clip
+Steiermark;Haus;Hau;784;3.d;;kein Clip
+Steiermark;Hengsberg;Hen;4609057;3.d;;kein Clip
+Steiermark;Hieflau;Hi;832;3.d;;kein Clip
+Steiermark;Hohenbrugg a.d.Raab;Feg H1;419;3.d;;kein Clip
+Steiermark;Hollenegg;Dlb H1;282;3.d;;kein Clip
+Steiermark;Johnsbach im Nationalpark;Gb H1;558;3.d;;kein Clip
+Steiermark;Judenburg;Jg;971;3.c;;kein Clip
+Steiermark;Judendorf-Straßengel;Gw H1;748;3.c;;kein Clip
+Steiermark;Kaindorf a.d.Sulm;Wi H2;699;3.c;;kein Clip
+Steiermark;Kainisch;Kai;995;3.d;;kein Clip
+Steiermark;Kalsdorf;Kal;997;3.c;;kein Clip
+Steiermark;Kalwang;Kag;992;3.d;;kein Clip
+Steiermark;Kammern;Sei H1;1981;3.d;;kein Clip
+Steiermark;Kapfenberg;Ka;990;3.c;;kein Clip
+Steiermark;Kapfenberg Fachhochschule;Mas H1H;1343;3.d;;kein Clip
+Steiermark;Kindberg;Ki;1032;3.c;;kein Clip
+Steiermark;Knittelfeld;Kd;1008;3.c;;kein Clip
+Steiermark;Köflach;Kfl;1029;3.d;;kein Clip
+Steiermark;Köppling;Smk H1;2033;3.d;;kein Clip
+Steiermark;Kraubath;Kra;1078;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Steiermark;Krems in Steiermark;Kro K1;1089;3.d;;kein Clip
+Steiermark;Krieglach;Ke;1014;3.d;;kein Clip
+Steiermark;Krottendorf-Ligist;Kro;1087;3.d;;kein Clip
+Steiermark;Langenwang;Mz H2;1489;3.c;;kein Clip
+Steiermark;Lannach;Lnn;1252;3.c;;kein Clip
+Steiermark;Laßnitzhöhe;Lah;1142;3.d;;kein Clip
+Steiermark;Laßnitzthal;Laz;1145;3.d;;kein Clip
+Steiermark;Lebring;Wi H1;2458;3.c;;kein Clip
+Steiermark;Leibnitz;Lei;1193;3.c;;kein Clip
+Steiermark;Leoben Hbf;Leb;1183;3.c;;nur DB-Stimme vorhanden
+Steiermark;Leoben Lerchenfeld;Ni H1;5402655;3.d;;kein Clip
+Steiermark;Lichendorf;Sd H2;1968;3.d;;kein Clip
+Steiermark;Lieboch;Lbo;1166;3.c;;kein Clip
+Steiermark;Lieboch Schadendorf;Lbo H1;1169;3.d;;kein Clip
+Steiermark;Liezen;Ln;1243;3.c;;kein Clip
+Steiermark;Lödersdorf;Fb H1;405;3.d;;kein Clip
+Steiermark;Mariahof-St.Lambrecht;Mah;1322;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Steiermark;Mautern;Mu;1466;3.d;;kein Clip
+Steiermark;Mitterdorf-Veitsch;Mv;1476;3.d;;kein Clip
+Steiermark;Mixnitz-Bärenschützklamm;Mx;1479;3.d;;kein Clip
+Steiermark;Mureck;Mug;1470;3.d;;kein Clip
+Steiermark;Mürzzuschlag;Mz;1485;3.c;;kein Clip
+Steiermark;Neumarkt in Steiermark;Nes;1524;3.d;;kein Clip
+Steiermark;Niederöblarn;Mag H1;1321;3.d;;kein Clip
+Steiermark;Niklasdorf;Ni;1545;3.c;;kein Clip
+Steiermark;Öblarn;Oeb;1607;3.d;;kein Clip
+Steiermark;Oisnitz-St.Josef;Lnn H1;1254;3.d;;kein Clip
+Steiermark;Peggau-Deutschfeistritz;Pg;1698;3.c;;kein Clip
+Steiermark;Pernegg;Pn;1724;3.c;;kein Clip
+Steiermark;Pichl;Pic;1704;3.d;;kein Clip
+Steiermark;Pinggau Markt;Tau H1;2202;3.d;;kein Clip
+Steiermark;Pölfing-Brunn;Bgl H1A;1695;3.d;;kein Clip
+Steiermark;Preding-Wieselsdorf;Pwd;1789;3.c;;kein Clip
+Steiermark;Premstätten-Tobelbad;Pms;1723;3.c;;kein Clip
+Steiermark;Pruggern;Grb H1;687;3.d;;kein Clip
+Steiermark;Pürgg;Rg H1K;1844;3.d;;kein Clip
+Steiermark;Purkla;Gof H3;665;3.d;;kein Clip
+Steiermark;Raaba;Mra;1391;3.c;;kein Clip
+Steiermark;Rohr;Stu H1;2136;3.d;;kein Clip
+Steiermark;Rohrbach-Vorau;Rv H1;5865935;3.d;;kein Clip
+Steiermark;Scheifling;Sf;1994;3.c;;kein Clip
+Steiermark;Schladming;Sdg;1970;3.c;;kein Clip
+Steiermark;Sebersdorf;Seb;1972;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Steiermark;Selzthal;Sl;2023;3.c;;nur DB-Stimme vorhanden
+Steiermark;Skiflugschanze Kulm;Ku H1;1106;3.d;Halt in der Verkehrsstation wird nur im Rahmen von Großveranstaltungen angeboten.;kein Clip
+Steiermark;Söchau;Sou;2051;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Steiermark;Söding-Mooskirchen;Smk;2032;3.d;;kein Clip
+Steiermark;Spielberg;Kd H1;1013;3.d;Halt in der Verkehrsstation wird nur im Rahmen von Großveranstaltungen angeboten. Ab Netzfahrplanperiode 2027 wird die Station voraussichtlich nicht mehr angeboten.;kein Clip
+Steiermark;Spielfeld-Straß;Sd;1966;3.d;;kein Clip
+Steiermark;Spital am Semmering;Sps;2072;3.d;;kein Clip
+Steiermark;St.Georgen ob Judenburg;Tel H1;2212;3.d;;kein Clip
+Steiermark;St.Johann i.d.Haide;Gd H1;972;3.d;;kein Clip
+Steiermark;St.Marein-St.Lorenzen;Mas;1342;3.d;;kein Clip
+Steiermark;St.Martin i.S.-Bergla;Bgl;156;3.d;;kein Clip
+Steiermark;St.Michael;M;1304;3.c;;kein Clip
+Steiermark;St.Peter im Sulmtal;Dlb H3;2176;3.d;;kein Clip
+Steiermark;Stadt Rottenmann;Rms;1864;3.d;;kein Clip
+Steiermark;Stainach-Irdning;Rg;1842;3.c;;kein Clip
+Steiermark;Stein a.d.Enns;Oeb H1;1608;3.d;;kein Clip
+Steiermark;Steinhaus;Sem H1;1985;3.d;;kein Clip
+Steiermark;Stübing;Pg H1;1699;3.d;;kein Clip
+Steiermark;Studenzen-Fladnitz;Stu;2134;3.d;;kein Clip
+Steiermark;Takern-St.Margarethen;Tak;625;3.d;;kein Clip
+Steiermark;Tauchen-Schaueregg;Tau;2201;3.d;Bestellung als Bedarfshalt iSd. § 121 EisbBBV gem. EisbSV nicht möglich.;kein Clip
+Steiermark;Tauplitz;Ku;1105;3.d;;kein Clip
+Steiermark;Thalheim-Pöls;Tel;2211;3.d;;kein Clip
+Steiermark;Trieben;Tb;2203;3.d;;kein Clip
+Steiermark;Übersbach;Fue H1;514;3.d;;kein Clip
+Steiermark;Unzmarkt;Um;2288;3.c;;kein Clip
+Steiermark;Voitsberg;Vob;2339;3.c;;kein Clip
+Steiermark;Wald am Schoberpaß;Was;2386;3.d;;kein Clip
+Steiermark;Wartberg im Mürztal;War;2385;3.c;;kein Clip
+Steiermark;Weißenbach-St.Gallen;Weg;2415;3.d;;kein Clip
+Steiermark;Weitersfeld a.d.Mur;Wem;2420;3.d;;kein Clip
+Steiermark;Werndorf;Wr;2504;3.c;;kein Clip
+Steiermark;Weststeiermark;Wst;5705361;3.c;;kein Clip
+Steiermark;Wettmannstätten;Wtt;1791;3.c;;kein Clip
+Steiermark;Wies-Eibiswald;Wew;2440;3.d;;kein Clip
+Steiermark;Wies Markt;Bgl H2;1696;3.d;;kein Clip
+Steiermark;Wildon;Wi;2456;3.d;;kein Clip
+Steiermark;Wörschach;Ln H1;2397;3.d;;kein Clip
+Steiermark;Zeltweg;Zg;2556;3.c;;kein Clip
+Kärnten;Annenheim;Saf H1;1932;3.d;;kein Clip
+Kärnten;Arnoldstein;Dr;296;3.d;;kein Clip
+Kärnten;Berg im Drautal;De H1;273;3.d;;kein Clip
+Kärnten;Bleiburg/Pliberk;Ble;173;3.c;;kein Clip
+Kärnten;Bleiburg Stadt/Pliberk mesto;Blg;388;3.d;;kein Clip
+Kärnten;Dellach im Drautal;De;272;3.d;;kein Clip
+Kärnten;Emmersdorf;Noe H1;1565;3.d;;kein Clip
+Kärnten;Faak am See;Fas;403;3.d;;kein Clip
+Kärnten;Feldkirchen in Kärnten;Fel;426;3.d;;kein Clip
+Kärnten;Ferndorf;Ro H1;1872;3.d;;kein Clip
+Kärnten;Finkenstein;Vu H2;2338;3.d;;kein Clip
+Kärnten;Föderlach;Foe;482;3.d;;kein Clip
+Kärnten;Friesach;Fi;433;3.c;;kein Clip
+Kärnten;Fürnitz;Fn;481;3.d;;kein Clip
+Kärnten;Glandorf;Vps H1;2347;3.d;;kein Clip
+Kärnten;Glanegg;Gla;618;3.d;;kein Clip
+Kärnten;Gödersdorf;Vu H1;2337;3.d;;kein Clip
+Kärnten;Görtschach-Förolach;Ssv H1;723;3.d;;kein Clip
+Kärnten;Grafenstein;Gra;683;3.c;;kein Clip
+Kärnten;Greifenburg-Weißensee;Gre;689;3.d;;kein Clip
+Kärnten;Hermagor;Her;799;3.d;;kein Clip
+Kärnten;Irschen;Od H1;1604;3.d;;kein Clip
+Kärnten;Kappel am Krappfeld;Tr H1;2246;3.d;;kein Clip
+Kärnten;Klagenfurt Annabichl;Mal H1;1336;3.d;;kein Clip
+Kärnten;Klagenfurt Ebenthal;Gra H1;685;3.d;;kein Clip
+Kärnten;Klagenfurt Hbf;Kt;1098;3.b;;nur DB-Stimme vorhanden
+Kärnten;Klagenfurt Lend;Kt H1;1099;3.d;;kein Clip
+Kärnten;Klagenfurt Ostbf;Kto;1337;3.d;;kein Clip
+Kärnten;Klagenfurt Süd;Kts;5091980;3.d;;kein Clip
+Kärnten;Klagenfurt West;Kt H2;5091977;3.d;;kein Clip
+Kärnten;Kleblach-Lind;Kel;1016;3.d;;kein Clip
+Kärnten;Kolbnitz;Kl;1050;3.d;;kein Clip
+Kärnten;Köttmannsdorf Lambichl;Kt H1A;5738657;3.d;;kein Clip
+Kärnten;Krumpendorf;Krd;1082;3.c;;kein Clip
+Kärnten;Kühnsdorf Klopeiner See;Khd;5012219;3.c;;kein Clip
+Kärnten;Launsdorf-Hochosterwitz;Lad;1133;3.d;;kein Clip
+Kärnten;Ledenitzen;Fas H1;5270173;3.d;;kein Clip
+Kärnten;Lendorf;Ssn H1;2088;3.d;;kein Clip
+Kärnten;Liebenfels Haltestelle;Vs H2;2649;3.d;;kein Clip
+Kärnten;Lind-Rosegg;Vel H1;2312;3.d;;kein Clip
+Kärnten;Mallnitz-Obervellach;Ma;1311;3.c;;kein Clip
+Kärnten;Maria Rain;Mrn;1456;3.d;;kein Clip
+Kärnten;Maria Saal;Mal;1332;3.d;;kein Clip
+Kärnten;Markt Paternion;Ro H2;1873;3.d;;kein Clip
+Kärnten;Markt Sachsenburg;Kel H1;1018;3.d;;kein Clip
+Kärnten;Mautbrücken;Gla H1;619;3.d;;kein Clip
+Kärnten;Micheldorf-Hirt;Fi H1;436;3.d;;kein Clip
+Kärnten;Mittlern;Ble H2;176;3.d;;kein Clip
+Kärnten;Möllbrücke-Sachsenburg;Ssn;2087;3.d;;kein Clip
+Kärnten;Mühldorf-Möllbrücke;Kl H1;1394;3.d;;kein Clip
+Kärnten;Neuhaus a.d.Gail;Fn H1;2356;3.d;;kein Clip
+Kärnten;Nötsch;Noe;1564;3.d;;kein Clip
+Kärnten;Oberdrauburg;Od;1603;3.d;;kein Clip
+Kärnten;Ossiach-Bodensdorf;Oi;1618;3.d;;kein Clip
+Kärnten;Passering;Tr H2;2247;3.d;;kein Clip
+Kärnten;Paternion-Feistritz;Pf H1;5078010;3.d;;kein Clip
+Kärnten;Pöckau;Vw H1;2357;3.d;;kein Clip
+Kärnten;Pörtschach am Wörthersee;Pow;1731;3.c;;kein Clip
+Kärnten;Pressegger See;Ssv H2;724;3.d;;kein Clip
+Kärnten;Pritschitz;Krd H1;1083;3.d;;kein Clip
+Kärnten;Puch;Pf H3;1692;3.d;;kein Clip
+Kärnten;Pusarnitz;Uz;2301;3.d;;kein Clip
+Kärnten;Rosenbach;Rn;1867;3.d;;kein Clip
+Kärnten;Rothenthurn;Ro;1869;3.d;;kein Clip
+Kärnten;Sattendorf;Saf;1931;3.d;;kein Clip
+Kärnten;Spittal-Millstättersee;Stt;2131;3.c;;nur DB-Stimme vorhanden
+Kärnten;St.Andrä im Lavanttal;An;64;3.d;;kein Clip
+Kärnten;St.Georgen am Längsee;Lad H1;1134;3.d;;kein Clip
+Kärnten;St.Martin-Sittich;Sms;2036;3.d;;kein Clip
+Kärnten;St.Michael ob Bleiburg/Smihel nad Pliberkom;Ble H1;175;3.d;;kein Clip
+Kärnten;St.Paul im Lavanttal;Lav;5705364;3.c;;kein Clip
+Kärnten;St.Stefan im Lavanttal;Ssl;2082;3.d;;kein Clip
+Kärnten;St.Stefan-Vorderberg;Ssv;2089;3.d;;kein Clip
+Kärnten;St.Urban am Ossiachersee;Oi H1;1619;3.d;;kein Clip
+Kärnten;St.Veit a.d.Glan;Vps;2345;3.c;;kein Clip
+Kärnten;St.Veit a.d.Glan Westbf;Vs;2352;3.d;;kein Clip
+Kärnten;Steindorf am Ossiachersee;Sos;2050;3.d;;kein Clip
+Kärnten;Steinfeld im Drautal;Std;2100;3.d;;kein Clip
+Kärnten;Tauchendorf-Haidensee;Lif H1;1222;3.d;;kein Clip
+Kärnten;Thörl-Maglern;Th;2216;3.d;;kein Clip
+Kärnten;Tiffen;Fel H1;427;3.d;;kein Clip
+Kärnten;Töschling;Pow H1;1732;3.d;;kein Clip
+Kärnten;Treibach-Althofen;Tr;2245;3.c;;kein Clip
+Kärnten;Velden am Wörthersee;Vel;2310;3.c;;kein Clip
+Kärnten;Vellach-Khünburg;Ssv H3;725;3.d;;kein Clip
+Kärnten;Villach Hbf;Vb;2306;3.b;;nur DB-Stimme vorhanden
+Kärnten;Villach Hbf Autoreisezug;Vba;1474;3.d;;kein Clip
+Kärnten;Villach Landskron;Ru H1;5402526;3.d;;kein Clip
+Kärnten;Villach Seebach;Foe H1;483;3.d;;kein Clip
+Kärnten;Villach St.Ruprecht;Ru;1895;3.d;;kein Clip
+Kärnten;Villach Warmbad;Vf H1;2316;3.d;;kein Clip
+Kärnten;Villach Westbf;Vf;2315;3.c;;kein Clip
+Kärnten;Weissenstein-Kellerberg;Pf H2;1691;3.d;;kein Clip
+Kärnten;Weizelsdorf;Wef;2412;3.d;;kein Clip
+Kärnten;Wiederndorf-Aich/Vidra vas-Dob;Wia;5012210;3.d;;kein Clip
+Kärnten;Wolfsberg;Wog;2494;3.c;;kein Clip
+Kärnten;Wolfsberg Reding;Wog H1;2496;3.d;;kein Clip
+Tirol;Abfaltersbach;Abf H1;5517155;3.d;;kein Clip
+Tirol;Bichlbach-Almkopfbahn;Bch H1H;1262120;3.d;;kein Clip
+Tirol;Bichlbach-Berwang;Bch;139;3.d;;kein Clip
+Tirol;Brixlegg;Bri;217;3.c;;kein Clip
+Tirol;Dölsach;Doe;291;3.d;;kein Clip
+Tirol;Ehrwald-Zugspitzbahn;Eh;340;3.d;;kein Clip
+Tirol;Flaurling;Zl K1;2570;3.d;;kein Clip
+Tirol;Fritzens-Wattens;Fw;517;3.c;;kein Clip
+Tirol;Gießenbach;Set K1;1993;3.d;;kein Clip
+Tirol;Gries;Sti K1;2112;3.d;;kein Clip
+Tirol;Haiming;Siz H1;2019;3.d;;kein Clip
+Tirol;Hall in Tirol;H;754;3.c;;kein Clip
+Tirol;Hall-Thaur;H H1;4872531;3.c;;kein Clip
+Tirol;Hatting;Zl H2;2569;3.d;;kein Clip
+Tirol;Heinfels;Sil H1H;5517158;3.d;;kein Clip
+Tirol;Heiterwang-Plansee;Bch H2H;140;3.d;;kein Clip
+Tirol;Imst-Pitztal;Im;942;3.d;;nur DB-Stimme vorhanden
+Tirol;Imsterberg;Im H1;946;3.d;;kein Clip
+Tirol;Innsbruck Messe;H H3;4872534;3.c;;kein Clip
+Tirol;Inzing;Zl H1;2568;3.d;;kein Clip
+Tirol;Jenbach;Jb;961;3.c;;nur DB-Stimme vorhanden
+Tirol;Kematen in Tirol;Vl H1;2330;3.d;;kein Clip
+Tirol;Kirchbichl;Kir;1044;3.d;;kein Clip
+Tirol;Kufstein;K;984;3.c;;nur DB-Stimme vorhanden
+Tirol;Kundl;Kn;1065;3.d;;kein Clip
+Tirol;Lähn;Ler H1;1197;3.d;;kein Clip
+Tirol;Landeck-Zams;Le;1180;3.c;;nur DB-Stimme vorhanden
+Tirol;Lermoos;Ler;1196;3.d;;kein Clip
+Tirol;Lienz;Lie;1217;3.c;;kein Clip
+Tirol;Lienz-Peggetz;Lie H1;4749447;3.d;;kein Clip
+Tirol;Matrei;Mei;1388;3.c;;kein Clip
+Tirol;Mittewald a.d.Drau;Abf K1;8;3.d;;kein Clip
+Tirol;Mötz;Sts H1;2130;3.d;;kein Clip
+Tirol;Münster-Wiesing;Bri H1;218;3.d;;kein Clip
+Tirol;Musau;Rt H2;1893;3.d;;kein Clip
+Tirol;Nikolsdorf;Doe H1;292;3.d;;kein Clip
+Tirol;Oberhofen im Inntal;Zl H3;1400441;3.d;;kein Clip
+Tirol;Ötztal;Oz;1649;3.d;;kein Clip
+Tirol;Pflach;Rt H1;1891;3.d;;kein Clip
+Tirol;Pill-Vomperbach;Sw H1H;2162;3.d;;kein Clip
+Tirol;Rattenberg-Kramsach;Rdf H1;2359;3.d;;kein Clip
+Tirol;Reutte in Tirol;Rt;1890;3.d;;nur DB-Stimme vorhanden
+Tirol;Reutte in Tirol Schulzentrum;Bch H4;142;3.d;;kein Clip
+Tirol;Rietz;Ts H1;2260;3.d;;kein Clip
+Tirol;Roppen;Rop;1882;3.d;;kein Clip
+Tirol;Rum;H H2;756;3.c;;kein Clip
+Tirol;Schaftenau;K H1;985;3.d;;kein Clip
+Tirol;Scharnitz;Snz;2045;3.d;;kein Clip
+Tirol;Schönwies;Ss;2079;3.c;;kein Clip
+Tirol;Schwaz;Sw;2160;3.c;;kein Clip
+Tirol;Sillian;Sil;2015;3.d;;kein Clip
+Tirol;Silz;Siz;2018;3.d;;kein Clip
+Tirol;St.Anton am Arlberg;Ao;71;3.c;;nur DB-Stimme vorhanden
+Tirol;St.Jodok;Sti H1;2110;3.d;;kein Clip
+Tirol;Stams;Sts;2129;3.d;;kein Clip
+Tirol;Stans;Sns H1;962;3.d;;kein Clip
+Tirol;Steinach in Tirol;Sti;2108;3.c;;kein Clip
+Tirol;Tassenbach;Sil H2;2016;3.d;;kein Clip
+Tirol;Telfs-Pfaffenhofen;Ts;2259;3.c;;nur DB-Stimme vorhanden
+Tirol;Terfens-Weer;Sw H2;2161;3.d;;kein Clip
+Tirol;Thal;Tl;2227;3.d;;kein Clip
+Tirol;Ulrichsbrücke-Füssen;Rt H3;1894;3.d;;kein Clip
+Tirol;Vils Stadt;Vi H1A;5231615;3.d;;kein Clip
+Tirol;Volders-Baumkirchen;Fw H1;518;3.d;;kein Clip
+Tirol;Völs;Vl;2329;3.d;;kein Clip
+Tirol;Weitlanbrunn;Sc H3;1963;3.d;;kein Clip
+Tirol;Zirl;Zl;2567;3.d;;kein Clip

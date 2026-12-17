@@ -3230,5 +3230,227 @@
     "raw": "Bludenz",
     "filepath": "asset:/inzug/station_name_only/station_name_oebb_bludenz.opus",
     "clip": "station_name_oebb_bludenz.opus"
+  },
+  {
+    "station": "Altenmarkt im Pongau",
+    "raw": "Altenmarkt im Pongau",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_altenmarkt_im_pongau.opus",
+    "clip": "station_name_oebb_altenmarkt_im_pongau.opus"
+  },
+  {
+    "station": "Bad Gastein",
+    "raw": "Bad Gastein",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_bad_gastein.opus",
+    "clip": "station_name_oebb_bad_gastein.opus"
+  },
+  {
+    "station": "Bad Hofgastein",
+    "raw": "Bad Hofgastein",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_bad_hofgastein.opus",
+    "clip": "station_name_oebb_bad_hofgastein.opus"
+  },
+  {
+    "station": "Böckstein",
+    "raw": "Böckstein",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_boeckstein.opus",
+    "clip": "station_name_oebb_boeckstein.opus"
+  },
+  {
+    "station": "Dorfgastein",
+    "raw": "Dorfgastein",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_dorfgastein.opus",
+    "clip": "station_name_oebb_dorfgastein.opus"
+  },
+  {
+    "station": "Eben im Pongau",
+    "raw": "Eben im Pongau",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_eben_im_pongau.opus",
+    "clip": "station_name_oebb_eben_im_pongau.opus"
+  },
+  {
+    "station": "Hüttau",
+    "raw": "Hüttau",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_huettau.opus",
+    "clip": "station_name_oebb_huettau.opus"
+  },
+  {
+    "station": "Mandling",
+    "raw": "Mandling",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_mandling.opus",
+    "clip": "station_name_oebb_mandling.opus"
+  },
+  {
+    "station": "Niedernfritz-St.Martin",
+    "raw": "Niedernfritz-Sankt Martin",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_niedernfritz_sankt_martin.opus",
+    "clip": "station_name_oebb_niedernfritz_sankt_martin.opus"
+  },
+  {
+    "station": "Pöham",
+    "raw": "Pöham",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_poeham.opus",
+    "clip": "station_name_oebb_poeham.opus"
+  },
+  {
+    "station": "Radstadt",
+    "raw": "Radstadt",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_radstadt.opus",
+    "clip": "station_name_oebb_radstadt.opus"
+  },
+  {
+    "station": "Seekirchen Stadt",
+    "raw": "Seekirchen Stadt",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_seekirchen_stadt.opus",
+    "clip": "station_name_oebb_seekirchen_stadt.opus"
+  },
+  {
+    "station": "Straßwalchen-West",
+    "raw": "Straßwalchen-West",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_strasswalchen_west.opus",
+    "clip": "station_name_oebb_strasswalchen_west.opus"
+  },
+  {
+    "station": "Altach",
+    "raw": "Altach",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_altach.opus",
+    "clip": "station_name_oebb_altach.opus"
+  },
+  {
+    "station": "Altenstadt",
+    "raw": "Altenstadt",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_altenstadt.opus",
+    "clip": "station_name_oebb_altenstadt.opus"
+  },
+  {
+    "station": "Dornbirn-Schoren",
+    "raw": "Dornbirn-Schoren",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_dornbirn_schoren.opus",
+    "clip": "station_name_oebb_dornbirn_schoren.opus"
+  },
+  {
+    "station": "Feldkirch Amberg",
+    "raw": "Feldkirch Amberg",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_feldkirch_amberg.opus",
+    "clip": "station_name_oebb_feldkirch_amberg.opus"
+  },
+  {
+    "station": "Feldkirch Tosters",
+    "raw": "Feldkirch Tosters",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_feldkirch_tosters.opus",
+    "clip": "station_name_oebb_feldkirch_tosters.opus"
+  },
+  {
+    "station": "Forst Hilti",
+    "raw": "Forst Hilti",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_forst_hilti.opus",
+    "clip": "station_name_oebb_forst_hilti.opus"
+  },
+  {
+    "station": "Gisingen",
+    "raw": "Gisingen",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_gisingen.opus",
+    "clip": "station_name_oebb_gisingen.opus"
+  },
+  {
+    "station": "Hard-Fußach",
+    "raw": "Hard-Fußach",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_hard_fussach.opus",
+    "clip": "station_name_oebb_hard_fussach.opus"
+  },
+  {
+    "station": "Haselstauden",
+    "raw": "Haselstauden",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_haselstauden.opus",
+    "clip": "station_name_oebb_haselstauden.opus"
+  },
+  {
+    "station": "Hatlerdorf",
+    "raw": "Hatlerdorf",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_hatlerdorf.opus",
+    "clip": "station_name_oebb_hatlerdorf.opus"
+  },
+  {
+    "station": "Klaus in Vorarlberg",
+    "raw": "Klaus in Vorarlberg",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_klaus_in_vorarlberg.opus",
+    "clip": "station_name_oebb_klaus_in_vorarlberg.opus"
+  },
+  {
+    "station": "Langen am Arlberg",
+    "raw": "Langen am Arlberg",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_langen_am_arlberg.opus",
+    "clip": "station_name_oebb_langen_am_arlberg.opus"
+  },
+  {
+    "station": "Lauterach Unterfeld",
+    "raw": "Lauterach Unterfeld",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_lauterach_unterfeld.opus",
+    "clip": "station_name_oebb_lauterach_unterfeld.opus"
+  },
+  {
+    "station": "Lauterach",
+    "raw": "Lauterach",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_lauterach.opus",
+    "clip": "station_name_oebb_lauterach.opus"
+  },
+  {
+    "station": "Ludesch",
+    "raw": "Ludesch",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_ludesch.opus",
+    "clip": "station_name_oebb_ludesch.opus"
+  },
+  {
+    "station": "Lustenau",
+    "raw": "Lustenau",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_lustenau.opus",
+    "clip": "station_name_oebb_lustenau.opus"
+  },
+  {
+    "station": "Nendeln",
+    "raw": "Nendeln",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_nendeln.opus",
+    "clip": "station_name_oebb_nendeln.opus"
+  },
+  {
+    "station": "Nüziders",
+    "raw": "Nüziders",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_nueziders.opus",
+    "clip": "station_name_oebb_nueziders.opus"
+  },
+  {
+    "station": "Schaan-Vaduz",
+    "raw": "Schaan-Vaduz",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_schaan_vaduz.opus",
+    "clip": "station_name_oebb_schaan_vaduz.opus"
+  },
+  {
+    "station": "Schlins-Beschling",
+    "raw": "Schlins-Beschling",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_schlins_beschling.opus",
+    "clip": "station_name_oebb_schlins_beschling.opus"
+  },
+  {
+    "station": "Schwarzach in Vorarlberg",
+    "raw": "Schwarzach in Vorarlberg",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_schwarzach_in_vorarlberg.opus",
+    "clip": "station_name_oebb_schwarzach_in_vorarlberg.opus"
+  },
+  {
+    "station": "Sulz-Röthis",
+    "raw": "Sulz-Röthis",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_sulz_roethis.opus",
+    "clip": "station_name_oebb_sulz_roethis.opus"
+  },
+  {
+    "station": "Tisis",
+    "raw": "Tisis",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_tisis.opus",
+    "clip": "station_name_oebb_tisis.opus"
+  },
+  {
+    "station": "Wolfurt",
+    "raw": "Wolfurt",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_wolfurt.opus",
+    "clip": "station_name_oebb_wolfurt.opus"
   }
 ]
