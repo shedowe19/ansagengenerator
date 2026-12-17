@@ -20,9 +20,10 @@ zusätzliche ÖBB-Einträge.
 
 ## Im-Zug-Sonderansagen (`text/`)
 
-Die zehn Audiodateien in `text/` sind weitere Im-Zug-Ansagen von Chris Lohner
-(Alben „ÖBB Talent Ansagen S3 – Nächster Halt“, „Sonderansagen“ und „Next
-Stop“) sowie der vom Nutzer gelieferte ÖBB-Gong (`Gong.wav`).
+Die elf Audiodateien in `text/` sind weitere Im-Zug-Ansagen von Chris Lohner
+(Alben „ÖBB Talent Ansagen S3 – Nächster Halt“, „Sonderansagen“, „Next Stop“
+und „S2 – Sonderansagen“) sowie der vom Nutzer gelieferte ÖBB-Gong
+(`Gong.wav`).
 `tool/build_oebb_voice.py` konvertiert sie nach
 `source-android/app/src/main/assets/oebb_voice/text/`. Im Im-Zug-Modus bilden
 sie zusammen mit den ÖBB-Stationsnamen den eigenen ÖBB-Bausteinvorrat inklusive

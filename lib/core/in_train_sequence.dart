@@ -127,6 +127,10 @@ abstract final class InTrainSequence {
       'Vorsicht (Aus- und Einsteigen)',
       'asset:/oebb_voice/text/oebb_vorsicht_aus_einsteigen.opus',
     ),
+    'oebb_niveauunterschied_bahnsteigkante': _InTrainBlock(
+      'Niveauunterschied (Bahnsteigkante)',
+      'asset:/oebb_voice/text/oebb_niveauunterschied_bahnsteigkante.opus',
+    ),
     'oebb_mind_the_gap': _InTrainBlock(
       'Mind the Gap',
       'asset:/oebb_voice/text/oebb_mind_the_gap.opus',

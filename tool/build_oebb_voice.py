@@ -30,6 +30,9 @@ OEBB_TEXT_CLIPS = {
     "Gong": "oebb_gong.opus",
     "Mind the Gap": "oebb_mind_the_gap.opus",
     "Nächster Halt": "oebb_naechster_halt.opus",
+    "Niveauunterschied (Bahnsteigkante)": (
+        "oebb_niveauunterschied_bahnsteigkante.opus"
+    ),
     "Next Stop": "oebb_next_stop.opus",
     "Umsteigemöglichkeit (Stadt-, Regional- und Fernverkehr)": (
         "oebb_umsteigemoeglichkeit_stadt_regional_fernverkehr.opus"

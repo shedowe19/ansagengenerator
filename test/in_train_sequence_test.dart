@@ -237,6 +237,7 @@ void main() {
       'Umsteigemöglichkeit (Stadt- und Regionalverkehr)',
       'Umsteigemöglichkeit (Stadt-, Regional- und Fernverkehr)',
       'Vorsicht (Aus- und Einsteigen)',
+      'Niveauunterschied (Bahnsteigkante)',
       'Mind the Gap',
     ];
     expect(InTrainSequence.labelsFor(StationNetwork.db), hasLength(19));
@@ -363,6 +364,7 @@ void main() {
         'oebb_umsteigemoeglichkeit_stadt_regionalverkehr',
         'oebb_umsteigemoeglichkeit_stadt_regional_fernverkehr',
         'oebb_vorsicht_aus_einsteigen',
+        'oebb_niveauunterschied_bahnsteigkante',
         'oebb_mind_the_gap',
       ], selectedStationClip: ''),
       <String>[
@@ -375,6 +377,7 @@ void main() {
         'asset:/oebb_voice/text/oebb_umsteigemoeglichkeit_stadt_regionalverkehr.opus',
         'asset:/oebb_voice/text/oebb_umsteigemoeglichkeit_stadt_regional_fernverkehr.opus',
         'asset:/oebb_voice/text/oebb_vorsicht_aus_einsteigen.opus',
+        'asset:/oebb_voice/text/oebb_niveauunterschied_bahnsteigkante.opus',
         'asset:/oebb_voice/text/oebb_mind_the_gap.opus',
       ],
     );
