@@ -48,6 +48,7 @@ OEBB_VOICE_NAME_ALIASES = {
     "St. Johann i. Pongau": "St.Johann im Pongau",
     "Gries i. Pinzgau": "Gries im Pinzgau",
     "Gerling i. Pinzgau": "Gerling im Pinzgau",
+    "Innsbruck Westbahnhof": "Innsbruck Westbf",
 }
 
 # These five ÖBB-voice stations lie in DB territory and are added to the ÖBB

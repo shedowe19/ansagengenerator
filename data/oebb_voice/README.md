@@ -1,14 +1,20 @@
 # ÖBB-Stimmenclips (Chris Lohner)
 
-Die 71 MP3-Dateien in diesem Ordner sind Stationsnamen-Ansagen der ÖBB-Stimme
-von Chris Lohner aus den Im-Zug-Ansagen der S3 Bad Reichenhall–Saalfelden
-(Piding bis Saalfelden, Titel 01–41; Quelle
-<https://www.youtube.com/watch?v=JN6SJh1_7jM>) und der S2 Freilassing–Linz Hbf
-(Salzburg Kasern bis Linz Hbf, Titel 42–71; Quelle
-<https://www.youtube.com/watch?v=7qGRyjJLmPo>). Sie wurden aus den vom Nutzer
-bereitgestellten `Haltestellen.zip`-Archiven übernommen (Alben „ÖBB Talent
-Ansagen S3“ bzw. „ÖBB Talent Ansagen S2 Freilassing–Linz Hbf“,
-eisenbahn-content).
+Die 111 MP3-Dateien in diesem Ordner sind Stationsnamen-Ansagen der ÖBB-Stimme
+von Chris Lohner aus den Im-Zug-Ansagen
+- S3 Bad Reichenhall–Saalfelden (Piding bis Saalfelden, Titel 01–41; Quelle
+  <https://www.youtube.com/watch?v=JN6SJh1_7jM>),
+- S2 Freilassing–Linz Hbf (Salzburg Kasern bis Linz Hbf, Titel 42–71; Quelle
+  <https://www.youtube.com/watch?v=7qGRyjJLmPo>),
+- S8 Saalfelden–Wörgl Hbf (Leogang-Steinberge bis Wörgl Hbf, Titel 72–90;
+  Quelle <https://www.youtube.com/watch?v=pCcyQNP6oO4>),
+- S6 Scharnitz–Innsbruck Hbf (Seefeld in Tirol bis Innsbruck Hbf, Titel 91–99;
+  Quelle <https://www.youtube.com/watch?v=VyyhmVdexb4>),
+- REX 5591 Lindau-Insel – Bludenz (Lochau-Hörbranz bis Bludenz, Titel 100–111;
+  Quelle <https://www.youtube.com/watch?v=YTxcYP9GZaM>).
+
+Sie wurden aus den vom Nutzer bereitgestellten `Haltestellen.zip`-Archiven
+übernommen (Albumreihe „ÖBB Talent Ansagen“, eisenbahn-content).
 
 Die Stationsnamen werden mit `tool/build_oebb_voice.py` als komprimierte Mono-
 Opus-Clips (48 kHz) nach

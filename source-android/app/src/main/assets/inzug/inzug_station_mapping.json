@@ -2990,5 +2990,245 @@
     "raw": "Linz Hbf",
     "filepath": "asset:/inzug/station_name_only/station_name_oebb_linz_hbf.opus",
     "clip": "station_name_oebb_linz_hbf.opus"
+  },
+  {
+    "station": "Leogang-Steinberge",
+    "raw": "Leogang-Steinberge",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_leogang_steinberge.opus",
+    "clip": "station_name_oebb_leogang_steinberge.opus"
+  },
+  {
+    "station": "Leogang",
+    "raw": "Leogang",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_leogang.opus",
+    "clip": "station_name_oebb_leogang.opus"
+  },
+  {
+    "station": "Hochfilzen",
+    "raw": "Hochfilzen",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_hochfilzen.opus",
+    "clip": "station_name_oebb_hochfilzen.opus"
+  },
+  {
+    "station": "Pfaffenschwendt",
+    "raw": "Pfaffenschwendt",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_pfaffenschwendt.opus",
+    "clip": "station_name_oebb_pfaffenschwendt.opus"
+  },
+  {
+    "station": "Fieberbrunn",
+    "raw": "Fieberbrunn",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_fieberbrunn.opus",
+    "clip": "station_name_oebb_fieberbrunn.opus"
+  },
+  {
+    "station": "Grieswirt",
+    "raw": "Grieswirt",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_grieswirt.opus",
+    "clip": "station_name_oebb_grieswirt.opus"
+  },
+  {
+    "station": "St. Johann in Tirol",
+    "raw": "St. Johann in Tirol",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_st_johann_in_tirol.opus",
+    "clip": "station_name_oebb_st_johann_in_tirol.opus"
+  },
+  {
+    "station": "Oberndorf in Tirol",
+    "raw": "Oberndorf in Tirol",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_oberndorf_in_tirol.opus",
+    "clip": "station_name_oebb_oberndorf_in_tirol.opus"
+  },
+  {
+    "station": "Kitzbühel",
+    "raw": "Kitzbühel",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_kitzbuehel.opus",
+    "clip": "station_name_oebb_kitzbuehel.opus"
+  },
+  {
+    "station": "Kitzbühel-Hahnenkamm",
+    "raw": "Kitzbühel-Hahnenkamm",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_kitzbuehel_hahnenkamm.opus",
+    "clip": "station_name_oebb_kitzbuehel_hahnenkamm.opus"
+  },
+  {
+    "station": "Schwarzsee",
+    "raw": "Schwarzsee",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_schwarzsee.opus",
+    "clip": "station_name_oebb_schwarzsee.opus"
+  },
+  {
+    "station": "Kirchberg in Tirol",
+    "raw": "Kirchberg in Tirol",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_kirchberg_in_tirol.opus",
+    "clip": "station_name_oebb_kirchberg_in_tirol.opus"
+  },
+  {
+    "station": "Brixen im Thale",
+    "raw": "Brixen im Thale",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_brixen_im_thale.opus",
+    "clip": "station_name_oebb_brixen_im_thale.opus"
+  },
+  {
+    "station": "Westendorf",
+    "raw": "Westendorf",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_westendorf.opus",
+    "clip": "station_name_oebb_westendorf.opus"
+  },
+  {
+    "station": "Windau",
+    "raw": "Windau",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_windau.opus",
+    "clip": "station_name_oebb_windau.opus"
+  },
+  {
+    "station": "Hopfgarten-Berglift",
+    "raw": "Hopfgarten-Berglift",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_hopfgarten_berglift.opus",
+    "clip": "station_name_oebb_hopfgarten_berglift.opus"
+  },
+  {
+    "station": "Hopfgarten",
+    "raw": "Hopfgarten",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_hopfgarten.opus",
+    "clip": "station_name_oebb_hopfgarten.opus"
+  },
+  {
+    "station": "Wörgl Süd-Bruckhäusl",
+    "raw": "Wörgl Süd-Bruckhäusl",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_woergl_sued_bruckhaeusl.opus",
+    "clip": "station_name_oebb_woergl_sued_bruckhaeusl.opus"
+  },
+  {
+    "station": "Wörgl Hbf",
+    "raw": "Wörgl Hbf",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_woergl_hbf.opus",
+    "clip": "station_name_oebb_woergl_hbf.opus"
+  },
+  {
+    "station": "Seefeld in Tirol",
+    "raw": "Seefeld in Tirol",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_seefeld_in_tirol.opus",
+    "clip": "station_name_oebb_seefeld_in_tirol.opus"
+  },
+  {
+    "station": "Reith",
+    "raw": "Reith",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_reith.opus",
+    "clip": "station_name_oebb_reith.opus"
+  },
+  {
+    "station": "Leithen",
+    "raw": "Leithen",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_leithen.opus",
+    "clip": "station_name_oebb_leithen.opus"
+  },
+  {
+    "station": "Hochzirl",
+    "raw": "Hochzirl",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_hochzirl.opus",
+    "clip": "station_name_oebb_hochzirl.opus"
+  },
+  {
+    "station": "Kranebitten",
+    "raw": "Kranebitten",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_kranebitten.opus",
+    "clip": "station_name_oebb_kranebitten.opus"
+  },
+  {
+    "station": "Allerheiligenhöfe",
+    "raw": "Allerheiligenhöfe",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_allerheiligenhoefe.opus",
+    "clip": "station_name_oebb_allerheiligenhoefe.opus"
+  },
+  {
+    "station": "Innsbruck Hötting",
+    "raw": "Innsbruck Hötting",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_innsbruck_hoetting.opus",
+    "clip": "station_name_oebb_innsbruck_hoetting.opus"
+  },
+  {
+    "station": "Innsbruck Westbf",
+    "raw": "Innsbruck Westbahnhof",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_innsbruck_westbahnhof.opus",
+    "clip": "station_name_oebb_innsbruck_westbahnhof.opus"
+  },
+  {
+    "station": "Innsbruck Hbf",
+    "raw": "Innsbruck Hbf",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_innsbruck_hbf.opus",
+    "clip": "station_name_oebb_innsbruck_hbf.opus"
+  },
+  {
+    "station": "Lochau-Hörbranz",
+    "raw": "Lochau-Hörbranz",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_lochau_hoerbranz.opus",
+    "clip": "station_name_oebb_lochau_hoerbranz.opus"
+  },
+  {
+    "station": "Bregenz Hafen",
+    "raw": "Bregenz Hafen",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_bregenz_hafen.opus",
+    "clip": "station_name_oebb_bregenz_hafen.opus"
+  },
+  {
+    "station": "Bregenz",
+    "raw": "Bregenz",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_bregenz.opus",
+    "clip": "station_name_oebb_bregenz.opus"
+  },
+  {
+    "station": "Riedenburg",
+    "raw": "Riedenburg",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_riedenburg.opus",
+    "clip": "station_name_oebb_riedenburg.opus"
+  },
+  {
+    "station": "Dornbirn",
+    "raw": "Dornbirn",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_dornbirn.opus",
+    "clip": "station_name_oebb_dornbirn.opus"
+  },
+  {
+    "station": "Hohenems",
+    "raw": "Hohenems",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_hohenems.opus",
+    "clip": "station_name_oebb_hohenems.opus"
+  },
+  {
+    "station": "Götzis",
+    "raw": "Götzis",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_goetzis.opus",
+    "clip": "station_name_oebb_goetzis.opus"
+  },
+  {
+    "station": "Rankweil",
+    "raw": "Rankweil",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_rankweil.opus",
+    "clip": "station_name_oebb_rankweil.opus"
+  },
+  {
+    "station": "Feldkirch",
+    "raw": "Feldkirch",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_feldkirch.opus",
+    "clip": "station_name_oebb_feldkirch.opus"
+  },
+  {
+    "station": "Frastanz",
+    "raw": "Frastanz",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_frastanz.opus",
+    "clip": "station_name_oebb_frastanz.opus"
+  },
+  {
+    "station": "Nenzing",
+    "raw": "Nenzing",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_nenzing.opus",
+    "clip": "station_name_oebb_nenzing.opus"
+  },
+  {
+    "station": "Bludenz",
+    "raw": "Bludenz",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_bludenz.opus",
+    "clip": "station_name_oebb_bludenz.opus"
   }
 ]
