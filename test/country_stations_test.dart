@@ -133,7 +133,7 @@ void main() {
   );
 
   test(
-    'adds 41 ÖBB voice clips and AT entries for the five DB-area stops',
+    'adds 71 ÖBB voice clips and AT entries for the five DB-area stops',
     () async {
       final index = await loadIndex();
       Future<List<Map<String, dynamic>>> readObjects(String name) async =>
@@ -150,7 +150,7 @@ void main() {
             ),
           )
           .toList();
-      expect(voiceRows, hasLength(41));
+      expect(voiceRows, hasLength(71));
 
       for (final row in voiceRows) {
         final path = '${row['filepath']}';
@@ -204,6 +204,26 @@ void main() {
         'Piding',
       );
 
+      expect(
+        index
+            .search('Salzburg Kasern', network: StationNetwork.oebb)
+            .first
+            .filepath,
+        'asset:/inzug/station_name_only/station_name_oebb_salzburg_kasern.opus',
+      );
+      expect(
+        index.search('Köstendorf', network: StationNetwork.oebb).first.filepath,
+        'asset:/inzug/station_name_only/station_name_oebb_koestendorf_weng.opus',
+      );
+      expect(
+        index.search('Linz Hbf', network: StationNetwork.oebb).first.filepath,
+        'asset:/inzug/station_name_only/station_name_oebb_linz_hbf.opus',
+      );
+      expect(
+        index.search('Linz Hbf', network: StationNetwork.db).first.filepath,
+        '8100013.wav',
+      );
+
       for (final entry in <String, String>{
         'Piding': '8004815.wav',
         'Hammerau': '8002570.wav',
@@ -235,7 +255,7 @@ void main() {
       final voiceMapping = mapping
           .where((row) => '${row['clip']}'.startsWith('station_name_oebb_'))
           .toList(growable: false);
-      expect(voiceMapping, hasLength(41));
+      expect(voiceMapping, hasLength(71));
       final voiceFilepaths = voiceRows
           .map((row) => '${row['filepath']}')
           .toSet();

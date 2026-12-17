@@ -2810,5 +2810,185 @@
     "raw": "Saalfelden",
     "filepath": "asset:/inzug/station_name_only/station_name_oebb_saalfelden.opus",
     "clip": "station_name_oebb_saalfelden.opus"
+  },
+  {
+    "station": "Salzburg Kasern",
+    "raw": "Salzburg Kasern",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_salzburg_kasern.opus",
+    "clip": "station_name_oebb_salzburg_kasern.opus"
+  },
+  {
+    "station": "Hallwang-Elixhausen",
+    "raw": "Hallwang-Elixhausen",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_hallwang_elixhausen.opus",
+    "clip": "station_name_oebb_hallwang_elixhausen.opus"
+  },
+  {
+    "station": "Eugendorf",
+    "raw": "Eugendorf",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_eugendorf.opus",
+    "clip": "station_name_oebb_eugendorf.opus"
+  },
+  {
+    "station": "Seekirchen am Wallersee",
+    "raw": "Seekirchen am Wallersee",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_seekirchen_am_wallersee.opus",
+    "clip": "station_name_oebb_seekirchen_am_wallersee.opus"
+  },
+  {
+    "station": "Wallersee",
+    "raw": "Wallersee",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_wallersee.opus",
+    "clip": "station_name_oebb_wallersee.opus"
+  },
+  {
+    "station": "Köstendorf-Weng",
+    "raw": "Köstendorf-Weng",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_koestendorf_weng.opus",
+    "clip": "station_name_oebb_koestendorf_weng.opus"
+  },
+  {
+    "station": "Neumarkt am Wallersee",
+    "raw": "Neumarkt am Wallersee",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_neumarkt_am_wallersee.opus",
+    "clip": "station_name_oebb_neumarkt_am_wallersee.opus"
+  },
+  {
+    "station": "Steindorf bei Straßwalchen",
+    "raw": "Steindorf bei Straßwalchen",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_steindorf_bei_strasswalchen.opus",
+    "clip": "station_name_oebb_steindorf_bei_strasswalchen.opus"
+  },
+  {
+    "station": "Straßwalchen",
+    "raw": "Straßwalchen",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_strasswalchen.opus",
+    "clip": "station_name_oebb_strasswalchen.opus"
+  },
+  {
+    "station": "Oberhofen-Zell am Moos",
+    "raw": "Oberhofen-Zell am Moos",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_oberhofen_zell_am_moos.opus",
+    "clip": "station_name_oebb_oberhofen_zell_am_moos.opus"
+  },
+  {
+    "station": "Pöndorf",
+    "raw": "Pöndorf",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_poendorf.opus",
+    "clip": "station_name_oebb_poendorf.opus"
+  },
+  {
+    "station": "Frankenmarkt",
+    "raw": "Frankenmarkt",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_frankenmarkt.opus",
+    "clip": "station_name_oebb_frankenmarkt.opus"
+  },
+  {
+    "station": "Vöcklamarkt",
+    "raw": "Vöcklamarkt",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_voecklamarkt.opus",
+    "clip": "station_name_oebb_voecklamarkt.opus"
+  },
+  {
+    "station": "Redl-Zipf",
+    "raw": "Redl-Zipf",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_redl_zipf.opus",
+    "clip": "station_name_oebb_redl_zipf.opus"
+  },
+  {
+    "station": "Timelkam",
+    "raw": "Timelkam",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_timelkam.opus",
+    "clip": "station_name_oebb_timelkam.opus"
+  },
+  {
+    "station": "Vöcklabruck",
+    "raw": "Vöcklabruck",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_voecklabruck.opus",
+    "clip": "station_name_oebb_voecklabruck.opus"
+  },
+  {
+    "station": "Attnang-Puchheim",
+    "raw": "Attnang-Puchheim",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_attnang_puchheim.opus",
+    "clip": "station_name_oebb_attnang_puchheim.opus"
+  },
+  {
+    "station": "Schwanenstadt",
+    "raw": "Schwanenstadt",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_schwanenstadt.opus",
+    "clip": "station_name_oebb_schwanenstadt.opus"
+  },
+  {
+    "station": "Breitenschützing",
+    "raw": "Breitenschützing",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_breitenschuetzing.opus",
+    "clip": "station_name_oebb_breitenschuetzing.opus"
+  },
+  {
+    "station": "Neukirchen bei Lambach",
+    "raw": "Neukirchen bei Lambach",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_neukirchen_bei_lambach.opus",
+    "clip": "station_name_oebb_neukirchen_bei_lambach.opus"
+  },
+  {
+    "station": "Lambach Markt",
+    "raw": "Lambach Markt",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_lambach_markt.opus",
+    "clip": "station_name_oebb_lambach_markt.opus"
+  },
+  {
+    "station": "Lambach",
+    "raw": "Lambach",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_lambach.opus",
+    "clip": "station_name_oebb_lambach.opus"
+  },
+  {
+    "station": "Gunskirchen",
+    "raw": "Gunskirchen",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_gunskirchen.opus",
+    "clip": "station_name_oebb_gunskirchen.opus"
+  },
+  {
+    "station": "Wels Hbf",
+    "raw": "Wels Hbf",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_wels_hbf.opus",
+    "clip": "station_name_oebb_wels_hbf.opus"
+  },
+  {
+    "station": "Marchtrenk",
+    "raw": "Marchtrenk",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_marchtrenk.opus",
+    "clip": "station_name_oebb_marchtrenk.opus"
+  },
+  {
+    "station": "Oftering",
+    "raw": "Oftering",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_oftering.opus",
+    "clip": "station_name_oebb_oftering.opus"
+  },
+  {
+    "station": "Hörsching",
+    "raw": "Hörsching",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_hoersching.opus",
+    "clip": "station_name_oebb_hoersching.opus"
+  },
+  {
+    "station": "Pasching",
+    "raw": "Pasching",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_pasching.opus",
+    "clip": "station_name_oebb_pasching.opus"
+  },
+  {
+    "station": "Leonding",
+    "raw": "Leonding",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_leonding.opus",
+    "clip": "station_name_oebb_leonding.opus"
+  },
+  {
+    "station": "Linz Hbf",
+    "raw": "Linz Hbf",
+    "filepath": "asset:/inzug/station_name_only/station_name_oebb_linz_hbf.opus",
+    "clip": "station_name_oebb_linz_hbf.opus"
   }
 ]

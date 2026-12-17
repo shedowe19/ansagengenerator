@@ -1,11 +1,14 @@
 # ÖBB-Stimmenclips (Chris Lohner)
 
-Die 41 MP3-Dateien in diesem Ordner sind Stationsnamen-Ansagen der ÖBB-Stimme
-von Chris Lohner aus der Im-Zug-Ansage der S3 Bad Reichenhall–Saalfelden
-(Piding bis Saalfelden). Sie wurden aus dem vom Nutzer bereitgestellten
-`Haltestellen.zip` übernommen; die ID3-Tags nennen als Quelle
-<https://www.youtube.com/watch?v=JN6SJh1_7jM> (Album „ÖBB Talent Ansagen S3
-Bad Reichenhall–Saalfelden“, eisenbahn-content).
+Die 71 MP3-Dateien in diesem Ordner sind Stationsnamen-Ansagen der ÖBB-Stimme
+von Chris Lohner aus den Im-Zug-Ansagen der S3 Bad Reichenhall–Saalfelden
+(Piding bis Saalfelden, Titel 01–41; Quelle
+<https://www.youtube.com/watch?v=JN6SJh1_7jM>) und der S2 Freilassing–Linz Hbf
+(Salzburg Kasern bis Linz Hbf, Titel 42–71; Quelle
+<https://www.youtube.com/watch?v=7qGRyjJLmPo>). Sie wurden aus den vom Nutzer
+bereitgestellten `Haltestellen.zip`-Archiven übernommen (Alben „ÖBB Talent
+Ansagen S3“ bzw. „ÖBB Talent Ansagen S2 Freilassing–Linz Hbf“,
+eisenbahn-content).
 
 Die Stationsnamen werden mit `tool/build_oebb_voice.py` als komprimierte Mono-
 Opus-Clips (48 kHz) nach
